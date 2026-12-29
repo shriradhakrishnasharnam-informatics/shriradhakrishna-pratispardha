@@ -1,0 +1,32 @@
+{
+  "name": "shriradhakrishna-pratispardha",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Shriradhakrishna Pratispardha — Complete Offline-First Sanskrit Learning, Shastra-Kavya Library, Reference, Authoring & Competitive Examination Platform",
+  "license": "AGPL-3.0-or-later",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "validate:data": "python3 scripts/validate_packs.py",
+    "check:attribution": "python3 scripts/check_clean_attribution.py"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.1.0",
+    "vite-plugin-pwa": "^0.21.1",
+    "vitest": "^3.0.5"
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "license": "original-shriradhakrishna-agplv3",
+  "courses": [
+    {
+      "id": "gc-tarka",
+      "title_sa": "तर्कसङ्ग्रहः",
+      "title_en": "Tarkasaṅgraha Primer",
+      "author": "अन्नम्भट्टः",
+      "domain": "darshana-astika",
+      "slides": [
+        {
+          "title": "मङ्गलाचरणम् व सप्तपदार्थाः",
+          "verse_sa": "द्रव्यगुणकर्मसामान्यविशेषसमवायाभावाः सप्त पदार्थाः।",
+          "explanation": "Foundational Nyāya-Vaiśeṣika taxonomy into 7 categories.",
+          "key_term": "सप्त पदार्थाः"
+        },
+        {
+          "title": "चत्वारि प्रमाणानि",
+          "verse_sa": "प्रत्यक्षानुमानोपमानशब्दाः प्रमाणानि।",
+          "explanation": "Four valid means of knowledge: direct, inferential, analogical, verbal.",
+          "key_term": "प्रमाकरणम्"
+        }
+      ],
+      "quiz": [
+        {
+          "stem": "तर्कसङ्ग्रहः (अन्नम्भट्टः) ग्रन्थस्य मुख्यः प्रत्ययः कः?",
+          "options": [
+            "सप्त पदार्थाः",
+            "अन्य-सिद्धान्तः",
+            "अप्रसङ्गः",
+            "न किमपि"
+          ],
+          "correct_index": 0,
+          "explanation": "तर्कसङ्ग्रहः मध्ये 'सप्त पदार्थाः' इति मुख्य-तत्त्वम्।"
+        }
+      ]
+    },
+    {
+      "id": "gc-sankhya",
+      "title_sa": "सांख्यकारिका",
+      "title_en": "Sāṅkhyakārikā Primer",
+      "author": "ईश्वरकृष्णः",
+      "domain": "darshana-astika",
+      "slides": [
+        {
+          "title": "दुःखत्रयम्",
+          "verse_sa": "दुःखत्रयाभिघाताज्जिज्ञासा तदपघातके हेतौ।",
+          "explanation": "Threefold suffering (ādhyātmika, ādhibhautika, ādhidaivika) prompts inquiry.",
+          "key_term": "दुःखत्रयम्"
+        },
+        {
+          "title": "सत्कार्यवादः",
+          "verse_sa": "असदकरणादुपादानग्रहणात् सर्वसम्भवाभावात्।",
+          "explanation": "Five arguments demonstrating that the effect pre-exists in its material cause.",
+          "key_term": "सत्कार्यवादः"
+        }
+      ],
+      "quiz": [
+        {
+          "stem": "सांख्यकारिका (ईश्वरकृष्णः) ग्रन्थस्य मुख्यः प्रत्ययः कः?",
+          "options": [
+            "दुःखत्रयम्",
+            "अन्य-सिद्धान्तः",
+            "अप्रसङ्गः",
+            "न किमपि"
+          ],
+          "correct_index": 0,
+          "explanation": "सांख्यकारिका मध्ये 'दुःखत्रयम्' इति मुख्य-तत्त्वम्।"
+        }
+      ]
+    },
+    {
+      "id": "gc-vedanta",
+      "title_sa": "वेदान्तसारः",
+      "title_en": "Vedāntasāra Primer",
+      "author": "सदानन्दः",
+      "domain": "darshana-astika",
+      "slides": [
+        {
+          "title": "अनुबन्धचतुष्टयम्",
+          "verse_sa": "अधिकारी, विषयः, सम्बन्धः, प्रयोजनम्।",
+          "explanation": "Four scholarly prerequisites opening any classical treatise.",
+          "key_term": "अनुबन्धचतुष्टयम्"
+        },
+        {
+          "title": "अध्यारोप-अपवादौ",
+          "verse_sa": "असर्पभूतायां रज्जौ सर्पारोपवत्।",
+          "explanation": "Superimposition of multiplicity and subsequent sublation via knowledge.",
+          "key_term": "विवर्तवादः"
+        }
+      ],
+      "quiz": [
+        {
+          "stem": "वेदान्तसारः (सदानन्दः) ग्रन्थस्य मुख्यः प्रत्ययः कः?",
+          "options": [
+            "अनुबन्धचतुष्टयम्",
+            "अन्य-सिद्धान्तः",
+            "अप्रसङ्गः",
+            "न किमपि"
+          ],
+          "correct_index": 0,
+          "explanation": "वेदान्तसारः मध्ये 'अनुबन्धचतुष्टयम्' इति मुख्य-तत्त्वम्।"
+        }
+      ]
+    },
+    {
+      "id": "gc-kavyaprakasha",
+      "title_sa": "काव्यप्रकाशः (उल्लासः १)",
+      "title_en": "Kāvyaprakāśa Ullāsa 1",
+      "author": "मम्मटः",
+      "domain": "kavyashastra",
+      "slides": [
+        {
+          "title": "काव्यप्रयोजनानि",
+          "verse_sa": "काव्यं यशसेऽर्थकृते व्यवहारविदे शिवेतरक्षतये।",
+          "explanation": "Six poetic purposes including fame, wealth, conduct, and instant supreme delight.",
+          "key_term": "सद्यःपरिनिर्वृतये"
+        },
+        {
+          "title": "काव्यलक्षणम्",
+          "verse_sa": "तददोषौ शब्दार्थौ सगुणावनलङ्कृती पुनः क्वापि।",
+          "explanation": "Classic definition integrating guṇa, absence of doṣa, and optional alaṅkāra.",
+          "key_term": "शब्दार्थौ"
+        }
+      ],
+      "quiz": [
+        {
+          "stem": "काव्यप्रकाशः (उल्लासः १) (मम्मटः) ग्रन्थस्य मुख्यः प्रत्ययः कः?",
+          "options": [
+            "सद्यःपरिनिर्वृतये",
+            "अन्य-सिद्धान्तः",
+            "अप्रसङ्गः",
+            "न किमपि"
+          ],
+          "correct_index": 0,
+          "explanation": "काव्यप्रकाशः (उल्लासः १) मध्ये 'सद्यःपरिनिर्वृतये' इति मुख्य-तत्त्वम्।"
+        }
+      ]
+    },
+    {
+      "id": "gc-lsk",
+      "title_sa": "लघुसिद्धान्तकौमुदी",
+      "title_en": "Laghu-Siddhānta-Kaumudī",
+      "author": "वरदराजः",
+      "domain": "vyakarana",
+      "slides": [
+        {
+          "title": "संज्ञाप्रकरणम्",
+          "verse_sa": "अइउण् । ऋऌक् । एओङ् । ऐऔच् ...",
+          "explanation": "Māheśvara sūtras powering every Pāṇinian pratyāhāra.",
+          "key_term": "प्रत्याहारः"
+        },
+        {
+          "title": "अच्सन्धिः",
+          "verse_sa": "इको यणचि। आद्गुणः। वृद्धिरेचि।",
+          "explanation": "Three foundational vowel junction rules.",
+          "key_term": "एकादेशः"
+        }
+      ],
+      "quiz": [
+        {
+          "stem": "लघुसिद्धान्तकौमुदी (वरदराजः) ग्रन्थस्य मुख्यः प्रत्ययः कः?",
+          "options": [
+            "प्रत्याहारः",
+            "अन्य-सिद्धान्तः",
+            "अप्रसङ्गः",
+            "न किमपि"
+          ],
+          "correct_index": 0,
+          "explanation": "लघुसिद्धान्तकौमुदी मध्ये 'प्रत्याहारः' इति मुख्य-तत्त्वम्।"
+        }
+      ]
+    },
+    {
+      "id": "gc-arthasangraha",
+      "title_sa": "अर्थसङ्ग्रहः",
+      "title_en": "Arthasaṅgraha Primer",
+      "author": "लौगाक्षिभास्करः",
+      "domain": "darshana-astika",
+      "slides": [
+        {
+          "title": "धर्मलक्षणम्",
+          "verse_sa": "वेदेनैव प्रयोजनवदर्थो धर्मः।",
+          "explanation": "Core Pūrva Mīmāṃsā definition of dharma grounded in Vedic injunction.",
+          "key_term": "विधिः"
+        },
+        {
+          "title": "पञ्चविधः वेदः",
+          "verse_sa": "विधि-मन्त्र-नामधेय-निषेध-अर्थवादभेदात्।",
+          "explanation": "Fivefold classification of Vedic sentences in Mīmāṃsā.",
+          "key_term": "भावना"
+        }
+      ],
+      "quiz": [
+        {
+          "stem": "अर्थसङ्ग्रहः (लौगाक्षिभास्करः) ग्रन्थस्य मुख्यः प्रत्ययः कः?",
+          "options": [
+            "विधिः",
+            "अन्य-सिद्धान्तः",
+            "अप्रसङ्गः",
+            "न किमपि"
+          ],
+          "correct_index": 0,
+          "explanation": "अर्थसङ्ग्रहः मध्ये 'विधिः' इति मुख्य-तत्त्वम्।"
+        }
+      ]
+    }
+  ]
+}

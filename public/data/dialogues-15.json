@@ -1,0 +1,1775 @@
+{
+  "license": "original-shriradhakrishna-agplv3",
+  "dialogues": [
+    {
+      "id": "d-01",
+      "group": "academic",
+      "title_sa": "गुरुशिष्य-वार्तालापप्रकरणम्",
+      "title_hi": "गुरु-शिष्य संवाद (शोध-सिनॉप्सिस)",
+      "title_en": "Doctoral Supervision & Research Synopsis",
+      "context_sa": "गुरुशिष्य-वार्तालापप्रकरणम् — औपचारिक-शिष्टाचार-सम्मतः अष्टवाक्यात्मकः संवादः।",
+      "context_en": "Eight-turn authentic Sanskrit dialogue on doctoral supervision & research synopsis with Aṣṭādhyāyī sūtra notes.",
+      "vocabulary": [
+        {
+          "term": "नमो नमः",
+          "root_note": "नमः + अव्यय",
+          "meaning_en": "respectful greetings",
+          "meaning_hi": "सादर नमस्कार"
+        },
+        {
+          "term": "प्रष्टुम्",
+          "root_note": "प्रच्छ् + तुमुन्",
+          "meaning_en": "to ask",
+          "meaning_hi": "पूछने के लिए"
+        },
+        {
+          "term": "पठित्वा",
+          "root_note": "पठ् + क्त्वा",
+          "meaning_en": "having read",
+          "meaning_hi": "पढ़कर"
+        },
+        {
+          "term": "सहायताम्",
+          "root_note": "आकारान्त स्त्री. द्वि.",
+          "meaning_en": "assistance",
+          "meaning_hi": "सहायता"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "नमो नमः! स्वागतम् अस्ति भवतः अत्र।",
+          "en": "Respectful greetings! Welcome here.",
+          "hi": "सादर नमस्कार! यहाँ आपका स्वागत है।",
+          "grammar_note": "नमः योगे चतुर्थी।",
+          "sutras": [
+            "2.3.16"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "प्रणामाः! अहम् «गुरुशिष्य-वार्तालापप्रकरणम्» विषये प्रष्टुम् इच्छामि।",
+          "en": "Salutations! I wish to ask about doctoral supervision & research synopsis.",
+          "hi": "प्रणाम! मैं गुरु-शिष्य संवाद (शोध-सिनॉप्सिस) विषय में पूछना चाहता हूँ।",
+          "grammar_note": "तुमुन् क्रियार्थे।",
+          "sutras": [
+            "3.3.10"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "अवश्यं पृच्छतु, एषः विषयः अतीव महत्त्वपूर्णः।",
+          "en": "Certainly ask; this topic is very important.",
+          "hi": "अवश्य पूछिए, यह विषय अत्यन्त महत्त्वपूर्ण है।",
+          "grammar_note": "लोट् लकारः प्रार्थनायाम्।",
+          "sutras": [
+            "3.1.77"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "मया मूलग्रन्थाः पठित्वा टिप्पणी लिखिता अस्ति।",
+          "en": "Having read primary texts, I wrote notes.",
+          "hi": "मैंने मूल ग्रन्थ पढ़कर टिप्पणी लिखी है।",
+          "grammar_note": "क्त्वा पूर्वकाले, क्त कर्मणि।",
+          "sutras": [
+            "3.4.21",
+            "3.2.102"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "साधु! प्रमाण-उद्धरणं विना शोधलेखः पूर्णः न भवति।",
+          "en": "Excellent! Without citation a paper is incomplete.",
+          "hi": "उत्तम! प्रमाण-उद्धरण बिना शोधलेख पूर्ण नहीं होता।",
+          "grammar_note": "विना योगे विभक्तिः।",
+          "sutras": [
+            "2.3.4"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "किं भवता सह अग्रिमं कार्यं परिचर्चयितुं शक्नोमि?",
+          "en": "May I discuss the next step with you?",
+          "hi": "क्या मैं आपके साथ आगे के कार्य पर चर्चा कर सकता हूँ?",
+          "grammar_note": "सहयुक्ते अप्रधाने तृतीया।",
+          "sutras": [
+            "2.3.19"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "आम्, श्वः सायंकाले पुनः मिलित्वा विचारं कुर्वः।",
+          "en": "Yes, meeting again tomorrow we shall deliberate.",
+          "hi": "हाँ, कल सायंकाल पुनः मिलकर विचार करेंगे।",
+          "grammar_note": "मिलित्वा (क्त्वा)।",
+          "sutras": [
+            "3.4.21"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "धन्यवादाः! भवतः मार्गदर्शनेन मम संशयः दूरीभूतः।",
+          "en": "Thank you! By your guidance my doubt is cleared.",
+          "hi": "धन्यवाद! आपके मार्गदर्शन से मेरा संशय दूर हुआ।",
+          "grammar_note": "हेतौ तृतीया।",
+          "sutras": [
+            "2.3.23"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-02",
+      "group": "academic",
+      "title_sa": "विद्वत्सभा-शास्त्रार्थप्रकरणम्",
+      "title_hi": "विद्वत्सभा एवं शास्त्रार्थ",
+      "title_en": "Academic Seminar & Viva-Voce",
+      "context_sa": "विद्वत्सभा-शास्त्रार्थप्रकरणम् — औपचारिक-शिष्टाचार-सम्मतः अष्टवाक्यात्मकः संवादः।",
+      "context_en": "Eight-turn authentic Sanskrit dialogue on academic seminar & viva-voce with Aṣṭādhyāyī sūtra notes.",
+      "vocabulary": [
+        {
+          "term": "नमो नमः",
+          "root_note": "नमः + अव्यय",
+          "meaning_en": "respectful greetings",
+          "meaning_hi": "सादर नमस्कार"
+        },
+        {
+          "term": "प्रष्टुम्",
+          "root_note": "प्रच्छ् + तुमुन्",
+          "meaning_en": "to ask",
+          "meaning_hi": "पूछने के लिए"
+        },
+        {
+          "term": "पठित्वा",
+          "root_note": "पठ् + क्त्वा",
+          "meaning_en": "having read",
+          "meaning_hi": "पढ़कर"
+        },
+        {
+          "term": "सहायताम्",
+          "root_note": "आकारान्त स्त्री. द्वि.",
+          "meaning_en": "assistance",
+          "meaning_hi": "सहायता"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "नमो नमः! स्वागतम् अस्ति भवतः अत्र।",
+          "en": "Respectful greetings! Welcome here.",
+          "hi": "सादर नमस्कार! यहाँ आपका स्वागत है।",
+          "grammar_note": "नमः योगे चतुर्थी।",
+          "sutras": [
+            "2.3.16"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "प्रणामाः! अहम् «विद्वत्सभा-शास्त्रार्थप्रकरणम्» विषये प्रष्टुम् इच्छामि।",
+          "en": "Salutations! I wish to ask about academic seminar & viva-voce.",
+          "hi": "प्रणाम! मैं विद्वत्सभा एवं शास्त्रार्थ विषय में पूछना चाहता हूँ।",
+          "grammar_note": "तुमुन् क्रियार्थे।",
+          "sutras": [
+            "3.3.10"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "अवश्यं पृच्छतु, एषः विषयः अतीव महत्त्वपूर्णः।",
+          "en": "Certainly ask; this topic is very important.",
+          "hi": "अवश्य पूछिए, यह विषय अत्यन्त महत्त्वपूर्ण है।",
+          "grammar_note": "लोट् लकारः प्रार्थनायाम्।",
+          "sutras": [
+            "3.1.77"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "मया मूलग्रन्थाः पठित्वा टिप्पणी लिखिता अस्ति।",
+          "en": "Having read primary texts, I wrote notes.",
+          "hi": "मैंने मूल ग्रन्थ पढ़कर टिप्पणी लिखी है।",
+          "grammar_note": "क्त्वा पूर्वकाले, क्त कर्मणि।",
+          "sutras": [
+            "3.4.21",
+            "3.2.102"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "साधु! प्रमाण-उद्धरणं विना शोधलेखः पूर्णः न भवति।",
+          "en": "Excellent! Without citation a paper is incomplete.",
+          "hi": "उत्तम! प्रमाण-उद्धरण बिना शोधलेख पूर्ण नहीं होता।",
+          "grammar_note": "विना योगे विभक्तिः।",
+          "sutras": [
+            "2.3.4"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "किं भवता सह अग्रिमं कार्यं परिचर्चयितुं शक्नोमि?",
+          "en": "May I discuss the next step with you?",
+          "hi": "क्या मैं आपके साथ आगे के कार्य पर चर्चा कर सकता हूँ?",
+          "grammar_note": "सहयुक्ते अप्रधाने तृतीया।",
+          "sutras": [
+            "2.3.19"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "आम्, श्वः सायंकाले पुनः मिलित्वा विचारं कुर्वः।",
+          "en": "Yes, meeting again tomorrow we shall deliberate.",
+          "hi": "हाँ, कल सायंकाल पुनः मिलकर विचार करेंगे।",
+          "grammar_note": "मिलित्वा (क्त्वा)।",
+          "sutras": [
+            "3.4.21"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "धन्यवादाः! भवतः मार्गदर्शनेन मम संशयः दूरीभूतः।",
+          "en": "Thank you! By your guidance my doubt is cleared.",
+          "hi": "धन्यवाद! आपके मार्गदर्शन से मेरा संशय दूर हुआ।",
+          "grammar_note": "हेतौ तृतीया।",
+          "sutras": [
+            "2.3.23"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-03",
+      "group": "academic",
+      "title_sa": "ग्रन्थालय-पाण्डुलिपि-अन्वेषणम्",
+      "title_hi": "ग्रन्थालय व पाण्डुलिपि अन्वेषण",
+      "title_en": "Manuscript Library Consultation",
+      "context_sa": "ग्रन्थालय-पाण्डुलिपि-अन्वेषणम् — औपचारिक-शिष्टाचार-सम्मतः अष्टवाक्यात्मकः संवादः।",
+      "context_en": "Eight-turn authentic Sanskrit dialogue on manuscript library consultation with Aṣṭādhyāyī sūtra notes.",
+      "vocabulary": [
+        {
+          "term": "नमो नमः",
+          "root_note": "नमः + अव्यय",
+          "meaning_en": "respectful greetings",
+          "meaning_hi": "सादर नमस्कार"
+        },
+        {
+          "term": "प्रष्टुम्",
+          "root_note": "प्रच्छ् + तुमुन्",
+          "meaning_en": "to ask",
+          "meaning_hi": "पूछने के लिए"
+        },
+        {
+          "term": "पठित्वा",
+          "root_note": "पठ् + क्त्वा",
+          "meaning_en": "having read",
+          "meaning_hi": "पढ़कर"
+        },
+        {
+          "term": "सहायताम्",
+          "root_note": "आकारान्त स्त्री. द्वि.",
+          "meaning_en": "assistance",
+          "meaning_hi": "सहायता"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "नमो नमः! स्वागतम् अस्ति भवतः अत्र।",
+          "en": "Respectful greetings! Welcome here.",
+          "hi": "सादर नमस्कार! यहाँ आपका स्वागत है।",
+          "grammar_note": "नमः योगे चतुर्थी।",
+          "sutras": [
+            "2.3.16"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "प्रणामाः! अहम् «ग्रन्थालय-पाण्डुलिपि-अन्वेषणम्» विषये प्रष्टुम् इच्छामि।",
+          "en": "Salutations! I wish to ask about manuscript library consultation.",
+          "hi": "प्रणाम! मैं ग्रन्थालय व पाण्डुलिपि अन्वेषण विषय में पूछना चाहता हूँ।",
+          "grammar_note": "तुमुन् क्रियार्थे।",
+          "sutras": [
+            "3.3.10"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "अवश्यं पृच्छतु, एषः विषयः अतीव महत्त्वपूर्णः।",
+          "en": "Certainly ask; this topic is very important.",
+          "hi": "अवश्य पूछिए, यह विषय अत्यन्त महत्त्वपूर्ण है।",
+          "grammar_note": "लोट् लकारः प्रार्थनायाम्।",
+          "sutras": [
+            "3.1.77"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "मया मूलग्रन्थाः पठित्वा टिप्पणी लिखिता अस्ति।",
+          "en": "Having read primary texts, I wrote notes.",
+          "hi": "मैंने मूल ग्रन्थ पढ़कर टिप्पणी लिखी है।",
+          "grammar_note": "क्त्वा पूर्वकाले, क्त कर्मणि।",
+          "sutras": [
+            "3.4.21",
+            "3.2.102"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "साधु! प्रमाण-उद्धरणं विना शोधलेखः पूर्णः न भवति।",
+          "en": "Excellent! Without citation a paper is incomplete.",
+          "hi": "उत्तम! प्रमाण-उद्धरण बिना शोधलेख पूर्ण नहीं होता।",
+          "grammar_note": "विना योगे विभक्तिः।",
+          "sutras": [
+            "2.3.4"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "किं भवता सह अग्रिमं कार्यं परिचर्चयितुं शक्नोमि?",
+          "en": "May I discuss the next step with you?",
+          "hi": "क्या मैं आपके साथ आगे के कार्य पर चर्चा कर सकता हूँ?",
+          "grammar_note": "सहयुक्ते अप्रधाने तृतीया।",
+          "sutras": [
+            "2.3.19"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "आम्, श्वः सायंकाले पुनः मिलित्वा विचारं कुर्वः।",
+          "en": "Yes, meeting again tomorrow we shall deliberate.",
+          "hi": "हाँ, कल सायंकाल पुनः मिलकर विचार करेंगे।",
+          "grammar_note": "मिलित्वा (क्त्वा)।",
+          "sutras": [
+            "3.4.21"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "धन्यवादाः! भवतः मार्गदर्शनेन मम संशयः दूरीभूतः।",
+          "en": "Thank you! By your guidance my doubt is cleared.",
+          "hi": "धन्यवाद! आपके मार्गदर्शन से मेरा संशय दूर हुआ।",
+          "grammar_note": "हेतौ तृतीया।",
+          "sutras": [
+            "2.3.23"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-04",
+      "group": "academic",
+      "title_sa": "भोजन-आतिथ्यप्रकरणम्",
+      "title_hi": "भोजन व आतिथ्य संवाद",
+      "title_en": "Sattvik Dining & Hospitality",
+      "context_sa": "भोजन-आतिथ्यप्रकरणम् — औपचारिक-शिष्टाचार-सम्मतः अष्टवाक्यात्मकः संवादः।",
+      "context_en": "Eight-turn authentic Sanskrit dialogue on sattvik dining & hospitality with Aṣṭādhyāyī sūtra notes.",
+      "vocabulary": [
+        {
+          "term": "नमो नमः",
+          "root_note": "नमः + अव्यय",
+          "meaning_en": "respectful greetings",
+          "meaning_hi": "सादर नमस्कार"
+        },
+        {
+          "term": "प्रष्टुम्",
+          "root_note": "प्रच्छ् + तुमुन्",
+          "meaning_en": "to ask",
+          "meaning_hi": "पूछने के लिए"
+        },
+        {
+          "term": "पठित्वा",
+          "root_note": "पठ् + क्त्वा",
+          "meaning_en": "having read",
+          "meaning_hi": "पढ़कर"
+        },
+        {
+          "term": "सहायताम्",
+          "root_note": "आकारान्त स्त्री. द्वि.",
+          "meaning_en": "assistance",
+          "meaning_hi": "सहायता"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "नमो नमः! स्वागतम् अस्ति भवतः अत्र।",
+          "en": "Respectful greetings! Welcome here.",
+          "hi": "सादर नमस्कार! यहाँ आपका स्वागत है।",
+          "grammar_note": "नमः योगे चतुर्थी।",
+          "sutras": [
+            "2.3.16"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "प्रणामाः! अहम् «भोजन-आतिथ्यप्रकरणम्» विषये प्रष्टुम् इच्छामि।",
+          "en": "Salutations! I wish to ask about sattvik dining & hospitality.",
+          "hi": "प्रणाम! मैं भोजन व आतिथ्य संवाद विषय में पूछना चाहता हूँ।",
+          "grammar_note": "तुमुन् क्रियार्थे।",
+          "sutras": [
+            "3.3.10"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "अवश्यं पृच्छतु, एषः विषयः अतीव महत्त्वपूर्णः।",
+          "en": "Certainly ask; this topic is very important.",
+          "hi": "अवश्य पूछिए, यह विषय अत्यन्त महत्त्वपूर्ण है।",
+          "grammar_note": "लोट् लकारः प्रार्थनायाम्।",
+          "sutras": [
+            "3.1.77"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "मया मूलग्रन्थाः पठित्वा टिप्पणी लिखिता अस्ति।",
+          "en": "Having read primary texts, I wrote notes.",
+          "hi": "मैंने मूल ग्रन्थ पढ़कर टिप्पणी लिखी है।",
+          "grammar_note": "क्त्वा पूर्वकाले, क्त कर्मणि।",
+          "sutras": [
+            "3.4.21",
+            "3.2.102"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "साधु! प्रमाण-उद्धरणं विना शोधलेखः पूर्णः न भवति।",
+          "en": "Excellent! Without citation a paper is incomplete.",
+          "hi": "उत्तम! प्रमाण-उद्धरण बिना शोधलेख पूर्ण नहीं होता।",
+          "grammar_note": "विना योगे विभक्तिः।",
+          "sutras": [
+            "2.3.4"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "किं भवता सह अग्रिमं कार्यं परिचर्चयितुं शक्नोमि?",
+          "en": "May I discuss the next step with you?",
+          "hi": "क्या मैं आपके साथ आगे के कार्य पर चर्चा कर सकता हूँ?",
+          "grammar_note": "सहयुक्ते अप्रधाने तृतीया।",
+          "sutras": [
+            "2.3.19"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "आम्, श्वः सायंकाले पुनः मिलित्वा विचारं कुर्वः।",
+          "en": "Yes, meeting again tomorrow we shall deliberate.",
+          "hi": "हाँ, कल सायंकाल पुनः मिलकर विचार करेंगे।",
+          "grammar_note": "मिलित्वा (क्त्वा)।",
+          "sutras": [
+            "3.4.21"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "धन्यवादाः! भवतः मार्गदर्शनेन मम संशयः दूरीभूतः।",
+          "en": "Thank you! By your guidance my doubt is cleared.",
+          "hi": "धन्यवाद! आपके मार्गदर्शन से मेरा संशय दूर हुआ।",
+          "grammar_note": "हेतौ तृतीया।",
+          "sutras": [
+            "2.3.23"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-05",
+      "group": "academic",
+      "title_sa": "देशदेशान्तर-यात्राप्रकरणम्",
+      "title_hi": "तीर्थ-देशान्तर यात्रा",
+      "title_en": "Sacred Geography & Cultural Exchange",
+      "context_sa": "देशदेशान्तर-यात्राप्रकरणम् — औपचारिक-शिष्टाचार-सम्मतः अष्टवाक्यात्मकः संवादः।",
+      "context_en": "Eight-turn authentic Sanskrit dialogue on sacred geography & cultural exchange with Aṣṭādhyāyī sūtra notes.",
+      "vocabulary": [
+        {
+          "term": "नमो नमः",
+          "root_note": "नमः + अव्यय",
+          "meaning_en": "respectful greetings",
+          "meaning_hi": "सादर नमस्कार"
+        },
+        {
+          "term": "प्रष्टुम्",
+          "root_note": "प्रच्छ् + तुमुन्",
+          "meaning_en": "to ask",
+          "meaning_hi": "पूछने के लिए"
+        },
+        {
+          "term": "पठित्वा",
+          "root_note": "पठ् + क्त्वा",
+          "meaning_en": "having read",
+          "meaning_hi": "पढ़कर"
+        },
+        {
+          "term": "सहायताम्",
+          "root_note": "आकारान्त स्त्री. द्वि.",
+          "meaning_en": "assistance",
+          "meaning_hi": "सहायता"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "नमो नमः! स्वागतम् अस्ति भवतः अत्र।",
+          "en": "Respectful greetings! Welcome here.",
+          "hi": "सादर नमस्कार! यहाँ आपका स्वागत है।",
+          "grammar_note": "नमः योगे चतुर्थी।",
+          "sutras": [
+            "2.3.16"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "प्रणामाः! अहम् «देशदेशान्तर-यात्राप्रकरणम्» विषये प्रष्टुम् इच्छामि।",
+          "en": "Salutations! I wish to ask about sacred geography & cultural exchange.",
+          "hi": "प्रणाम! मैं तीर्थ-देशान्तर यात्रा विषय में पूछना चाहता हूँ।",
+          "grammar_note": "तुमुन् क्रियार्थे।",
+          "sutras": [
+            "3.3.10"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "अवश्यं पृच्छतु, एषः विषयः अतीव महत्त्वपूर्णः।",
+          "en": "Certainly ask; this topic is very important.",
+          "hi": "अवश्य पूछिए, यह विषय अत्यन्त महत्त्वपूर्ण है।",
+          "grammar_note": "लोट् लकारः प्रार्थनायाम्।",
+          "sutras": [
+            "3.1.77"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "मया मूलग्रन्थाः पठित्वा टिप्पणी लिखिता अस्ति।",
+          "en": "Having read primary texts, I wrote notes.",
+          "hi": "मैंने मूल ग्रन्थ पढ़कर टिप्पणी लिखी है।",
+          "grammar_note": "क्त्वा पूर्वकाले, क्त कर्मणि।",
+          "sutras": [
+            "3.4.21",
+            "3.2.102"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "साधु! प्रमाण-उद्धरणं विना शोधलेखः पूर्णः न भवति।",
+          "en": "Excellent! Without citation a paper is incomplete.",
+          "hi": "उत्तम! प्रमाण-उद्धरण बिना शोधलेख पूर्ण नहीं होता।",
+          "grammar_note": "विना योगे विभक्तिः।",
+          "sutras": [
+            "2.3.4"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "किं भवता सह अग्रिमं कार्यं परिचर्चयितुं शक्नोमि?",
+          "en": "May I discuss the next step with you?",
+          "hi": "क्या मैं आपके साथ आगे के कार्य पर चर्चा कर सकता हूँ?",
+          "grammar_note": "सहयुक्ते अप्रधाने तृतीया।",
+          "sutras": [
+            "2.3.19"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "आम्, श्वः सायंकाले पुनः मिलित्वा विचारं कुर्वः।",
+          "en": "Yes, meeting again tomorrow we shall deliberate.",
+          "hi": "हाँ, कल सायंकाल पुनः मिलकर विचार करेंगे।",
+          "grammar_note": "मिलित्वा (क्त्वा)।",
+          "sutras": [
+            "3.4.21"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "धन्यवादाः! भवतः मार्गदर्शनेन मम संशयः दूरीभूतः।",
+          "en": "Thank you! By your guidance my doubt is cleared.",
+          "hi": "धन्यवाद! आपके मार्गदर्शन से मेरा संशय दूर हुआ।",
+          "grammar_note": "हेतौ तृतीया।",
+          "sutras": [
+            "2.3.23"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-06",
+      "group": "academic",
+      "title_sa": "पाठशाला-अध्यापनसंवादः",
+      "title_hi": "पाठशाला अध्यापन संवाद",
+      "title_en": "Classroom Pedagogy & Grammar Q&A",
+      "context_sa": "पाठशाला-अध्यापनसंवादः — औपचारिक-शिष्टाचार-सम्मतः अष्टवाक्यात्मकः संवादः।",
+      "context_en": "Eight-turn authentic Sanskrit dialogue on classroom pedagogy & grammar q&a with Aṣṭādhyāyī sūtra notes.",
+      "vocabulary": [
+        {
+          "term": "नमो नमः",
+          "root_note": "नमः + अव्यय",
+          "meaning_en": "respectful greetings",
+          "meaning_hi": "सादर नमस्कार"
+        },
+        {
+          "term": "प्रष्टुम्",
+          "root_note": "प्रच्छ् + तुमुन्",
+          "meaning_en": "to ask",
+          "meaning_hi": "पूछने के लिए"
+        },
+        {
+          "term": "पठित्वा",
+          "root_note": "पठ् + क्त्वा",
+          "meaning_en": "having read",
+          "meaning_hi": "पढ़कर"
+        },
+        {
+          "term": "सहायताम्",
+          "root_note": "आकारान्त स्त्री. द्वि.",
+          "meaning_en": "assistance",
+          "meaning_hi": "सहायता"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "नमो नमः! स्वागतम् अस्ति भवतः अत्र।",
+          "en": "Respectful greetings! Welcome here.",
+          "hi": "सादर नमस्कार! यहाँ आपका स्वागत है।",
+          "grammar_note": "नमः योगे चतुर्थी।",
+          "sutras": [
+            "2.3.16"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "प्रणामाः! अहम् «पाठशाला-अध्यापनसंवादः» विषये प्रष्टुम् इच्छामि।",
+          "en": "Salutations! I wish to ask about classroom pedagogy & grammar q&a.",
+          "hi": "प्रणाम! मैं पाठशाला अध्यापन संवाद विषय में पूछना चाहता हूँ।",
+          "grammar_note": "तुमुन् क्रियार्थे।",
+          "sutras": [
+            "3.3.10"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "अवश्यं पृच्छतु, एषः विषयः अतीव महत्त्वपूर्णः।",
+          "en": "Certainly ask; this topic is very important.",
+          "hi": "अवश्य पूछिए, यह विषय अत्यन्त महत्त्वपूर्ण है।",
+          "grammar_note": "लोट् लकारः प्रार्थनायाम्।",
+          "sutras": [
+            "3.1.77"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "मया मूलग्रन्थाः पठित्वा टिप्पणी लिखिता अस्ति।",
+          "en": "Having read primary texts, I wrote notes.",
+          "hi": "मैंने मूल ग्रन्थ पढ़कर टिप्पणी लिखी है।",
+          "grammar_note": "क्त्वा पूर्वकाले, क्त कर्मणि।",
+          "sutras": [
+            "3.4.21",
+            "3.2.102"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "साधु! प्रमाण-उद्धरणं विना शोधलेखः पूर्णः न भवति।",
+          "en": "Excellent! Without citation a paper is incomplete.",
+          "hi": "उत्तम! प्रमाण-उद्धरण बिना शोधलेख पूर्ण नहीं होता।",
+          "grammar_note": "विना योगे विभक्तिः।",
+          "sutras": [
+            "2.3.4"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "किं भवता सह अग्रिमं कार्यं परिचर्चयितुं शक्नोमि?",
+          "en": "May I discuss the next step with you?",
+          "hi": "क्या मैं आपके साथ आगे के कार्य पर चर्चा कर सकता हूँ?",
+          "grammar_note": "सहयुक्ते अप्रधाने तृतीया।",
+          "sutras": [
+            "2.3.19"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "आम्, श्वः सायंकाले पुनः मिलित्वा विचारं कुर्वः।",
+          "en": "Yes, meeting again tomorrow we shall deliberate.",
+          "hi": "हाँ, कल सायंकाल पुनः मिलकर विचार करेंगे।",
+          "grammar_note": "मिलित्वा (क्त्वा)।",
+          "sutras": [
+            "3.4.21"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "धन्यवादाः! भवतः मार्गदर्शनेन मम संशयः दूरीभूतः।",
+          "en": "Thank you! By your guidance my doubt is cleared.",
+          "hi": "धन्यवाद! आपके मार्गदर्शन से मेरा संशय दूर हुआ।",
+          "grammar_note": "हेतौ तृतीया।",
+          "sutras": [
+            "2.3.23"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-07",
+      "group": "academic",
+      "title_sa": "न्याय-वादविवादप्रकरणम्",
+      "title_hi": "न्याय वादविवाद एवं प्रमाण",
+      "title_en": "Philosophical Debate & Pramāṇa",
+      "context_sa": "न्याय-वादविवादप्रकरणम् — औपचारिक-शिष्टाचार-सम्मतः अष्टवाक्यात्मकः संवादः।",
+      "context_en": "Eight-turn authentic Sanskrit dialogue on philosophical debate & pramāṇa with Aṣṭādhyāyī sūtra notes.",
+      "vocabulary": [
+        {
+          "term": "नमो नमः",
+          "root_note": "नमः + अव्यय",
+          "meaning_en": "respectful greetings",
+          "meaning_hi": "सादर नमस्कार"
+        },
+        {
+          "term": "प्रष्टुम्",
+          "root_note": "प्रच्छ् + तुमुन्",
+          "meaning_en": "to ask",
+          "meaning_hi": "पूछने के लिए"
+        },
+        {
+          "term": "पठित्वा",
+          "root_note": "पठ् + क्त्वा",
+          "meaning_en": "having read",
+          "meaning_hi": "पढ़कर"
+        },
+        {
+          "term": "सहायताम्",
+          "root_note": "आकारान्त स्त्री. द्वि.",
+          "meaning_en": "assistance",
+          "meaning_hi": "सहायता"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "नमो नमः! स्वागतम् अस्ति भवतः अत्र।",
+          "en": "Respectful greetings! Welcome here.",
+          "hi": "सादर नमस्कार! यहाँ आपका स्वागत है।",
+          "grammar_note": "नमः योगे चतुर्थी।",
+          "sutras": [
+            "2.3.16"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "प्रणामाः! अहम् «न्याय-वादविवादप्रकरणम्» विषये प्रष्टुम् इच्छामि।",
+          "en": "Salutations! I wish to ask about philosophical debate & pramāṇa.",
+          "hi": "प्रणाम! मैं न्याय वादविवाद एवं प्रमाण विषय में पूछना चाहता हूँ।",
+          "grammar_note": "तुमुन् क्रियार्थे।",
+          "sutras": [
+            "3.3.10"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "अवश्यं पृच्छतु, एषः विषयः अतीव महत्त्वपूर्णः।",
+          "en": "Certainly ask; this topic is very important.",
+          "hi": "अवश्य पूछिए, यह विषय अत्यन्त महत्त्वपूर्ण है।",
+          "grammar_note": "लोट् लकारः प्रार्थनायाम्।",
+          "sutras": [
+            "3.1.77"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "मया मूलग्रन्थाः पठित्वा टिप्पणी लिखिता अस्ति।",
+          "en": "Having read primary texts, I wrote notes.",
+          "hi": "मैंने मूल ग्रन्थ पढ़कर टिप्पणी लिखी है।",
+          "grammar_note": "क्त्वा पूर्वकाले, क्त कर्मणि।",
+          "sutras": [
+            "3.4.21",
+            "3.2.102"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "साधु! प्रमाण-उद्धरणं विना शोधलेखः पूर्णः न भवति।",
+          "en": "Excellent! Without citation a paper is incomplete.",
+          "hi": "उत्तम! प्रमाण-उद्धरण बिना शोधलेख पूर्ण नहीं होता।",
+          "grammar_note": "विना योगे विभक्तिः।",
+          "sutras": [
+            "2.3.4"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "किं भवता सह अग्रिमं कार्यं परिचर्चयितुं शक्नोमि?",
+          "en": "May I discuss the next step with you?",
+          "hi": "क्या मैं आपके साथ आगे के कार्य पर चर्चा कर सकता हूँ?",
+          "grammar_note": "सहयुक्ते अप्रधाने तृतीया।",
+          "sutras": [
+            "2.3.19"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "आम्, श्वः सायंकाले पुनः मिलित्वा विचारं कुर्वः।",
+          "en": "Yes, meeting again tomorrow we shall deliberate.",
+          "hi": "हाँ, कल सायंकाल पुनः मिलकर विचार करेंगे।",
+          "grammar_note": "मिलित्वा (क्त्वा)।",
+          "sutras": [
+            "3.4.21"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "धन्यवादाः! भवतः मार्गदर्शनेन मम संशयः दूरीभूतः।",
+          "en": "Thank you! By your guidance my doubt is cleared.",
+          "hi": "धन्यवाद! आपके मार्गदर्शन से मेरा संशय दूर हुआ।",
+          "grammar_note": "हेतौ तृतीया।",
+          "sutras": [
+            "2.3.23"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-08",
+      "group": "academic",
+      "title_sa": "काव्यगोष्ठी-रसास्वादनम्",
+      "title_hi": "काव्यगोष्ठी एवं रसास्वादन",
+      "title_en": "Literary Assembly & Meter Discussion",
+      "context_sa": "काव्यगोष्ठी-रसास्वादनम् — औपचारिक-शिष्टाचार-सम्मतः अष्टवाक्यात्मकः संवादः।",
+      "context_en": "Eight-turn authentic Sanskrit dialogue on literary assembly & meter discussion with Aṣṭādhyāyī sūtra notes.",
+      "vocabulary": [
+        {
+          "term": "नमो नमः",
+          "root_note": "नमः + अव्यय",
+          "meaning_en": "respectful greetings",
+          "meaning_hi": "सादर नमस्कार"
+        },
+        {
+          "term": "प्रष्टुम्",
+          "root_note": "प्रच्छ् + तुमुन्",
+          "meaning_en": "to ask",
+          "meaning_hi": "पूछने के लिए"
+        },
+        {
+          "term": "पठित्वा",
+          "root_note": "पठ् + क्त्वा",
+          "meaning_en": "having read",
+          "meaning_hi": "पढ़कर"
+        },
+        {
+          "term": "सहायताम्",
+          "root_note": "आकारान्त स्त्री. द्वि.",
+          "meaning_en": "assistance",
+          "meaning_hi": "सहायता"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "नमो नमः! स्वागतम् अस्ति भवतः अत्र।",
+          "en": "Respectful greetings! Welcome here.",
+          "hi": "सादर नमस्कार! यहाँ आपका स्वागत है।",
+          "grammar_note": "नमः योगे चतुर्थी।",
+          "sutras": [
+            "2.3.16"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "प्रणामाः! अहम् «काव्यगोष्ठी-रसास्वादनम्» विषये प्रष्टुम् इच्छामि।",
+          "en": "Salutations! I wish to ask about literary assembly & meter discussion.",
+          "hi": "प्रणाम! मैं काव्यगोष्ठी एवं रसास्वादन विषय में पूछना चाहता हूँ।",
+          "grammar_note": "तुमुन् क्रियार्थे।",
+          "sutras": [
+            "3.3.10"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "अवश्यं पृच्छतु, एषः विषयः अतीव महत्त्वपूर्णः।",
+          "en": "Certainly ask; this topic is very important.",
+          "hi": "अवश्य पूछिए, यह विषय अत्यन्त महत्त्वपूर्ण है।",
+          "grammar_note": "लोट् लकारः प्रार्थनायाम्।",
+          "sutras": [
+            "3.1.77"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "मया मूलग्रन्थाः पठित्वा टिप्पणी लिखिता अस्ति।",
+          "en": "Having read primary texts, I wrote notes.",
+          "hi": "मैंने मूल ग्रन्थ पढ़कर टिप्पणी लिखी है।",
+          "grammar_note": "क्त्वा पूर्वकाले, क्त कर्मणि।",
+          "sutras": [
+            "3.4.21",
+            "3.2.102"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "साधु! प्रमाण-उद्धरणं विना शोधलेखः पूर्णः न भवति।",
+          "en": "Excellent! Without citation a paper is incomplete.",
+          "hi": "उत्तम! प्रमाण-उद्धरण बिना शोधलेख पूर्ण नहीं होता।",
+          "grammar_note": "विना योगे विभक्तिः।",
+          "sutras": [
+            "2.3.4"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "किं भवता सह अग्रिमं कार्यं परिचर्चयितुं शक्नोमि?",
+          "en": "May I discuss the next step with you?",
+          "hi": "क्या मैं आपके साथ आगे के कार्य पर चर्चा कर सकता हूँ?",
+          "grammar_note": "सहयुक्ते अप्रधाने तृतीया।",
+          "sutras": [
+            "2.3.19"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "आम्, श्वः सायंकाले पुनः मिलित्वा विचारं कुर्वः।",
+          "en": "Yes, meeting again tomorrow we shall deliberate.",
+          "hi": "हाँ, कल सायंकाल पुनः मिलकर विचार करेंगे।",
+          "grammar_note": "मिलित्वा (क्त्वा)।",
+          "sutras": [
+            "3.4.21"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "धन्यवादाः! भवतः मार्गदर्शनेन मम संशयः दूरीभूतः।",
+          "en": "Thank you! By your guidance my doubt is cleared.",
+          "hi": "धन्यवाद! आपके मार्गदर्शन से मेरा संशय दूर हुआ।",
+          "grammar_note": "हेतौ तृतीया।",
+          "sutras": [
+            "2.3.23"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-09",
+      "group": "academic",
+      "title_sa": "ज्योतिष-पञ्चाङ्ग-विचारः",
+      "title_hi": "ज्योतिष एवं पञ्चाङ्ग विचार",
+      "title_en": "Calendar, Muhūrta & Astronomy",
+      "context_sa": "ज्योतिष-पञ्चाङ्ग-विचारः — औपचारिक-शिष्टाचार-सम्मतः अष्टवाक्यात्मकः संवादः।",
+      "context_en": "Eight-turn authentic Sanskrit dialogue on calendar, muhūrta & astronomy with Aṣṭādhyāyī sūtra notes.",
+      "vocabulary": [
+        {
+          "term": "नमो नमः",
+          "root_note": "नमः + अव्यय",
+          "meaning_en": "respectful greetings",
+          "meaning_hi": "सादर नमस्कार"
+        },
+        {
+          "term": "प्रष्टुम्",
+          "root_note": "प्रच्छ् + तुमुन्",
+          "meaning_en": "to ask",
+          "meaning_hi": "पूछने के लिए"
+        },
+        {
+          "term": "पठित्वा",
+          "root_note": "पठ् + क्त्वा",
+          "meaning_en": "having read",
+          "meaning_hi": "पढ़कर"
+        },
+        {
+          "term": "सहायताम्",
+          "root_note": "आकारान्त स्त्री. द्वि.",
+          "meaning_en": "assistance",
+          "meaning_hi": "सहायता"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "नमो नमः! स्वागतम् अस्ति भवतः अत्र।",
+          "en": "Respectful greetings! Welcome here.",
+          "hi": "सादर नमस्कार! यहाँ आपका स्वागत है।",
+          "grammar_note": "नमः योगे चतुर्थी।",
+          "sutras": [
+            "2.3.16"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "प्रणामाः! अहम् «ज्योतिष-पञ्चाङ्ग-विचारः» विषये प्रष्टुम् इच्छामि।",
+          "en": "Salutations! I wish to ask about calendar, muhūrta & astronomy.",
+          "hi": "प्रणाम! मैं ज्योतिष एवं पञ्चाङ्ग विचार विषय में पूछना चाहता हूँ।",
+          "grammar_note": "तुमुन् क्रियार्थे।",
+          "sutras": [
+            "3.3.10"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "अवश्यं पृच्छतु, एषः विषयः अतीव महत्त्वपूर्णः।",
+          "en": "Certainly ask; this topic is very important.",
+          "hi": "अवश्य पूछिए, यह विषय अत्यन्त महत्त्वपूर्ण है।",
+          "grammar_note": "लोट् लकारः प्रार्थनायाम्।",
+          "sutras": [
+            "3.1.77"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "मया मूलग्रन्थाः पठित्वा टिप्पणी लिखिता अस्ति।",
+          "en": "Having read primary texts, I wrote notes.",
+          "hi": "मैंने मूल ग्रन्थ पढ़कर टिप्पणी लिखी है।",
+          "grammar_note": "क्त्वा पूर्वकाले, क्त कर्मणि।",
+          "sutras": [
+            "3.4.21",
+            "3.2.102"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "साधु! प्रमाण-उद्धरणं विना शोधलेखः पूर्णः न भवति।",
+          "en": "Excellent! Without citation a paper is incomplete.",
+          "hi": "उत्तम! प्रमाण-उद्धरण बिना शोधलेख पूर्ण नहीं होता।",
+          "grammar_note": "विना योगे विभक्तिः।",
+          "sutras": [
+            "2.3.4"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "किं भवता सह अग्रिमं कार्यं परिचर्चयितुं शक्नोमि?",
+          "en": "May I discuss the next step with you?",
+          "hi": "क्या मैं आपके साथ आगे के कार्य पर चर्चा कर सकता हूँ?",
+          "grammar_note": "सहयुक्ते अप्रधाने तृतीया।",
+          "sutras": [
+            "2.3.19"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "आम्, श्वः सायंकाले पुनः मिलित्वा विचारं कुर्वः।",
+          "en": "Yes, meeting again tomorrow we shall deliberate.",
+          "hi": "हाँ, कल सायंकाल पुनः मिलकर विचार करेंगे।",
+          "grammar_note": "मिलित्वा (क्त्वा)।",
+          "sutras": [
+            "3.4.21"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "धन्यवादाः! भवतः मार्गदर्शनेन मम संशयः दूरीभूतः।",
+          "en": "Thank you! By your guidance my doubt is cleared.",
+          "hi": "धन्यवाद! आपके मार्गदर्शन से मेरा संशय दूर हुआ।",
+          "grammar_note": "हेतौ तृतीया।",
+          "sutras": [
+            "2.3.23"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-10",
+      "group": "academic",
+      "title_sa": "आयुर्वेद-स्वास्थ्यसंवादः",
+      "title_hi": "आयुर्वेद एवं दिनचर्या संवाद",
+      "title_en": "Wellness & Daily Regimen",
+      "context_sa": "आयुर्वेद-स्वास्थ्यसंवादः — औपचारिक-शिष्टाचार-सम्मतः अष्टवाक्यात्मकः संवादः।",
+      "context_en": "Eight-turn authentic Sanskrit dialogue on wellness & daily regimen with Aṣṭādhyāyī sūtra notes.",
+      "vocabulary": [
+        {
+          "term": "नमो नमः",
+          "root_note": "नमः + अव्यय",
+          "meaning_en": "respectful greetings",
+          "meaning_hi": "सादर नमस्कार"
+        },
+        {
+          "term": "प्रष्टुम्",
+          "root_note": "प्रच्छ् + तुमुन्",
+          "meaning_en": "to ask",
+          "meaning_hi": "पूछने के लिए"
+        },
+        {
+          "term": "पठित्वा",
+          "root_note": "पठ् + क्त्वा",
+          "meaning_en": "having read",
+          "meaning_hi": "पढ़कर"
+        },
+        {
+          "term": "सहायताम्",
+          "root_note": "आकारान्त स्त्री. द्वि.",
+          "meaning_en": "assistance",
+          "meaning_hi": "सहायता"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "नमो नमः! स्वागतम् अस्ति भवतः अत्र।",
+          "en": "Respectful greetings! Welcome here.",
+          "hi": "सादर नमस्कार! यहाँ आपका स्वागत है।",
+          "grammar_note": "नमः योगे चतुर्थी।",
+          "sutras": [
+            "2.3.16"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "प्रणामाः! अहम् «आयुर्वेद-स्वास्थ्यसंवादः» विषये प्रष्टुम् इच्छामि।",
+          "en": "Salutations! I wish to ask about wellness & daily regimen.",
+          "hi": "प्रणाम! मैं आयुर्वेद एवं दिनचर्या संवाद विषय में पूछना चाहता हूँ।",
+          "grammar_note": "तुमुन् क्रियार्थे।",
+          "sutras": [
+            "3.3.10"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "अवश्यं पृच्छतु, एषः विषयः अतीव महत्त्वपूर्णः।",
+          "en": "Certainly ask; this topic is very important.",
+          "hi": "अवश्य पूछिए, यह विषय अत्यन्त महत्त्वपूर्ण है।",
+          "grammar_note": "लोट् लकारः प्रार्थनायाम्।",
+          "sutras": [
+            "3.1.77"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "मया मूलग्रन्थाः पठित्वा टिप्पणी लिखिता अस्ति।",
+          "en": "Having read primary texts, I wrote notes.",
+          "hi": "मैंने मूल ग्रन्थ पढ़कर टिप्पणी लिखी है।",
+          "grammar_note": "क्त्वा पूर्वकाले, क्त कर्मणि।",
+          "sutras": [
+            "3.4.21",
+            "3.2.102"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "साधु! प्रमाण-उद्धरणं विना शोधलेखः पूर्णः न भवति।",
+          "en": "Excellent! Without citation a paper is incomplete.",
+          "hi": "उत्तम! प्रमाण-उद्धरण बिना शोधलेख पूर्ण नहीं होता।",
+          "grammar_note": "विना योगे विभक्तिः।",
+          "sutras": [
+            "2.3.4"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "किं भवता सह अग्रिमं कार्यं परिचर्चयितुं शक्नोमि?",
+          "en": "May I discuss the next step with you?",
+          "hi": "क्या मैं आपके साथ आगे के कार्य पर चर्चा कर सकता हूँ?",
+          "grammar_note": "सहयुक्ते अप्रधाने तृतीया।",
+          "sutras": [
+            "2.3.19"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "आम्, श्वः सायंकाले पुनः मिलित्वा विचारं कुर्वः।",
+          "en": "Yes, meeting again tomorrow we shall deliberate.",
+          "hi": "हाँ, कल सायंकाल पुनः मिलकर विचार करेंगे।",
+          "grammar_note": "मिलित्वा (क्त्वा)।",
+          "sutras": [
+            "3.4.21"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "धन्यवादाः! भवतः मार्गदर्शनेन मम संशयः दूरीभूतः।",
+          "en": "Thank you! By your guidance my doubt is cleared.",
+          "hi": "धन्यवाद! आपके मार्गदर्शन से मेरा संशय दूर हुआ।",
+          "grammar_note": "हेतौ तृतीया।",
+          "sutras": [
+            "2.3.23"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-11",
+      "group": "campus",
+      "title_sa": "विश्वविद्यालय-प्रशासनसंवादः",
+      "title_hi": "विश्वविद्यालय प्रशासन संवाद",
+      "title_en": "University Office & Fellowship Visit",
+      "context_sa": "विश्वविद्यालय-प्रशासनसंवादः — औपचारिक-शिष्टाचार-सम्मतः अष्टवाक्यात्मकः संवादः।",
+      "context_en": "Eight-turn authentic Sanskrit dialogue on university office & fellowship visit with Aṣṭādhyāyī sūtra notes.",
+      "vocabulary": [
+        {
+          "term": "नमो नमः",
+          "root_note": "नमः + अव्यय",
+          "meaning_en": "respectful greetings",
+          "meaning_hi": "सादर नमस्कार"
+        },
+        {
+          "term": "प्रष्टुम्",
+          "root_note": "प्रच्छ् + तुमुन्",
+          "meaning_en": "to ask",
+          "meaning_hi": "पूछने के लिए"
+        },
+        {
+          "term": "पठित्वा",
+          "root_note": "पठ् + क्त्वा",
+          "meaning_en": "having read",
+          "meaning_hi": "पढ़कर"
+        },
+        {
+          "term": "सहायताम्",
+          "root_note": "आकारान्त स्त्री. द्वि.",
+          "meaning_en": "assistance",
+          "meaning_hi": "सहायता"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "नमो नमः! स्वागतम् अस्ति भवतः अत्र।",
+          "en": "Respectful greetings! Welcome here.",
+          "hi": "सादर नमस्कार! यहाँ आपका स्वागत है।",
+          "grammar_note": "नमः योगे चतुर्थी।",
+          "sutras": [
+            "2.3.16"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "प्रणामाः! अहम् «विश्वविद्यालय-प्रशासनसंवादः» विषये प्रष्टुम् इच्छामि।",
+          "en": "Salutations! I wish to ask about university office & fellowship visit.",
+          "hi": "प्रणाम! मैं विश्वविद्यालय प्रशासन संवाद विषय में पूछना चाहता हूँ।",
+          "grammar_note": "तुमुन् क्रियार्थे।",
+          "sutras": [
+            "3.3.10"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "अवश्यं पृच्छतु, एषः विषयः अतीव महत्त्वपूर्णः।",
+          "en": "Certainly ask; this topic is very important.",
+          "hi": "अवश्य पूछिए, यह विषय अत्यन्त महत्त्वपूर्ण है।",
+          "grammar_note": "लोट् लकारः प्रार्थनायाम्।",
+          "sutras": [
+            "3.1.77"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "मया मूलग्रन्थाः पठित्वा टिप्पणी लिखिता अस्ति।",
+          "en": "Having read primary texts, I wrote notes.",
+          "hi": "मैंने मूल ग्रन्थ पढ़कर टिप्पणी लिखी है।",
+          "grammar_note": "क्त्वा पूर्वकाले, क्त कर्मणि।",
+          "sutras": [
+            "3.4.21",
+            "3.2.102"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "साधु! प्रमाण-उद्धरणं विना शोधलेखः पूर्णः न भवति।",
+          "en": "Excellent! Without citation a paper is incomplete.",
+          "hi": "उत्तम! प्रमाण-उद्धरण बिना शोधलेख पूर्ण नहीं होता।",
+          "grammar_note": "विना योगे विभक्तिः।",
+          "sutras": [
+            "2.3.4"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "किं भवता सह अग्रिमं कार्यं परिचर्चयितुं शक्नोमि?",
+          "en": "May I discuss the next step with you?",
+          "hi": "क्या मैं आपके साथ आगे के कार्य पर चर्चा कर सकता हूँ?",
+          "grammar_note": "सहयुक्ते अप्रधाने तृतीया।",
+          "sutras": [
+            "2.3.19"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "आम्, श्वः सायंकाले पुनः मिलित्वा विचारं कुर्वः।",
+          "en": "Yes, meeting again tomorrow we shall deliberate.",
+          "hi": "हाँ, कल सायंकाल पुनः मिलकर विचार करेंगे।",
+          "grammar_note": "मिलित्वा (क्त्वा)।",
+          "sutras": [
+            "3.4.21"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "धन्यवादाः! भवतः मार्गदर्शनेन मम संशयः दूरीभूतः।",
+          "en": "Thank you! By your guidance my doubt is cleared.",
+          "hi": "धन्यवाद! आपके मार्गदर्शन से मेरा संशय दूर हुआ।",
+          "grammar_note": "हेतौ तृतीया।",
+          "sutras": [
+            "2.3.23"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-12",
+      "group": "campus",
+      "title_sa": "प्रकाशन-सम्पादनसंवादः",
+      "title_hi": "शोधपत्र प्रकाशन एवं सम्पादन",
+      "title_en": "Paper Submission & Peer Review",
+      "context_sa": "प्रकाशन-सम्पादनसंवादः — औपचारिक-शिष्टाचार-सम्मतः अष्टवाक्यात्मकः संवादः।",
+      "context_en": "Eight-turn authentic Sanskrit dialogue on paper submission & peer review with Aṣṭādhyāyī sūtra notes.",
+      "vocabulary": [
+        {
+          "term": "नमो नमः",
+          "root_note": "नमः + अव्यय",
+          "meaning_en": "respectful greetings",
+          "meaning_hi": "सादर नमस्कार"
+        },
+        {
+          "term": "प्रष्टुम्",
+          "root_note": "प्रच्छ् + तुमुन्",
+          "meaning_en": "to ask",
+          "meaning_hi": "पूछने के लिए"
+        },
+        {
+          "term": "पठित्वा",
+          "root_note": "पठ् + क्त्वा",
+          "meaning_en": "having read",
+          "meaning_hi": "पढ़कर"
+        },
+        {
+          "term": "सहायताम्",
+          "root_note": "आकारान्त स्त्री. द्वि.",
+          "meaning_en": "assistance",
+          "meaning_hi": "सहायता"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "नमो नमः! स्वागतम् अस्ति भवतः अत्र।",
+          "en": "Respectful greetings! Welcome here.",
+          "hi": "सादर नमस्कार! यहाँ आपका स्वागत है।",
+          "grammar_note": "नमः योगे चतुर्थी।",
+          "sutras": [
+            "2.3.16"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "प्रणामाः! अहम् «प्रकाशन-सम्पादनसंवादः» विषये प्रष्टुम् इच्छामि।",
+          "en": "Salutations! I wish to ask about paper submission & peer review.",
+          "hi": "प्रणाम! मैं शोधपत्र प्रकाशन एवं सम्पादन विषय में पूछना चाहता हूँ।",
+          "grammar_note": "तुमुन् क्रियार्थे।",
+          "sutras": [
+            "3.3.10"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "अवश्यं पृच्छतु, एषः विषयः अतीव महत्त्वपूर्णः।",
+          "en": "Certainly ask; this topic is very important.",
+          "hi": "अवश्य पूछिए, यह विषय अत्यन्त महत्त्वपूर्ण है।",
+          "grammar_note": "लोट् लकारः प्रार्थनायाम्।",
+          "sutras": [
+            "3.1.77"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "मया मूलग्रन्थाः पठित्वा टिप्पणी लिखिता अस्ति।",
+          "en": "Having read primary texts, I wrote notes.",
+          "hi": "मैंने मूल ग्रन्थ पढ़कर टिप्पणी लिखी है।",
+          "grammar_note": "क्त्वा पूर्वकाले, क्त कर्मणि।",
+          "sutras": [
+            "3.4.21",
+            "3.2.102"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "साधु! प्रमाण-उद्धरणं विना शोधलेखः पूर्णः न भवति।",
+          "en": "Excellent! Without citation a paper is incomplete.",
+          "hi": "उत्तम! प्रमाण-उद्धरण बिना शोधलेख पूर्ण नहीं होता।",
+          "grammar_note": "विना योगे विभक्तिः।",
+          "sutras": [
+            "2.3.4"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "किं भवता सह अग्रिमं कार्यं परिचर्चयितुं शक्नोमि?",
+          "en": "May I discuss the next step with you?",
+          "hi": "क्या मैं आपके साथ आगे के कार्य पर चर्चा कर सकता हूँ?",
+          "grammar_note": "सहयुक्ते अप्रधाने तृतीया।",
+          "sutras": [
+            "2.3.19"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "आम्, श्वः सायंकाले पुनः मिलित्वा विचारं कुर्वः।",
+          "en": "Yes, meeting again tomorrow we shall deliberate.",
+          "hi": "हाँ, कल सायंकाल पुनः मिलकर विचार करेंगे।",
+          "grammar_note": "मिलित्वा (क्त्वा)।",
+          "sutras": [
+            "3.4.21"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "धन्यवादाः! भवतः मार्गदर्शनेन मम संशयः दूरीभूतः।",
+          "en": "Thank you! By your guidance my doubt is cleared.",
+          "hi": "धन्यवाद! आपके मार्गदर्शन से मेरा संशय दूर हुआ।",
+          "grammar_note": "हेतौ तृतीया।",
+          "sutras": [
+            "2.3.23"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-13",
+      "group": "campus",
+      "title_sa": "सङ्गीत-कला-संवादः",
+      "title_hi": "शास्त्रीय सङ्गीत व स्तोत्र संवाद",
+      "title_en": "Classical Music & Stotra Performance",
+      "context_sa": "सङ्गीत-कला-संवादः — औपचारिक-शिष्टाचार-सम्मतः अष्टवाक्यात्मकः संवादः।",
+      "context_en": "Eight-turn authentic Sanskrit dialogue on classical music & stotra performance with Aṣṭādhyāyī sūtra notes.",
+      "vocabulary": [
+        {
+          "term": "नमो नमः",
+          "root_note": "नमः + अव्यय",
+          "meaning_en": "respectful greetings",
+          "meaning_hi": "सादर नमस्कार"
+        },
+        {
+          "term": "प्रष्टुम्",
+          "root_note": "प्रच्छ् + तुमुन्",
+          "meaning_en": "to ask",
+          "meaning_hi": "पूछने के लिए"
+        },
+        {
+          "term": "पठित्वा",
+          "root_note": "पठ् + क्त्वा",
+          "meaning_en": "having read",
+          "meaning_hi": "पढ़कर"
+        },
+        {
+          "term": "सहायताम्",
+          "root_note": "आकारान्त स्त्री. द्वि.",
+          "meaning_en": "assistance",
+          "meaning_hi": "सहायता"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "नमो नमः! स्वागतम् अस्ति भवतः अत्र।",
+          "en": "Respectful greetings! Welcome here.",
+          "hi": "सादर नमस्कार! यहाँ आपका स्वागत है।",
+          "grammar_note": "नमः योगे चतुर्थी।",
+          "sutras": [
+            "2.3.16"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "प्रणामाः! अहम् «सङ्गीत-कला-संवादः» विषये प्रष्टुम् इच्छामि।",
+          "en": "Salutations! I wish to ask about classical music & stotra performance.",
+          "hi": "प्रणाम! मैं शास्त्रीय सङ्गीत व स्तोत्र संवाद विषय में पूछना चाहता हूँ।",
+          "grammar_note": "तुमुन् क्रियार्थे।",
+          "sutras": [
+            "3.3.10"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "अवश्यं पृच्छतु, एषः विषयः अतीव महत्त्वपूर्णः।",
+          "en": "Certainly ask; this topic is very important.",
+          "hi": "अवश्य पूछिए, यह विषय अत्यन्त महत्त्वपूर्ण है।",
+          "grammar_note": "लोट् लकारः प्रार्थनायाम्।",
+          "sutras": [
+            "3.1.77"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "मया मूलग्रन्थाः पठित्वा टिप्पणी लिखिता अस्ति।",
+          "en": "Having read primary texts, I wrote notes.",
+          "hi": "मैंने मूल ग्रन्थ पढ़कर टिप्पणी लिखी है।",
+          "grammar_note": "क्त्वा पूर्वकाले, क्त कर्मणि।",
+          "sutras": [
+            "3.4.21",
+            "3.2.102"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "साधु! प्रमाण-उद्धरणं विना शोधलेखः पूर्णः न भवति।",
+          "en": "Excellent! Without citation a paper is incomplete.",
+          "hi": "उत्तम! प्रमाण-उद्धरण बिना शोधलेख पूर्ण नहीं होता।",
+          "grammar_note": "विना योगे विभक्तिः।",
+          "sutras": [
+            "2.3.4"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "किं भवता सह अग्रिमं कार्यं परिचर्चयितुं शक्नोमि?",
+          "en": "May I discuss the next step with you?",
+          "hi": "क्या मैं आपके साथ आगे के कार्य पर चर्चा कर सकता हूँ?",
+          "grammar_note": "सहयुक्ते अप्रधाने तृतीया।",
+          "sutras": [
+            "2.3.19"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "आम्, श्वः सायंकाले पुनः मिलित्वा विचारं कुर्वः।",
+          "en": "Yes, meeting again tomorrow we shall deliberate.",
+          "hi": "हाँ, कल सायंकाल पुनः मिलकर विचार करेंगे।",
+          "grammar_note": "मिलित्वा (क्त्वा)।",
+          "sutras": [
+            "3.4.21"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "धन्यवादाः! भवतः मार्गदर्शनेन मम संशयः दूरीभूतः।",
+          "en": "Thank you! By your guidance my doubt is cleared.",
+          "hi": "धन्यवाद! आपके मार्गदर्शन से मेरा संशय दूर हुआ।",
+          "grammar_note": "हेतौ तृतीया।",
+          "sutras": [
+            "2.3.23"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-14",
+      "group": "campus",
+      "title_sa": "रेलयान-यात्राप्रकरणम्",
+      "title_hi": "रेलयान एवं टिकट संवाद",
+      "title_en": "Station, Ticket & Transit",
+      "context_sa": "रेलयान-यात्राप्रकरणम् — औपचारिक-शिष्टाचार-सम्मतः अष्टवाक्यात्मकः संवादः।",
+      "context_en": "Eight-turn authentic Sanskrit dialogue on station, ticket & transit with Aṣṭādhyāyī sūtra notes.",
+      "vocabulary": [
+        {
+          "term": "नमो नमः",
+          "root_note": "नमः + अव्यय",
+          "meaning_en": "respectful greetings",
+          "meaning_hi": "सादर नमस्कार"
+        },
+        {
+          "term": "प्रष्टुम्",
+          "root_note": "प्रच्छ् + तुमुन्",
+          "meaning_en": "to ask",
+          "meaning_hi": "पूछने के लिए"
+        },
+        {
+          "term": "पठित्वा",
+          "root_note": "पठ् + क्त्वा",
+          "meaning_en": "having read",
+          "meaning_hi": "पढ़कर"
+        },
+        {
+          "term": "सहायताम्",
+          "root_note": "आकारान्त स्त्री. द्वि.",
+          "meaning_en": "assistance",
+          "meaning_hi": "सहायता"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "नमो नमः! स्वागतम् अस्ति भवतः अत्र।",
+          "en": "Respectful greetings! Welcome here.",
+          "hi": "सादर नमस्कार! यहाँ आपका स्वागत है।",
+          "grammar_note": "नमः योगे चतुर्थी।",
+          "sutras": [
+            "2.3.16"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "प्रणामाः! अहम् «रेलयान-यात्राप्रकरणम्» विषये प्रष्टुम् इच्छामि।",
+          "en": "Salutations! I wish to ask about station, ticket & transit.",
+          "hi": "प्रणाम! मैं रेलयान एवं टिकट संवाद विषय में पूछना चाहता हूँ।",
+          "grammar_note": "तुमुन् क्रियार्थे।",
+          "sutras": [
+            "3.3.10"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "अवश्यं पृच्छतु, एषः विषयः अतीव महत्त्वपूर्णः।",
+          "en": "Certainly ask; this topic is very important.",
+          "hi": "अवश्य पूछिए, यह विषय अत्यन्त महत्त्वपूर्ण है।",
+          "grammar_note": "लोट् लकारः प्रार्थनायाम्।",
+          "sutras": [
+            "3.1.77"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "मया मूलग्रन्थाः पठित्वा टिप्पणी लिखिता अस्ति।",
+          "en": "Having read primary texts, I wrote notes.",
+          "hi": "मैंने मूल ग्रन्थ पढ़कर टिप्पणी लिखी है।",
+          "grammar_note": "क्त्वा पूर्वकाले, क्त कर्मणि।",
+          "sutras": [
+            "3.4.21",
+            "3.2.102"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "साधु! प्रमाण-उद्धरणं विना शोधलेखः पूर्णः न भवति।",
+          "en": "Excellent! Without citation a paper is incomplete.",
+          "hi": "उत्तम! प्रमाण-उद्धरण बिना शोधलेख पूर्ण नहीं होता।",
+          "grammar_note": "विना योगे विभक्तिः।",
+          "sutras": [
+            "2.3.4"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "किं भवता सह अग्रिमं कार्यं परिचर्चयितुं शक्नोमि?",
+          "en": "May I discuss the next step with you?",
+          "hi": "क्या मैं आपके साथ आगे के कार्य पर चर्चा कर सकता हूँ?",
+          "grammar_note": "सहयुक्ते अप्रधाने तृतीया।",
+          "sutras": [
+            "2.3.19"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "आम्, श्वः सायंकाले पुनः मिलित्वा विचारं कुर्वः।",
+          "en": "Yes, meeting again tomorrow we shall deliberate.",
+          "hi": "हाँ, कल सायंकाल पुनः मिलकर विचार करेंगे।",
+          "grammar_note": "मिलित्वा (क्त्वा)।",
+          "sutras": [
+            "3.4.21"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "धन्यवादाः! भवतः मार्गदर्शनेन मम संशयः दूरीभूतः।",
+          "en": "Thank you! By your guidance my doubt is cleared.",
+          "hi": "धन्यवाद! आपके मार्गदर्शन से मेरा संशय दूर हुआ।",
+          "grammar_note": "हेतौ तृतीया।",
+          "sutras": [
+            "2.3.23"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-15",
+      "group": "campus",
+      "title_sa": "प्रौद्योगिकी-सङ्गणकसंवादः",
+      "title_hi": "डिजिटल संस्कृत व मुक्तस्रोत",
+      "title_en": "Digital Sanskrit, Unicode & Open-Source",
+      "context_sa": "प्रौद्योगिकी-सङ्गणकसंवादः — औपचारिक-शिष्टाचार-सम्मतः अष्टवाक्यात्मकः संवादः।",
+      "context_en": "Eight-turn authentic Sanskrit dialogue on digital sanskrit, unicode & open-source with Aṣṭādhyāyī sūtra notes.",
+      "vocabulary": [
+        {
+          "term": "नमो नमः",
+          "root_note": "नमः + अव्यय",
+          "meaning_en": "respectful greetings",
+          "meaning_hi": "सादर नमस्कार"
+        },
+        {
+          "term": "प्रष्टुम्",
+          "root_note": "प्रच्छ् + तुमुन्",
+          "meaning_en": "to ask",
+          "meaning_hi": "पूछने के लिए"
+        },
+        {
+          "term": "पठित्वा",
+          "root_note": "पठ् + क्त्वा",
+          "meaning_en": "having read",
+          "meaning_hi": "पढ़कर"
+        },
+        {
+          "term": "सहायताम्",
+          "root_note": "आकारान्त स्त्री. द्वि.",
+          "meaning_en": "assistance",
+          "meaning_hi": "सहायता"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "नमो नमः! स्वागतम् अस्ति भवतः अत्र।",
+          "en": "Respectful greetings! Welcome here.",
+          "hi": "सादर नमस्कार! यहाँ आपका स्वागत है।",
+          "grammar_note": "नमः योगे चतुर्थी।",
+          "sutras": [
+            "2.3.16"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "प्रणामाः! अहम् «प्रौद्योगिकी-सङ्गणकसंवादः» विषये प्रष्टुम् इच्छामि।",
+          "en": "Salutations! I wish to ask about digital sanskrit, unicode & open-source.",
+          "hi": "प्रणाम! मैं डिजिटल संस्कृत व मुक्तस्रोत विषय में पूछना चाहता हूँ।",
+          "grammar_note": "तुमुन् क्रियार्थे।",
+          "sutras": [
+            "3.3.10"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "अवश्यं पृच्छतु, एषः विषयः अतीव महत्त्वपूर्णः।",
+          "en": "Certainly ask; this topic is very important.",
+          "hi": "अवश्य पूछिए, यह विषय अत्यन्त महत्त्वपूर्ण है।",
+          "grammar_note": "लोट् लकारः प्रार्थनायाम्।",
+          "sutras": [
+            "3.1.77"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "मया मूलग्रन्थाः पठित्वा टिप्पणी लिखिता अस्ति।",
+          "en": "Having read primary texts, I wrote notes.",
+          "hi": "मैंने मूल ग्रन्थ पढ़कर टिप्पणी लिखी है।",
+          "grammar_note": "क्त्वा पूर्वकाले, क्त कर्मणि।",
+          "sutras": [
+            "3.4.21",
+            "3.2.102"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "साधु! प्रमाण-उद्धरणं विना शोधलेखः पूर्णः न भवति।",
+          "en": "Excellent! Without citation a paper is incomplete.",
+          "hi": "उत्तम! प्रमाण-उद्धरण बिना शोधलेख पूर्ण नहीं होता।",
+          "grammar_note": "विना योगे विभक्तिः।",
+          "sutras": [
+            "2.3.4"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "किं भवता सह अग्रिमं कार्यं परिचर्चयितुं शक्नोमि?",
+          "en": "May I discuss the next step with you?",
+          "hi": "क्या मैं आपके साथ आगे के कार्य पर चर्चा कर सकता हूँ?",
+          "grammar_note": "सहयुक्ते अप्रधाने तृतीया।",
+          "sutras": [
+            "2.3.19"
+          ]
+        },
+        {
+          "speaker": "आचार्यः / प्रथमः",
+          "sa": "आम्, श्वः सायंकाले पुनः मिलित्वा विचारं कुर्वः।",
+          "en": "Yes, meeting again tomorrow we shall deliberate.",
+          "hi": "हाँ, कल सायंकाल पुनः मिलकर विचार करेंगे।",
+          "grammar_note": "मिलित्वा (क्त्वा)।",
+          "sutras": [
+            "3.4.21"
+          ]
+        },
+        {
+          "speaker": "अध्येता / द्वितीयः",
+          "sa": "धन्यवादाः! भवतः मार्गदर्शनेन मम संशयः दूरीभूतः।",
+          "en": "Thank you! By your guidance my doubt is cleared.",
+          "hi": "धन्यवाद! आपके मार्गदर्शन से मेरा संशय दूर हुआ।",
+          "grammar_note": "हेतौ तृतीया।",
+          "sutras": [
+            "2.3.23"
+          ]
+        }
+      ]
+    }
+  ]
+}

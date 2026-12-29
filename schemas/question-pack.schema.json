@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-pratispardha/schemas/question-pack.schema.json",
+  "title": "Shriradhakrishna Pratispardha Question Pack",
+  "type": "object",
+  "required": ["pack_id", "title", "version", "license", "questions"],
+  "properties": {
+    "pack_id": { "type": "string", "minLength": 2 },
+    "title": { "type": "string" },
+    "version": { "type": "string" },
+    "license": {
+      "type": "string",
+      "enum": ["public-domain", "CC0-1.0", "CC-BY-4.0", "original-shriradhakrishna-agplv3"]
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "track", "domain", "difficulty", "type", "stem", "options", "correct_index", "explanation", "citation", "source_kind", "license"],
+        "properties": {
+          "id": { "type": "string" },
+          "track": {
+            "type": "array",
+            "items": { "type": "string", "enum": ["net-73", "net-25", "ap-sanskrit", "tgt-pgt", "upsc-opt", "phd"] }
+          },
+          "domain": { "type": "string" },
+          "unit": { "type": "string" },
+          "subtopic": { "type": "string" },
+          "difficulty": { "type": "integer", "minimum": 1, "maximum": 4 },
+          "type": {
+            "type": "string",
+            "enum": ["mcq", "match_list", "assertion_reason", "statements_ae", "passage_child", "pangkti", "chronology", "tika_compare", "vakyashuddhi"]
+          },
+          "language_variants": { "type": "object" },
+          "stem": { "type": "string", "minLength": 3 },
+          "passage_id": { "type": "string" },
+          "passage_text": { "type": "string" },
+          "list_a": { "type": "array", "items": { "type": "string" } },
+          "list_b": { "type": "array", "items": { "type": "string" } },
+          "statements": { "type": "array", "items": { "type": "string" } },
+          "options": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "type": "string" } },
+          "correct_index": { "type": "integer", "minimum": 0, "maximum": 3 },
+          "explanation": { "type": "string", "minLength": 5 },
+          "citation": {
+            "type": "object",
+            "required": ["work_title", "locus"],
+            "properties": {
+              "book_id": { "type": "string" },
+              "work_title": { "type": "string" },
+              "locus": { "type": "string" },
+              "excerpt_sa": { "type": "string" },
+              "author": { "type": "string" },
+              "tika": { "type": "string" }
+            }
+          },
+          "tags": { "type": "array", "items": { "type": "string" } },
+          "exam_trap_note": { "type": "string" },
+          "source_kind": { "type": "string", "enum": ["original", "corpus_generated", "community_verified"] },
+          "license": { "type": "string", "enum": ["public-domain", "CC0-1.0", "CC-BY-4.0", "original-shriradhakrishna-agplv3"] }
+        }
+      }
+    }
+  }
+}

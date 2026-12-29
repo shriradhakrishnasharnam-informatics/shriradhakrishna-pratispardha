@@ -1,0 +1,1931 @@
+{
+  "license": "original-shriradhakrishna-agplv3",
+  "entries": [
+    {
+      "word": "धर्म",
+      "gender": "पुं.",
+      "varga": "धर्मशास्त्र",
+      "meaning_en": "duty, righteousness, law",
+      "meaning_hi": "धर्म, कर्तव्य, न्याय",
+      "meaning_sa": "धारणाद्धर्म इत्याहुः",
+      "citation": "महाभारत 12.109.11"
+    },
+    {
+      "word": "अर्थ",
+      "gender": "पुं.",
+      "varga": "पुरुषार्थ",
+      "meaning_en": "meaning, wealth, purpose",
+      "meaning_hi": "अर्थ, धन, प्रयोजन",
+      "meaning_sa": "अर्थ्यते इति अर्थः",
+      "citation": "कौटिल्य"
+    },
+    {
+      "word": "काम",
+      "gender": "पुं.",
+      "varga": "पुरुषार्थ",
+      "meaning_en": "desire, aesthetic pleasure",
+      "meaning_hi": "इच्छा, कामना",
+      "meaning_sa": "कामयते इति कामः",
+      "citation": "कामसूत्र"
+    },
+    {
+      "word": "मोक्ष",
+      "gender": "पुं.",
+      "varga": "दर्शन",
+      "meaning_en": "liberation, ultimate release",
+      "meaning_hi": "मुक्ति, परम निःश्रेयस",
+      "meaning_sa": "आत्यन्तिकदुःखनिवृत्तिः",
+      "citation": "न्यायसूत्र"
+    },
+    {
+      "word": "प्रमाण",
+      "gender": "नपुं.",
+      "varga": "तर्कशास्त्र",
+      "meaning_en": "valid means of knowledge",
+      "meaning_hi": "ज्ञान का वैध साधन",
+      "meaning_sa": "प्रमाकरणं प्रमाणम्",
+      "citation": "तर्कसङ्ग्रह"
+    },
+    {
+      "word": "प्रमेय",
+      "gender": "नपुं.",
+      "varga": "दर्शन",
+      "meaning_en": "object of valid knowledge",
+      "meaning_hi": "जानने योग्य विषय",
+      "meaning_sa": "प्रमाविषयः प्रमेयम्",
+      "citation": "न्यायसूत्र"
+    },
+    {
+      "word": "प्रत्यक्ष",
+      "gender": "नपुं.",
+      "varga": "प्रमाण",
+      "meaning_en": "direct perception",
+      "meaning_hi": "इन्द्रिय-सन्निकर्षजन्य ज्ञान",
+      "meaning_sa": "इन्द्रियार्थसन्निकर्षोत्पन्नं ज्ञानम्",
+      "citation": "न्यायसूत्र 1.1.4"
+    },
+    {
+      "word": "अनुमान",
+      "gender": "नपुं.",
+      "varga": "प्रमाण",
+      "meaning_en": "inference via hetu/vyāpti",
+      "meaning_hi": "व्याप्ति-आधारित अनुमान",
+      "meaning_sa": "तत्पूर्वकं त्रिविधमनुमानम्",
+      "citation": "न्यायसूत्र 1.1.5"
+    },
+    {
+      "word": "उपमान",
+      "gender": "नपुं.",
+      "varga": "प्रमाण",
+      "meaning_en": "comparison / analogy",
+      "meaning_hi": "सादृश्य द्वारा ज्ञान",
+      "meaning_sa": "प्रसिद्धसाधर्म्यात्साध्यसाधनम्",
+      "citation": "न्यायसूत्र 1.1.6"
+    },
+    {
+      "word": "शब्द",
+      "gender": "पुं.",
+      "varga": "प्रमाण",
+      "meaning_en": "verbal testimony",
+      "meaning_hi": "आप्तवचन / शब्दप्रमाण",
+      "meaning_sa": "आप्तोपदेशः शब्दः",
+      "citation": "न्यायसूत्र 1.1.7"
+    },
+    {
+      "word": "व्याप्ति",
+      "gender": "स्त्री.",
+      "varga": "न्याय",
+      "meaning_en": "invariable concomitance",
+      "meaning_hi": "नियत साहचर्य (हेतु-साध्य)",
+      "meaning_sa": "साहचर्यनियमो व्याप्तिः",
+      "citation": "तर्कसङ्ग्रह"
+    },
+    {
+      "word": "हेत्वाभास",
+      "gender": "पुं.",
+      "varga": "न्याय",
+      "meaning_en": "fallacy of reason",
+      "meaning_hi": "हेतु के आभास (5 प्रकार)",
+      "meaning_sa": "हेतुवदाभासमानाः",
+      "citation": "तर्कसङ्ग्रह"
+    },
+    {
+      "word": "अध्यास",
+      "gender": "पुं.",
+      "varga": "वेदान्त",
+      "meaning_en": "superimposition",
+      "meaning_hi": "अतस्मिंस्तद्बुद्धिः",
+      "meaning_sa": "स्मृतिरूपः परत्र पूर्वदृष्टावभासः",
+      "citation": "अध्यासभाष्य"
+    },
+    {
+      "word": "विवर्त",
+      "gender": "पुं.",
+      "varga": "अद्वैत",
+      "meaning_en": "apparent transformation",
+      "meaning_hi": "अतत्त्वतोऽन्यथाप्रथा",
+      "meaning_sa": "रज्जुसर्पवत्",
+      "citation": "वेदान्तसार"
+    },
+    {
+      "word": "परिणाम",
+      "gender": "पुं.",
+      "varga": "सांख्य",
+      "meaning_en": "real transformation",
+      "meaning_hi": "वास्तविक रूपान्तरण",
+      "meaning_sa": "क्षीरदधिवत्",
+      "citation": "सांख्यकारिका"
+    },
+    {
+      "word": "प्रकृति",
+      "gender": "स्त्री.",
+      "varga": "सांख्य",
+      "meaning_en": "primordial nature (3 guṇas)",
+      "meaning_hi": "त्रिगुणात्मिका मूल प्रकृति",
+      "meaning_sa": "सत्त्वरजस्तमसां साम्यावस्था",
+      "citation": "सांख्यकारिका"
+    },
+    {
+      "word": "पुरुष",
+      "gender": "पुं.",
+      "varga": "सांख्य",
+      "meaning_en": "pure witnessing consciousness",
+      "meaning_hi": "चेतन द्रष्टा आत्मा",
+      "meaning_sa": "त्रिगुणातीतश्चेतनः",
+      "citation": "सांख्यकारिका"
+    },
+    {
+      "word": "सत्कार्यवाद",
+      "gender": "पुं.",
+      "varga": "सांख्य",
+      "meaning_en": "effect pre-exists in cause",
+      "meaning_hi": "कार्य की कारण में पूर्वसत्ता",
+      "meaning_sa": "असदकरणात्...",
+      "citation": "सांख्यकारिका 9"
+    },
+    {
+      "word": "असत्कार्यवाद",
+      "gender": "पुं.",
+      "varga": "न्याय-वैशेषिक",
+      "meaning_en": "effect is newly produced",
+      "meaning_hi": "आरम्भवाद (नूतन उत्पत्ति)",
+      "meaning_sa": "कारणविलक्षणं कार्यम्",
+      "citation": "न्यायसूत्र"
+    },
+    {
+      "word": "समवाय",
+      "gender": "पुं.",
+      "varga": "वैशेषिक",
+      "meaning_en": "inherence relation",
+      "meaning_hi": "नित्य सम्बन्ध",
+      "meaning_sa": "अयुतसिद्धानां सम्बन्धः",
+      "citation": "तर्कसङ्ग्रह"
+    },
+    {
+      "word": "अभाव",
+      "gender": "पुं.",
+      "varga": "वैशेषिक",
+      "meaning_en": "non-existence (4 kinds)",
+      "meaning_hi": "प्राग्-प्रध्वंस-अत्यन्त-अन्योन्य",
+      "meaning_sa": "चतुर्विधोऽभावः",
+      "citation": "तर्कसङ्ग्रह"
+    },
+    {
+      "word": "द्रव्य",
+      "gender": "नपुं.",
+      "varga": "वैशेषिक",
+      "meaning_en": "substance (9 types)",
+      "meaning_hi": "पृथिव्यादि नव द्रव्याणि",
+      "meaning_sa": "क्रियागुणवत् समवायिकारणम्",
+      "citation": "वैशेषिकसूत्र"
+    },
+    {
+      "word": "रस",
+      "gender": "पुं.",
+      "varga": "काव्यशास्त्र",
+      "meaning_en": "aesthetic essence / sentiment",
+      "meaning_hi": "काव्यानन्द (रस)",
+      "meaning_sa": "आस्वाद्यत्वाद्रसः",
+      "citation": "नाट्यशास्त्र"
+    },
+    {
+      "word": "ध्वनि",
+      "gender": "पुं.",
+      "varga": "काव्यशास्त्र",
+      "meaning_en": "suggestion / resonance",
+      "meaning_hi": "व्यङ्ग्यार्थ की प्रधानता",
+      "meaning_sa": "काव्यस्यात्मा ध्वनिः",
+      "citation": "ध्वन्यालोक"
+    },
+    {
+      "word": "व्यञ्जना",
+      "gender": "स्त्री.",
+      "varga": "काव्यशास्त्र",
+      "meaning_en": "suggestive power of words",
+      "meaning_hi": "अभिधा-लक्षणा से भिन्न शक्ति",
+      "meaning_sa": "व्यञ्जनव्यापारः",
+      "citation": "काव्यप्रकाश"
+    },
+    {
+      "word": "अभिधा",
+      "gender": "स्त्री.",
+      "varga": "काव्यशास्त्र",
+      "meaning_en": "primary literal denotation",
+      "meaning_hi": "साक्षात् सङ्केतित अर्थशक्ति",
+      "meaning_sa": "साक्षात्सङ्केतितं योऽर्थमभिधत्ते",
+      "citation": "काव्यप्रकाश"
+    },
+    {
+      "word": "लक्षणा",
+      "gender": "स्त्री.",
+      "varga": "काव्यशास्त्र",
+      "meaning_en": "secondary indication",
+      "meaning_hi": "मुख्यार्थबाधे रूढि/प्रयोजनार्थ",
+      "meaning_sa": "मुख्यार्थबाधे तद्योगे...",
+      "citation": "काव्यप्रकाश"
+    },
+    {
+      "word": "वक्रोक्ति",
+      "gender": "स्त्री.",
+      "varga": "काव्यशास्त्र",
+      "meaning_en": "oblique artistic expression",
+      "meaning_hi": "विदग्धभङ्गीभणितिः",
+      "meaning_sa": "काव्यस्य जीवितम्",
+      "citation": "वक्रोक्तिजीवित"
+    },
+    {
+      "word": "औचित्य",
+      "gender": "नपुं.",
+      "varga": "काव्यशास्त्र",
+      "meaning_en": "propriety / decorum",
+      "meaning_hi": "उचित का भाव (रसजीवित)",
+      "meaning_sa": "औचित्यं रससिद्धस्य स्थिरं काव्यस्य जीवितम्",
+      "citation": "औचित्यविचारचर्चा"
+    },
+    {
+      "word": "अलंकार",
+      "gender": "पुं.",
+      "varga": "काव्यशास्त्र",
+      "meaning_en": "poetic ornament / figure",
+      "meaning_hi": "काव्यशोभाकर धर्म",
+      "meaning_sa": "काव्यशोभाकरान् धर्मान्",
+      "citation": "काव्यादर्श"
+    },
+    {
+      "word": "रीति",
+      "gender": "स्त्री.",
+      "varga": "काव्यशास्त्र",
+      "meaning_en": "literary style / diction",
+      "meaning_hi": "विशिष्टा पदरचना",
+      "meaning_sa": "रीतिरात्मा काव्यस्य",
+      "citation": "काव्यालंकारसूत्रवृत्ति"
+    },
+    {
+      "word": "नायक",
+      "gender": "पुं.",
+      "varga": "नाट्यशास्त्र",
+      "meaning_en": "dramatic hero (4 types)",
+      "meaning_hi": "धीरोदात्त, धीरललित, धीरप्रशान्त, धीरोद्धत",
+      "meaning_sa": "चतुर्विधो नायकः",
+      "citation": "दशरूपक"
+    },
+    {
+      "word": "सन्धि",
+      "gender": "पुं.",
+      "varga": "व्याकरण/नाट्य",
+      "meaning_en": "junction / dramatic juncture",
+      "meaning_hi": "वर्णमेल अथवा मुख-प्रतिमुखादि 5 सन्धि",
+      "meaning_sa": "परः सन्निकर्षः संहिता",
+      "citation": "अष्टाध्यायी 1.4.109"
+    },
+    {
+      "word": "समास",
+      "gender": "पुं.",
+      "varga": "व्याकरण",
+      "meaning_en": "nominal compound",
+      "meaning_hi": "समसनम् (संक्षेपणम्)",
+      "meaning_sa": "सम्बद्धपदानामेकपदीभावः",
+      "citation": "अष्टाध्यायी 2.1.3"
+    },
+    {
+      "word": "कारक",
+      "gender": "नपुं.",
+      "varga": "व्याकरण",
+      "meaning_en": "syntactic semantic role",
+      "meaning_hi": "क्रियाजनकम् (6 कारक)",
+      "meaning_sa": "क्रियान्वयि कारकम्",
+      "citation": "अष्टाध्यायी 1.4.23"
+    },
+    {
+      "word": "प्रातिपदिक",
+      "gender": "नपुं.",
+      "varga": "व्याकरण",
+      "meaning_en": "nominal stem",
+      "meaning_hi": "अर्थवान् धातुप्रत्ययरहित शब्द",
+      "meaning_sa": "अर्थवदधातुरप्रत्ययः",
+      "citation": "अष्टाध्यायी 1.2.45"
+    },
+    {
+      "word": "प्रत्याहार",
+      "gender": "पुं.",
+      "varga": "व्याकरण",
+      "meaning_en": "abbreviated sound class",
+      "meaning_hi": "माहेश्वरसूत्र संक्षेप",
+      "meaning_sa": "आदिरन्त्येन सहेता",
+      "citation": "अष्टाध्यायी 1.1.71"
+    },
+    {
+      "word": "उदात्त",
+      "gender": "पुं.",
+      "varga": "वैदिक/व्याकरण",
+      "meaning_en": "high pitch accent",
+      "meaning_hi": "उच्चस्वरित उच्चारण",
+      "meaning_sa": "उच्चैरुदात्तः",
+      "citation": "अष्टाध्यायी 1.2.29"
+    },
+    {
+      "word": "अनुदात्त",
+      "gender": "पुं.",
+      "varga": "वैदिक/व्याकरण",
+      "meaning_en": "low pitch accent",
+      "meaning_hi": "निम्न स्वर",
+      "meaning_sa": "नीचैरनुदात्तः",
+      "citation": "अष्टाध्यायी 1.2.30"
+    },
+    {
+      "word": "स्वरित",
+      "gender": "पुं.",
+      "varga": "वैदिक/व्याकरण",
+      "meaning_en": "circumflex pitch accent",
+      "meaning_hi": "उदात्त-अनुदात्त समाहार",
+      "meaning_sa": "समाहारः स्वरितः",
+      "citation": "अष्टाध्यायी 1.2.31"
+    },
+    {
+      "word": "ऋत",
+      "gender": "नपुं.",
+      "varga": "वैदिक",
+      "meaning_en": "cosmic order / moral truth",
+      "meaning_hi": "ब्रह्माण्डीय नियम व सत्य",
+      "meaning_sa": "ऋतस्य पन्थाः",
+      "citation": "ऋग्वेद"
+    },
+    {
+      "word": "यज्ञ",
+      "gender": "पुं.",
+      "varga": "वैदिक",
+      "meaning_en": "sacred offering / ritual",
+      "meaning_hi": "देवतोद्देशेन द्रव्यत्यागः",
+      "meaning_sa": "यज्ञो वै श्रेष्ठतमं कर्म",
+      "citation": "शतपथब्राह्मण"
+    },
+    {
+      "word": "उपनिषद्",
+      "gender": "स्त्री.",
+      "varga": "वैदिक",
+      "meaning_en": "secret philosophical teaching",
+      "meaning_hi": "ब्रह्मविद्यापरक ग्रन्थ",
+      "meaning_sa": "वेदान्त",
+      "citation": "वेद"
+    },
+    {
+      "word": "निरुक्त",
+      "gender": "नपुं.",
+      "varga": "वेदाङ्ग",
+      "meaning_en": "etymology (Yāska)",
+      "meaning_hi": "निघण्टु-भाष्य (अर्थविज्ञान)",
+      "meaning_sa": "अर्थावबोधनम्",
+      "citation": "यास्क"
+    },
+    {
+      "word": "छन्दस्",
+      "gender": "नपुं.",
+      "varga": "वेदाङ्ग",
+      "meaning_en": "prosody / meter",
+      "meaning_hi": "यदक्षरपरिमाणं तच्छन्दः",
+      "meaning_sa": "पिङ्गलसूत्र",
+      "citation": "वेद"
+    },
+    {
+      "word": "प्रतीत्यसमुत्पाद",
+      "gender": "पुं.",
+      "varga": "बौद्धदर्शन",
+      "meaning_en": "dependent origination",
+      "meaning_hi": "हेतु-प्रत्यय-आधारित उत्पत्ति",
+      "meaning_sa": "अस्मिन् सति इदं भवति",
+      "citation": "माध्यमिक"
+    },
+    {
+      "word": "स्याद्वाद",
+      "gender": "पुं.",
+      "varga": "जैनदर्शन",
+      "meaning_en": "conditional predication",
+      "meaning_hi": "सप्तभङ्गीनय",
+      "meaning_sa": "कथञ्चिदस्ति",
+      "citation": "जैनदर्शन"
+    },
+    {
+      "word": "अनेकान्तवाद",
+      "gender": "पुं.",
+      "varga": "जैनदर्शन",
+      "meaning_en": "non-absolutism / many-sidedness",
+      "meaning_hi": "वस्तु के अनेक धर्म",
+      "meaning_sa": "अनेकधर्मात्मकं वस्तु",
+      "citation": "जैनदर्शन"
+    },
+    {
+      "word": "शून्यता",
+      "gender": "स्त्री.",
+      "varga": "बौद्धदर्शन",
+      "meaning_en": "emptiness of inherent essence",
+      "meaning_hi": "निःस्वभावता",
+      "meaning_sa": "नागार्जुन",
+      "citation": "मूलमाध्यमककारिका"
+    },
+    {
+      "word": "अपोह",
+      "gender": "पुं.",
+      "varga": "बौद्धदर्शन",
+      "meaning_en": "exclusion theory of meaning",
+      "meaning_hi": "अतद्व्यावृत्तिः (दिङ्नाग)",
+      "meaning_sa": "शब्दार्थः अपोहः",
+      "citation": "प्रमाणसमुच्चय"
+    },
+    {
+      "word": "प्रतिभा",
+      "gender": "स्त्री.",
+      "varga": "काव्य/व्याकरण",
+      "meaning_en": "creative intuition / flash",
+      "meaning_hi": "नवनवोन्मेषशालिनी प्रज्ञा",
+      "meaning_sa": "प्रज्ञा नवनवोन्मेषशालिनी",
+      "citation": "भट्टतौत"
+    },
+    {
+      "word": "स्फोट",
+      "gender": "पुं.",
+      "varga": "व्याकरण",
+      "meaning_en": "meaning-bearing indivisible unit",
+      "meaning_hi": "अर्थप्रकाशक नित्यशब्द (भर्तृहरि)",
+      "meaning_sa": "स्फुटत्यर्थोऽस्मादिति स्फोटः",
+      "citation": "वाक्यपदीयम्"
+    },
+    {
+      "word": "अवच्छेदक",
+      "gender": "पुं.",
+      "varga": "नव्यन्याय",
+      "meaning_en": "limitor / delimiter",
+      "meaning_hi": "विशेषता-नियामक धर्म",
+      "meaning_sa": "अवच्छेदकता",
+      "citation": "तत्त्वचिन्तामणि"
+    },
+    {
+      "word": "प्रतियोगी",
+      "gender": "पुं.",
+      "varga": "नव्यन्याय",
+      "meaning_en": "counter-correlate of absence",
+      "meaning_hi": "अभाव का निषेध्य",
+      "meaning_sa": "घटाभावप्रतियोगी घटः",
+      "citation": "तर्कसङ्ग्रह"
+    },
+    {
+      "word": "सत्त्व",
+      "gender": "नपुं.",
+      "varga": "सांख्य",
+      "meaning_en": "luminosity / harmony guṇa",
+      "meaning_hi": "प्रकाशक एवं लघु गुण",
+      "meaning_sa": "सत्त्वं लघु प्रकाशकमिष्टम्",
+      "citation": "सांख्यकारिका 13"
+    },
+    {
+      "word": "रजस्",
+      "gender": "नपुं.",
+      "varga": "सांख्य",
+      "meaning_en": "activity / dynamism guṇa",
+      "meaning_hi": "प्रवर्तक एवं चञ्चल गुण",
+      "meaning_sa": "उपष्टम्भकं चलं च रजः",
+      "citation": "सांख्यकारिका 13"
+    },
+    {
+      "word": "तमस्",
+      "gender": "नपुं.",
+      "varga": "सांख्य",
+      "meaning_en": "inertia / darkness guṇa",
+      "meaning_hi": "गुरु एवं आवरणक गुण",
+      "meaning_sa": "गुरु वरणकमेव तमः",
+      "citation": "सांख्यकारिका 13"
+    },
+    {
+      "word": "सप्तभङ्गी",
+      "gender": "स्त्री.",
+      "varga": "जैनदर्शन",
+      "meaning_en": "sevenfold predication",
+      "meaning_hi": "स्यादस्ति आदि सप्त नय",
+      "meaning_sa": "जैनतर्कशास्त्र",
+      "citation": "जैन"
+    },
+    {
+      "word": "त्रिवर्ग",
+      "gender": "पुं.",
+      "varga": "धर्मशास्त्र",
+      "meaning_en": "three worldly aims",
+      "meaning_hi": "धर्म, अर्थ, काम",
+      "meaning_sa": "त्रिवर्गसाधनम्",
+      "citation": "कौटिल्य"
+    },
+    {
+      "word": "पुरुषार्थ",
+      "gender": "पुं.",
+      "varga": "भारतीय संस्कृति",
+      "meaning_en": "four aims of human life",
+      "meaning_hi": "धर्म, अर्थ, काम, मोक्ष",
+      "meaning_sa": "चतुर्वर्गः",
+      "citation": "शास्त्र"
+    },
+    {
+      "word": "आचार्य",
+      "gender": "पुं.",
+      "varga": "शिक्षा",
+      "meaning_en": "preceptor / scholar-teacher",
+      "meaning_hi": "आचारं ग्राहयतीति",
+      "meaning_sa": "आचिनोति शास्त्रार्थान्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "शिष्य",
+      "gender": "पुं.",
+      "varga": "शिक्षा",
+      "meaning_en": "disciple / student",
+      "meaning_hi": "शासितुं योग्यः",
+      "meaning_sa": "अध्येता",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "गुरु",
+      "gender": "पुं.",
+      "varga": "शिक्षा",
+      "meaning_en": "teacher / heavy syllable",
+      "meaning_hi": "तमसो निवारकः / दीर्घः",
+      "meaning_sa": "गुरवे नमः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "विद्या",
+      "gender": "स्त्री.",
+      "varga": "ज्ञान",
+      "meaning_en": "learning / knowledge",
+      "meaning_hi": "सा विद्या या विमुक्तये",
+      "meaning_sa": "अध्ययनम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "अविद्या",
+      "gender": "स्त्री.",
+      "varga": "दर्शन",
+      "meaning_en": "ignorance / nescience",
+      "meaning_hi": "अध्यासहेतुः",
+      "meaning_sa": "माया",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "प्रज्ञा",
+      "gender": "स्त्री.",
+      "varga": "दर्शन",
+      "meaning_en": "discriminative wisdom",
+      "meaning_hi": "सूक्ष्मविवेकबुद्धिः",
+      "meaning_sa": "ऋतम्भरा प्रज्ञा",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "संकल्प",
+      "gender": "पुं.",
+      "varga": "साधना",
+      "meaning_en": "solemn vow / resolve",
+      "meaning_hi": "दृढ निश्चय / पूजा-संकल्प",
+      "meaning_sa": "सङ्कल्पः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "मन्त्र",
+      "gender": "पुं.",
+      "varga": "वैदिक",
+      "meaning_en": "sacred utterance",
+      "meaning_hi": "मननात् त्रायते इति",
+      "meaning_sa": "वेदवाक्यम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "सूक्त",
+      "gender": "नपुं.",
+      "varga": "वैदिक",
+      "meaning_en": "well-spoken Vedic hymn",
+      "meaning_hi": "ऋग्वेदीय मन्त्रसमूह",
+      "meaning_sa": "सु + उक्त",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "ब्राह्मण",
+      "gender": "नपुं.",
+      "varga": "वैदिक",
+      "meaning_en": "Vedic ritual prose treatise",
+      "meaning_hi": "कर्मकाण्ड-व्याख्या",
+      "meaning_sa": "यज्ञविवेचनम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "आरण्यक",
+      "gender": "नपुं.",
+      "varga": "वैदिक",
+      "meaning_en": "forest philosophical text",
+      "meaning_hi": "रहस्यचिन्तन ग्रन्थ",
+      "meaning_sa": "अरण्यपाठ्यम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "प्रातिशाख्य",
+      "gender": "नपुं.",
+      "varga": "वेदाङ्ग",
+      "meaning_en": "phonetic manual per Vedic branch",
+      "meaning_hi": "शाखागत उच्चारणशास्त्र",
+      "meaning_sa": "स्वरसन्धि",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "शिक्षा",
+      "gender": "स्त्री.",
+      "varga": "वेदाङ्ग",
+      "meaning_en": "phonetics & pronunciation",
+      "meaning_hi": "वर्णोच्चारणशास्त्र",
+      "meaning_sa": "पाणिनीयशिक्षा",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "कल्प",
+      "gender": "पुं.",
+      "varga": "वेदाङ्ग",
+      "meaning_en": "ritual & legal manual",
+      "meaning_hi": "श्रौत-गृह्य-धर्म-शुल्ब",
+      "meaning_sa": "यज्ञविधिः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "व्याकरण",
+      "gender": "नपुं.",
+      "varga": "वेदाङ्ग",
+      "meaning_en": "grammar (mouth of Veda)",
+      "meaning_hi": "शब्दानुशासनम्",
+      "meaning_sa": "मुखं व्याकरणं स्मृतम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "ज्योतिष",
+      "gender": "नपुं.",
+      "varga": "वेदाङ्ग",
+      "meaning_en": "astronomy / calendar science",
+      "meaning_hi": "कालविधानशास्त्रम्",
+      "meaning_sa": "वेदानां चक्षुः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "सर्ग",
+      "gender": "पुं.",
+      "varga": "साहित्य",
+      "meaning_en": "canto of Mahākāvya",
+      "meaning_hi": "महाकाव्य का अध्याय",
+      "meaning_sa": "सर्गबन्धो महाकाव्यम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "काण्ड",
+      "gender": "पुं./नपुं.",
+      "varga": "इतिहास",
+      "meaning_en": "major book of Rāmāyaṇa",
+      "meaning_hi": "रामायण के 7 भाग",
+      "meaning_sa": "बालकाण्डः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "पर्व",
+      "gender": "नपुं.",
+      "varga": "इतिहास",
+      "meaning_en": "major book of Mahābhārata",
+      "meaning_hi": "महाभारत के 18 भाग",
+      "meaning_sa": "आदिपर्व",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "अङ्क",
+      "gender": "पुं.",
+      "varga": "नाट्य",
+      "meaning_en": "act of a Sanskrit play",
+      "meaning_hi": "नाटक का दृश्य-भाग",
+      "meaning_sa": "प्रथमोऽङ्कः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "उल्लास",
+      "gender": "पुं.",
+      "varga": "काव्यशास्त्र",
+      "meaning_en": "chapter of Kāvyaprakāśa",
+      "meaning_hi": "काव्यप्रकाश के 10 अध्याय",
+      "meaning_sa": "प्रथमोल्लासः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "परिच्छेद",
+      "gender": "पुं.",
+      "varga": "काव्यशास्त्र",
+      "meaning_en": "chapter of Sāhityadarpaṇa",
+      "meaning_hi": "साहित्यदर्पण के 10 भाग",
+      "meaning_sa": "दशपरिच्छेदः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "विस्तार",
+      "gender": "पुं.",
+      "varga": "सामान्य",
+      "meaning_en": "expanse / elaboration",
+      "meaning_hi": "फैलाव / विस्तृत विवरण",
+      "meaning_sa": "प्रपञ्चः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "अन्वय",
+      "gender": "पुं.",
+      "varga": "साहित्य",
+      "meaning_en": "prose word order of verse",
+      "meaning_hi": "श्लोक का गद्यात्मक क्रम",
+      "meaning_sa": "आकाङ्क्षा-क्रमः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "पदच्छेद",
+      "gender": "पुं.",
+      "varga": "साहित्य",
+      "meaning_en": "splitting fused words",
+      "meaning_hi": "सन्धिविच्छेद सहित पद",
+      "meaning_sa": "पृथक्करणम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "भावार्थ",
+      "gender": "पुं.",
+      "varga": "साहित्य",
+      "meaning_en": "essential purport",
+      "meaning_hi": "सरल तात्पर्य",
+      "meaning_sa": "मर्मार्थः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "टीका",
+      "gender": "स्त्री.",
+      "varga": "शास्त्र",
+      "meaning_en": "sub-commentary / gloss",
+      "meaning_hi": "मूल/भाष्य की व्याख्या",
+      "meaning_sa": "टीकाग्रन्थः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "भाष्य",
+      "gender": "नपुं.",
+      "varga": "शास्त्र",
+      "meaning_en": "authoritative primary commentary",
+      "meaning_hi": "सूत्रार्थ-वर्णनम्",
+      "meaning_sa": "महाभाष्यम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "वृत्ति",
+      "gender": "स्त्री.",
+      "varga": "शास्त्र",
+      "meaning_en": "concise explanatory gloss",
+      "meaning_hi": "संक्षिप्त व्याख्या",
+      "meaning_sa": "काशिकावृत्तिः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "वार्त्तिक",
+      "gender": "नपुं.",
+      "varga": "व्याकरण",
+      "meaning_en": "supplementary critical note",
+      "meaning_hi": "उक्त-अनुक्त-दुरुक्तचिन्ता",
+      "meaning_sa": "कात्यायनः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "लक्षण",
+      "gender": "नपुं.",
+      "varga": "न्याय/शास्त्र",
+      "meaning_en": "exact technical definition",
+      "meaning_hi": "दोषत्रयरहित परिभाषा",
+      "meaning_sa": "अव्याप्ति-अतिव्याप्ति-असम्भव-रहित",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "अव्याप्ति",
+      "gender": "स्त्री.",
+      "varga": "न्याय",
+      "meaning_en": "under-coverage defect",
+      "meaning_hi": "लक्ष्य के एक देश में न होना",
+      "meaning_sa": "दोषत्रयम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "अतिव्याप्ति",
+      "gender": "स्त्री.",
+      "varga": "न्याय",
+      "meaning_en": "over-coverage defect",
+      "meaning_hi": "अलक्ष्य में भी लागू होना",
+      "meaning_sa": "दोषत्रयम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "असम्भव",
+      "gender": "पुं.",
+      "varga": "न्याय",
+      "meaning_en": "impossibility defect",
+      "meaning_hi": "किसी भी लक्ष्य में न घटना",
+      "meaning_sa": "दोषत्रयम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "तर्क",
+      "gender": "पुं.",
+      "varga": "न्याय",
+      "meaning_en": "reductio ad absurdum",
+      "meaning_hi": "व्याप्यारोपेण व्यापकारोपः",
+      "meaning_sa": "ऊहः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "हेतु",
+      "gender": "पुं.",
+      "varga": "न्याय",
+      "meaning_en": "probans / logical reason",
+      "meaning_hi": "साध्यसाधक लिङ्ग",
+      "meaning_sa": "लिङ्गम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "साध्य",
+      "gender": "नपुं.",
+      "varga": "न्याय",
+      "meaning_en": "probandum / thing to prove",
+      "meaning_hi": "अनुमेय धर्म",
+      "meaning_sa": "यत् साधनीयम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "पक्ष",
+      "gender": "पुं.",
+      "varga": "न्याय",
+      "meaning_en": "subject / locus of inference",
+      "meaning_hi": "सन्दिग्धसाध्यवान्",
+      "meaning_sa": "पर्वतः वह्निमान्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "दृष्टान्त",
+      "gender": "पुं.",
+      "varga": "न्याय",
+      "meaning_en": "corroborating example",
+      "meaning_hi": "महानस आदि उदाहरण",
+      "meaning_sa": "उदाहरणम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "सव्यभिचार",
+      "gender": "पुं.",
+      "varga": "न्याय",
+      "meaning_en": "inconclusive fallacy",
+      "meaning_hi": "अनैकान्तिक हेत्वाभास",
+      "meaning_sa": "त्रिविधः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "विरुद्ध",
+      "gender": "पुं.",
+      "varga": "न्याय",
+      "meaning_en": "contradictory fallacy",
+      "meaning_hi": "साध्याभावव्याप्त हेतु",
+      "meaning_sa": "शब्दो नित्यः कृतकत्वात्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "सत्प्रतिपक्ष",
+      "gender": "पुं.",
+      "varga": "न्याय",
+      "meaning_en": "counter-balanced fallacy",
+      "meaning_hi": "तुल्यबल विरोधी हेतु",
+      "meaning_sa": "प्रकरणसमः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "असिद्ध",
+      "gender": "पुं.",
+      "varga": "न्याय",
+      "meaning_en": "unproved fallacy",
+      "meaning_hi": "आश्रय/स्वरूप/व्याप्यत्व असिद्ध",
+      "meaning_sa": "त्रिविधः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "बाधित",
+      "gender": "पुं.",
+      "varga": "न्याय",
+      "meaning_en": "sublated/contradicted fallacy",
+      "meaning_hi": "प्रमाणान्तराबाधित साध्याभाव",
+      "meaning_sa": "वह्निरनुष्णः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "नित्य",
+      "gender": "वि.",
+      "varga": "दर्शन",
+      "meaning_en": "eternal / imperishable",
+      "meaning_hi": "सदैव रहने वाला",
+      "meaning_sa": "कूटस्थनित्य",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "अनित्य",
+      "gender": "वि.",
+      "varga": "दर्शन",
+      "meaning_en": "impermanent / transient",
+      "meaning_hi": "उत्पत्ति-विनाशशील",
+      "meaning_sa": "कार्यम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "चैतन्य",
+      "gender": "नपुं.",
+      "varga": "वेदान्त",
+      "meaning_en": "pure consciousness",
+      "meaning_hi": "आत्मस्वरूप बोध",
+      "meaning_sa": "संवित्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "माया",
+      "gender": "स्त्री.",
+      "varga": "वेदान्त",
+      "meaning_en": "creative cosmic potency",
+      "meaning_hi": "अनिर्वचनीय शक्ति",
+      "meaning_sa": "विक्षेप-आवरण",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "आत्मा",
+      "gender": "पुं.",
+      "varga": "दर्शन",
+      "meaning_en": "Self / individual or supreme spirit",
+      "meaning_hi": "अन्तर्यामी चेतन",
+      "meaning_sa": "प्रत्यगात्मा",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "ब्रह्म",
+      "gender": "नपुं.",
+      "varga": "वेदान्त",
+      "meaning_en": "Absolute Reality",
+      "meaning_hi": "सच्चिदानन्द स्वरूप",
+      "meaning_sa": "एकमेवाद्वितीयम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "लीला",
+      "gender": "स्त्री.",
+      "varga": "भागवत",
+      "meaning_en": "divine cosmic play",
+      "meaning_hi": "भगवतः सहज क्रीडा",
+      "meaning_sa": "श्रीमद्भागवत",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "भक्ति",
+      "gender": "स्त्री.",
+      "varga": "दर्शन",
+      "meaning_en": "devotion / supreme love",
+      "meaning_hi": "सा परानुरक्तिरीश्वरे",
+      "meaning_sa": "नारदभक्तिसूत्र",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "श्रद्धा",
+      "gender": "स्त्री.",
+      "varga": "साधना",
+      "meaning_en": "trusting faith / conviction",
+      "meaning_hi": "आस्तिक्यबुद्धिः",
+      "meaning_sa": "श्रद्धावान् लभते ज्ञानम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "प्रपत्ति",
+      "gender": "स्त्री.",
+      "varga": "विशिष्टाद्वैत",
+      "meaning_en": "total self-surrender",
+      "meaning_hi": "शरणागतिः",
+      "meaning_sa": "रामानुजाचार्य",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "करुणा",
+      "gender": "स्त्री.",
+      "varga": "बौद्ध/साहित्य",
+      "meaning_en": "compassion",
+      "meaning_hi": "परदुःखप्रहाणेच्छा",
+      "meaning_sa": "मैत्री-करुणा",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "मैत्री",
+      "gender": "स्त्री.",
+      "varga": "योग",
+      "meaning_en": "friendliness toward the happy",
+      "meaning_hi": "सुखिषु सद्भाव",
+      "meaning_sa": "योगसूत्र 1.33",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "मुदिता",
+      "gender": "स्त्री.",
+      "varga": "योग",
+      "meaning_en": "sympathetic joy",
+      "meaning_hi": "पुण्यवत्सु हर्षः",
+      "meaning_sa": "योगसूत्र 1.33",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "उपेक्षा",
+      "gender": "स्त्री.",
+      "varga": "योग",
+      "meaning_en": "equanimity",
+      "meaning_hi": "अपुण्येषु तटस्थता",
+      "meaning_sa": "योगसूत्र 1.33",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "अष्टाङ्ग",
+      "gender": "नपुं.",
+      "varga": "योग/आयुर्वेद",
+      "meaning_en": "eight-limbed system",
+      "meaning_hi": "यम-नियमादि / कायचिकित्सादि",
+      "meaning_sa": "योगसूत्र 2.29",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "समाधि",
+      "gender": "पुं.",
+      "varga": "योग",
+      "meaning_en": "meditative absorption",
+      "meaning_hi": "ध्यान की पराकाष्ठा",
+      "meaning_sa": "योगसूत्र 3.3",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "विवेकख्याति",
+      "gender": "स्त्री.",
+      "varga": "योग",
+      "meaning_en": "discriminative discernment",
+      "meaning_hi": "प्रकृति-पुरुष भेदज्ञान",
+      "meaning_sa": "योगसूत्र 2.26",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "त्रिदोष",
+      "gender": "पुं.",
+      "varga": "आयुर्वेद",
+      "meaning_en": "three bodily humors",
+      "meaning_hi": "वात, पित्त, कफ",
+      "meaning_sa": "चरकसंहिता",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "सप्तधातु",
+      "gender": "पुं.",
+      "varga": "आयुर्वेद",
+      "meaning_en": "seven bodily tissues",
+      "meaning_hi": "रस-रक्त-मांस-मेद-अस्थि-मज्जा-शुक्र",
+      "meaning_sa": "सुश्रुत",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "तिथि",
+      "gender": "स्त्री.",
+      "varga": "ज्योतिष",
+      "meaning_en": "lunar day (12° elongation)",
+      "meaning_hi": "चन्द्र-सूर्य के 12° का अन्तर",
+      "meaning_sa": "प्रतिपदा आदि",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "नक्षत्र",
+      "gender": "नपुं.",
+      "varga": "ज्योतिष",
+      "meaning_en": "lunar mansion (1 of 27)",
+      "meaning_hi": "अश्विन्यादि 27 नक्षत्र",
+      "meaning_sa": "पञ्चाङ्ग",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "मुहूर्त",
+      "gender": "पुं.",
+      "varga": "ज्योतिष",
+      "meaning_en": "auspicious time window",
+      "meaning_hi": "शुभ काल (48 मिनट)",
+      "meaning_sa": "मुहूर्तचिन्तामणि",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "अयन",
+      "gender": "नपुं.",
+      "varga": "ज्योतिष",
+      "meaning_en": "solar solstice course",
+      "meaning_hi": "उत्तरायण / दक्षिणायन",
+      "meaning_sa": "सूर्यसिद्धान्त",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "ऋतु",
+      "gender": "पुं.",
+      "varga": "साहित्य/ज्योतिष",
+      "meaning_en": "season (1 of 6)",
+      "meaning_hi": "वसन्त-ग्रीष्म-वर्षा-शरद्-हेमन्त-शिशिर",
+      "meaning_sa": "ऋतुसंहार",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "प्रशस्ति",
+      "gender": "स्त्री.",
+      "varga": "अभिलेख",
+      "meaning_en": "royal eulogistic inscription",
+      "meaning_hi": "राजाओं की कीर्तिगाथा",
+      "meaning_sa": "प्रयागप्रशस्ति",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "ताम्रपत्र",
+      "gender": "नपुं.",
+      "varga": "अभिलेख",
+      "meaning_en": "copper-plate charter",
+      "meaning_hi": "दान-लेख ताम्रपट",
+      "meaning_sa": "गुप्तकाल",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "पाण्डुलिपि",
+      "gender": "स्त्री.",
+      "varga": "अध्ययन",
+      "meaning_en": "handwritten manuscript",
+      "meaning_hi": "ताडपत्र/भूर्जपत्र ग्रन्थ",
+      "meaning_sa": "ग्रन्थालयः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "सप्तर्षि",
+      "gender": "पुं.",
+      "varga": "पुराण",
+      "meaning_en": "Seven Sages constellation",
+      "meaning_hi": "मरीच्यादि सप्त ऋषयः",
+      "meaning_sa": "विष्णुपुराण",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "युग",
+      "gender": "नपुं.",
+      "varga": "पुराण",
+      "meaning_en": "cosmic epoch (4 yugas)",
+      "meaning_hi": "सत्य, त्रेता, द्वापर, कलि",
+      "meaning_sa": "श्रीमद्भागवत",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "मन्वन्तर",
+      "gender": "नपुं.",
+      "varga": "पुराण",
+      "meaning_en": "cosmic Manu era",
+      "meaning_hi": "71 महायुग",
+      "meaning_sa": "पुराणलक्षणम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "कल्पना",
+      "gender": "स्त्री.",
+      "varga": "सामान्य",
+      "meaning_en": "conceptual construction",
+      "meaning_hi": "अध्यारोपित बुद्धि",
+      "meaning_sa": "बोध",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "पञ्चलक्षण",
+      "gender": "नपुं.",
+      "varga": "पुराण",
+      "meaning_en": "five marks of Purāṇa",
+      "meaning_hi": "सर्ग, प्रतिसर्ग, वंश, मन्वन्तर, वंशानुचरित",
+      "meaning_sa": "अमरकोश",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "अभिज्ञान",
+      "gender": "नपुं.",
+      "varga": "साहित्य",
+      "meaning_en": "token of recognition",
+      "meaning_hi": "पहचान का चिह्न (अङ्गुलीय)",
+      "meaning_sa": "अभिज्ञानशाकुन्तलम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "विदूषक",
+      "gender": "पुं.",
+      "varga": "नाट्य",
+      "meaning_en": "comic companion of hero",
+      "meaning_hi": "हास्यरस-सहायक पात्र",
+      "meaning_sa": "मृच्छकटिकम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "नान्दी",
+      "gender": "स्त्री.",
+      "varga": "नाट्य",
+      "meaning_en": "benedictory prologue",
+      "meaning_hi": "मङ्गलाचरण-स्तोत्र",
+      "meaning_sa": "नाट्यशास्त्र",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "सूत्रधार",
+      "gender": "पुं.",
+      "varga": "नाट्य",
+      "meaning_en": "stage director",
+      "meaning_hi": "नाट्य-प्रयोक्ता",
+      "meaning_sa": "नाट्यशास्त्र",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "प्रस्तावना",
+      "gender": "स्त्री.",
+      "varga": "नाट्य",
+      "meaning_en": "dramatic introduction",
+      "meaning_hi": "आमुखम्",
+      "meaning_sa": "दशरूपक",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "भरतवाक्य",
+      "gender": "नपुं.",
+      "varga": "नाट्य",
+      "meaning_en": "concluding benediction",
+      "meaning_hi": "नाटक का अन्तिम आशीर्वादात्मक श्लोक",
+      "meaning_sa": "रूपकान्त",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "आत्मनेपद",
+      "gender": "नपुं.",
+      "varga": "व्याकरण",
+      "meaning_en": "middle voice endings",
+      "meaning_hi": "ते-आते-अन्ते प्रत्यय",
+      "meaning_sa": "अष्टाध्यायी 1.3.12",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "परस्मैपद",
+      "gender": "नपुं.",
+      "varga": "व्याकरण",
+      "meaning_en": "active voice endings",
+      "meaning_hi": "ति-तः-अन्ति प्रत्यय",
+      "meaning_sa": "अष्टाध्यायी 1.3.78",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "उभयपद",
+      "gender": "नपुं.",
+      "varga": "व्याकरण",
+      "meaning_en": "both active & middle",
+      "meaning_hi": "उभयत्र प्रयुक्त धातु",
+      "meaning_sa": "कृ, पच्, नी",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "लकार",
+      "gender": "पुं.",
+      "varga": "व्याकरण",
+      "meaning_en": "ten tense/mood paradigms",
+      "meaning_hi": "लट् आदि 10 लकार",
+      "meaning_sa": "तिङन्त",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "विकरण",
+      "gender": "नपुं.",
+      "varga": "व्याकरण",
+      "meaning_en": "conjugation class infix",
+      "meaning_hi": "शप्, श्यन्, श्नु आदि",
+      "meaning_sa": "दशगण",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "गण",
+      "gender": "पुं.",
+      "varga": "व्याकरण/छन्द",
+      "meaning_en": "verb class / metric triplet",
+      "meaning_hi": "भ्वादयः 10 गणाः / यमाता... 8 गणाः",
+      "meaning_sa": "धातुपाठ",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "यति",
+      "gender": "स्त्री.",
+      "varga": "छन्द",
+      "meaning_en": "metrical caesura / pause",
+      "meaning_hi": "श्लोकपठन में विराम",
+      "meaning_sa": "छन्दःशास्त्र",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "लघु",
+      "gender": "वि.",
+      "varga": "छन्द",
+      "meaning_en": "light syllable (I)",
+      "meaning_hi": "ह्रस्व अ-इ-उ-ऋ-ऌ",
+      "meaning_sa": "1 मात्रा",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "गुरु",
+      "gender": "वि.",
+      "varga": "छन्द",
+      "meaning_en": "heavy syllable (S)",
+      "meaning_hi": "दीर्घ/सानुस्वार/संयोगपर",
+      "meaning_sa": "2 मात्रा",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "मात्रा",
+      "gender": "स्त्री.",
+      "varga": "छन्द",
+      "meaning_en": "prosodic duration unit",
+      "meaning_hi": "एक लघु-उच्चारण काल",
+      "meaning_sa": "पिङ्गल",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "धर्माधर्म",
+      "gender": "पुं.",
+      "varga": "दर्शन",
+      "meaning_en": "merit and demerit",
+      "meaning_hi": "अदृष्ट (पाप-पुण्य)",
+      "meaning_sa": "वैशेषिक",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "निःश्रेयस",
+      "gender": "नपुं.",
+      "varga": "दर्शन",
+      "meaning_en": "supreme beatitude",
+      "meaning_hi": "परम कल्याण / मोक्ष",
+      "meaning_sa": "वैशेषिकसूत्र 1.1.2",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "अभ्युदय",
+      "gender": "पुं.",
+      "varga": "दर्शन",
+      "meaning_en": "worldly prosperity",
+      "meaning_hi": "यश एवं लौकिक उन्नति",
+      "meaning_sa": "वैशेषिकसूत्र 1.1.2",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "सदसत्",
+      "gender": "नपुं.",
+      "varga": "वेदान्त",
+      "meaning_en": "existent and non-existent",
+      "meaning_hi": "सत् व असत्",
+      "meaning_sa": "नासदीयसूक्त",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "हिरण्यगर्भ",
+      "gender": "पुं.",
+      "varga": "वैदिक",
+      "meaning_en": "golden cosmic womb",
+      "meaning_hi": "सृष्टि का प्रथम सूक्ष्म रूप",
+      "meaning_sa": "ऋग्वेद 10.121",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "प्रजापति",
+      "gender": "पुं.",
+      "varga": "वैदिक",
+      "meaning_en": "lord of creatures",
+      "meaning_hi": "स्रष्टा",
+      "meaning_sa": "ब्राह्मणग्रन्थ",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "सत्सङ्ग",
+      "gender": "पुं.",
+      "varga": "साधना",
+      "meaning_en": "company of the wise/devout",
+      "meaning_hi": "सज्जनों का सान्निध्य",
+      "meaning_sa": "श्रीमद्भागवत",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "शरणागति",
+      "gender": "स्त्री.",
+      "varga": "भक्ति",
+      "meaning_en": "loving refuge",
+      "meaning_hi": "अनन्य आश्रय",
+      "meaning_sa": "श्रीमद्भगवद्गीता 18.66",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "क्षमा",
+      "gender": "स्त्री.",
+      "varga": "नीति",
+      "meaning_en": "forbearance / forgiveness",
+      "meaning_hi": "धैर्यपूर्वक सहन",
+      "meaning_sa": "विदुरनीति",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "धृति",
+      "gender": "स्त्री.",
+      "varga": "धर्म",
+      "meaning_en": "steadfastness / fortitude",
+      "meaning_hi": "धैर्यम्",
+      "meaning_sa": "मनुस्मृति 6.92",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "दम",
+      "gender": "पुं.",
+      "varga": "वेदान्त",
+      "meaning_en": "control of outer senses",
+      "meaning_hi": "बाह्य इन्द्रिय संयम",
+      "meaning_sa": "शमदमादि",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "शम",
+      "gender": "पुं.",
+      "varga": "वेदान्त",
+      "meaning_en": "tranquility of mind",
+      "meaning_hi": "मनोनियन्त्रणम्",
+      "meaning_sa": "साधनचतुष्टय",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "तितिक्षा",
+      "gender": "स्त्री.",
+      "varga": "वेदान्त",
+      "meaning_en": "endurance of dualities",
+      "meaning_hi": "शीतोष्ण-सहिष्णुता",
+      "meaning_sa": "विवेकचूडामणि",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "उपरति",
+      "gender": "स्त्री.",
+      "varga": "वेदान्त",
+      "meaning_en": "withdrawal from distractions",
+      "meaning_hi": "विषयेभ्यो निवृत्तिः",
+      "meaning_sa": "वेदान्तसार",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "मुमुक्षुत्व",
+      "gender": "नपुं.",
+      "varga": "वेदान्त",
+      "meaning_en": "intense longing for liberation",
+      "meaning_hi": "मोक्षेच्छा",
+      "meaning_sa": "वेदान्तसार",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "विवेक",
+      "gender": "पुं.",
+      "varga": "वेदान्त",
+      "meaning_en": "nitya-anitya discrimination",
+      "meaning_hi": "नित्य-अनित्य वस्तु विवेक",
+      "meaning_sa": "साधनचतुष्टय",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "वैराग्य",
+      "gender": "नपुं.",
+      "varga": "वेदान्त",
+      "meaning_en": "dispassion toward fruits",
+      "meaning_hi": "इहामुत्रार्थभोगविरागः",
+      "meaning_sa": "साधनचतुष्टय",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "अनुबन्धचतुष्टय",
+      "gender": "नपुं.",
+      "varga": "वेदान्त",
+      "meaning_en": "four prerequisites of treatise",
+      "meaning_hi": "अधिकारी, विषय, सम्बन्ध, प्रयोजन",
+      "meaning_sa": "वेदान्तसार",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "प्रस्थानत्रयी",
+      "gender": "स्त्री.",
+      "varga": "वेदान्त",
+      "meaning_en": "three canonical texts",
+      "meaning_hi": "उपनिषद्, ब्रह्मसूत्र, गीता",
+      "meaning_sa": "आचार्य-परम्परा",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "षड्दर्शन",
+      "gender": "नपुं.",
+      "varga": "दर्शन",
+      "meaning_en": "six classical schools",
+      "meaning_hi": "सांख्य-योग-न्याय-वैशेषिक-मीमांसा-वेदान्त",
+      "meaning_sa": "दर्शनसङ्ग्रह",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "षड्वेदाङ्ग",
+      "gender": "नपुं.",
+      "varga": "वेदाङ्ग",
+      "meaning_en": "six limbs of Veda",
+      "meaning_hi": "शिक्षा-कल्प-व्याकरण-निरुक्त-छन्द-ज्योतिष",
+      "meaning_sa": "पाणिनीयशिक्षा",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "चतुर्वेद",
+      "gender": "पुं.",
+      "varga": "वैदिक",
+      "meaning_en": "four Vedas",
+      "meaning_hi": "ऋक्, यजुः, साम, अथर्व",
+      "meaning_sa": "वेदपरम्परा",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "पञ्चमहायज्ञ",
+      "gender": "पुं.",
+      "varga": "धर्मशास्त्र",
+      "meaning_en": "five daily offerings",
+      "meaning_hi": "ब्रह्म, देव, पितृ, भूत, नृयज्ञ",
+      "meaning_sa": "मनुस्मृति 3.70",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "षोडशसंस्कार",
+      "gender": "पुं.",
+      "varga": "धर्मशास्त्र",
+      "meaning_en": "sixteen life sacraments",
+      "meaning_hi": "गर्भाधानादि अन्त्येष्टिपर्यन्त",
+      "meaning_sa": "गृह्यसूत्र",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "आश्रमचतुष्टय",
+      "gender": "नपुं.",
+      "varga": "धर्मशास्त्र",
+      "meaning_en": "four life stages",
+      "meaning_hi": "ब्रह्मचर्य, गार्हस्थ्य, वानप्रस्थ, संन्यास",
+      "meaning_sa": "मनुस्मृति",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "सप्ताङ्ग",
+      "gender": "नपुं.",
+      "varga": "अर्थशास्त्र",
+      "meaning_en": "seven limbs of state",
+      "meaning_hi": "स्वामी, अमात्य, जनपद, दुर्ग, कोश, दण्ड, मित्र",
+      "meaning_sa": "अर्थशास्त्र 6.1.1",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "मण्डलसिद्धान्त",
+      "gender": "पुं.",
+      "varga": "अर्थशास्त्र",
+      "meaning_en": "inter-state circle theory",
+      "meaning_hi": "विजिगीषु, अरि, मित्र आदि 12 राजे",
+      "meaning_sa": "अर्थशास्त्र 6.2",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "षाड्गुण्य",
+      "gender": "नपुं.",
+      "varga": "अर्थशास्त्र",
+      "meaning_en": "six foreign policy measures",
+      "meaning_hi": "सन्धि, विग्रह, यान, आसन, संश्रय, द्वैधीभाव",
+      "meaning_sa": "अर्थशास्त्र 7.1",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "उपायचतुष्टय",
+      "gender": "नपुं.",
+      "varga": "नीति",
+      "meaning_en": "four diplomatic strategies",
+      "meaning_hi": "साम, दाम, दण्ड, भेद",
+      "meaning_sa": "कामन्दक",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "नवरस",
+      "gender": "पुं.",
+      "varga": "काव्यशास्त्र",
+      "meaning_en": "nine aesthetic sentiments",
+      "meaning_hi": "शृङ्गारादि शान्तपर्यन्त",
+      "meaning_sa": "साहित्यदर्पण",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "दशरूपक",
+      "gender": "नपुं.",
+      "varga": "नाट्य",
+      "meaning_en": "ten dramatic forms",
+      "meaning_hi": "नाटकादि प्रहसनपर्यन्त",
+      "meaning_sa": "धनञ्जय",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "अर्थप्रकृति",
+      "gender": "स्त्री.",
+      "varga": "नाट्य",
+      "meaning_en": "five plot elements",
+      "meaning_hi": "बीज, बिन्दु, पताका, प्रकरी, कार्य",
+      "meaning_sa": "नाट्यशास्त्र",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "अवस्था",
+      "gender": "स्त्री.",
+      "varga": "नाट्य",
+      "meaning_en": "five action stages",
+      "meaning_hi": "आरम्भ, यत्न, प्राप्त्याशा, नियताप्ति, फलागम",
+      "meaning_sa": "दशरूपक",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "त्रिवृत्करण",
+      "gender": "नपुं.",
+      "varga": "वेदान्त",
+      "meaning_en": "threefold element mixing",
+      "meaning_hi": "तेज-अप्-अन्न मिश्रण",
+      "meaning_sa": "छान्दोग्य 6.3",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "पञ्चीकरण",
+      "gender": "नपुं.",
+      "varga": "वेदान्त",
+      "meaning_en": "fivefold element mixing",
+      "meaning_hi": "सूक्ष्म से स्थूल भूत सृष्टि",
+      "meaning_sa": "वेदान्तसार",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "शोध",
+      "gender": "पुं.",
+      "varga": "शोधपद्धति",
+      "meaning_en": "scholarly research",
+      "meaning_hi": "व्यवस्थित सत्यान्वेषण",
+      "meaning_sa": "शोधप्रविधिः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "परिकल्पना",
+      "gender": "स्त्री.",
+      "varga": "शोधपद्धति",
+      "meaning_en": "research hypothesis",
+      "meaning_hi": "परीक्षणीय अनुमान",
+      "meaning_sa": "शोधपद्धति",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "सन्दर्भग्रन्थ",
+      "gender": "पुं.",
+      "varga": "शोधपद्धति",
+      "meaning_en": "bibliography / reference",
+      "meaning_hi": "उद्धृत स्रोत सूची",
+      "meaning_sa": "शोधप्रबन्ध",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "उद्धरण",
+      "gender": "नपुं.",
+      "varga": "शोधपद्धति",
+      "meaning_en": "citation / quotation",
+      "meaning_hi": "सटीक प्रमाण-वाक्य",
+      "meaning_sa": "प्रमाण-लिङ्क",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "सङ्केत",
+      "gender": "पुं.",
+      "varga": "काव्यशास्त्र",
+      "meaning_en": "convention of meaning",
+      "meaning_hi": "शक्तिग्रह (व्याकरण आदि)",
+      "meaning_sa": "साहित्यदर्पण",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "लिङ्ग",
+      "gender": "नपुं.",
+      "varga": "व्याकरण/न्याय",
+      "meaning_en": "gender / inferential mark",
+      "meaning_hi": "पुं-स्त्री-नपुंसक / हेतु",
+      "meaning_sa": "अष्टाध्यायी",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "वचन",
+      "gender": "नपुं.",
+      "varga": "व्याकरण",
+      "meaning_en": "grammatical number",
+      "meaning_hi": "एक, द्वि, बहु",
+      "meaning_sa": "अष्टाध्यायी",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "पुरुष",
+      "gender": "पुं.",
+      "varga": "व्याकरण",
+      "meaning_en": "grammatical person",
+      "meaning_hi": "प्रथम, मध्यम, उत्तम",
+      "meaning_sa": "तिङन्त",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "अव्यय",
+      "gender": "नपुं.",
+      "varga": "व्याकरण",
+      "meaning_en": "indeclinable word",
+      "meaning_hi": "सदृशं त्रिषु लिङ्गेषु",
+      "meaning_sa": "अष्टाध्यायी 1.1.37",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "उपसर्ग",
+      "gender": "पुं.",
+      "varga": "व्याकरण",
+      "meaning_en": "verbal preverb (22)",
+      "meaning_hi": "प्र, परा, अप, सम् आदि",
+      "meaning_sa": "अष्टाध्यायी 1.4.58",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "निपात",
+      "gender": "पुं.",
+      "varga": "व्याकरण",
+      "meaning_en": "particle",
+      "meaning_hi": "च, वा, हा, अहो",
+      "meaning_sa": "अष्टाध्यायी 1.4.56",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "कृदन्त",
+      "gender": "पुं.",
+      "varga": "व्याकरण",
+      "meaning_en": "primary verbal derivative",
+      "meaning_hi": "क्त, तुमुन्, शतृ आदि",
+      "meaning_sa": "कृदतिङ्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "तद्धित",
+      "gender": "पुं.",
+      "varga": "व्याकरण",
+      "meaning_en": "secondary nominal derivative",
+      "meaning_hi": "त्व, ता, अण् आदि",
+      "meaning_sa": "तद्धिताः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "स्त्रीप्रत्यय",
+      "gender": "पुं.",
+      "varga": "व्याकरण",
+      "meaning_en": "feminine forming suffix",
+      "meaning_hi": "टाप्, ङीप्, ङीष् आदि",
+      "meaning_sa": "स्त्रियाम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "द्विकर्मक",
+      "gender": "वि.",
+      "varga": "व्याकरण",
+      "meaning_en": "ditransitive verb (16)",
+      "meaning_hi": "दुहादि 16 धातवः",
+      "meaning_sa": "अष्टाध्यायी 1.4.51",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "णिजन्त",
+      "gender": "वि.",
+      "varga": "व्याकरण",
+      "meaning_en": "causative stem",
+      "meaning_hi": "प्रेरणार्थक णिच्",
+      "meaning_sa": "अष्टाध्यायी 3.1.26",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "सन्नन्त",
+      "gender": "वि.",
+      "varga": "व्याकरण",
+      "meaning_en": "desiderative stem",
+      "meaning_hi": "इच्छार्थक सन्",
+      "meaning_sa": "अष्टाध्यायी 3.1.7",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "सङ्ग्रह",
+      "gender": "पुं.",
+      "varga": "सामान्य",
+      "meaning_en": "compendium / collection",
+      "meaning_hi": "सारभूत एकत्रीकरण",
+      "meaning_sa": "सर्वदर्शनसङ्ग्रह",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "पद्धति",
+      "gender": "स्त्री.",
+      "varga": "साहित्य",
+      "meaning_en": "topical section / method",
+      "meaning_hi": "नीतिशतक के 10 विभाग",
+      "meaning_sa": "दशपद्धति",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "शतक",
+      "gender": "नपुं.",
+      "varga": "काव्य",
+      "meaning_en": "century of verses",
+      "meaning_hi": "100 श्लोकों का खण्डकाव्य",
+      "meaning_sa": "नीतिशतकम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "सप्तशती",
+      "gender": "स्त्री.",
+      "varga": "काव्य",
+      "meaning_en": "700-verse anthology",
+      "meaning_hi": "आर्यासप्तशती / गाथासप्तशती",
+      "meaning_sa": "साहित्य",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "चम्पू",
+      "gender": "पुं./स्त्री.",
+      "varga": "काव्य",
+      "meaning_en": "mixed prose-verse epic",
+      "meaning_hi": "गद्यपद्यमयं काव्यम्",
+      "meaning_sa": "नलचम्पूः",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "कथा",
+      "gender": "स्त्री.",
+      "varga": "काव्य",
+      "meaning_en": "invented prose romance",
+      "meaning_hi": "कविकल्पित गद्यकाव्य",
+      "meaning_sa": "कादम्बरी",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "आख्यायिका",
+      "gender": "स्त्री.",
+      "varga": "काव्य",
+      "meaning_en": "historical prose narrative",
+      "meaning_hi": "इतिहास-आधारित गद्य",
+      "meaning_sa": "हर्षचरितम्",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "प्रकरण",
+      "gender": "नपुं.",
+      "varga": "नाट्य",
+      "meaning_en": "social drama (invented plot)",
+      "meaning_hi": "मृच्छकटिकम् सदृश रूपक",
+      "meaning_sa": "दशरूपक",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "भाण",
+      "gender": "पुं.",
+      "varga": "नाट्य",
+      "meaning_en": "one-actor monologue play",
+      "meaning_hi": "एकाङ्की धूर्तचरित",
+      "meaning_sa": "दशरूपक",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    },
+    {
+      "word": "प्रहसन",
+      "gender": "नपुं.",
+      "varga": "नाट्य",
+      "meaning_en": "comic farce",
+      "meaning_hi": "हास्यप्रधान रूपक",
+      "meaning_sa": "मत्तविलास",
+      "citation": "एकीकृत-शास्त्रकोशः"
+    }
+  ]
+}

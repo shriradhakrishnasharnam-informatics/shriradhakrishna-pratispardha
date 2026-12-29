@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-pratispardha/schemas/dhatu.schema.json",
+  "title": "Shriradhakrishna Pratispardha 108-Dhatu Treasury",
+  "type": "object",
+  "required": ["license", "dhatus"],
+  "properties": {
+    "license": { "type": "string", "enum": ["public-domain", "CC0-1.0", "CC-BY-4.0", "original-shriradhakrishna-agplv3"] },
+    "dhatus": {
+      "type": "array",
+      "minItems": 108,
+      "items": {
+        "type": "object",
+        "required": ["id", "root", "aupadeshik", "gana", "pada", "meaning_en", "meaning_hi", "meaning_sa", "lakaras", "krdantas", "prakriya_note", "sutras"],
+        "properties": {
+          "id": { "type": "string" },
+          "root": { "type": "string" },
+          "aupadeshik": { "type": "string" },
+          "gana": { "type": "integer", "minimum": 1, "maximum": 10 },
+          "pada": { "type": "string", "enum": ["P", "A", "U"] },
+          "lakaras": { "type": "object" },
+          "krdantas": { "type": "object" },
+          "sutras": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "license": "original-shriradhakrishna-agplv3",
+  "domains": [
+    {
+      "id": "vedic",
+      "number": 1,
+      "title_sa": "वेद एवं वैदिक साहित्य",
+      "title_hi": "वेद एवं वैदिक साहित्य",
+      "title_en": "Vedas & Vedic Literature",
+      "description": "Samhitās, Brāhmaṇas, Āraṇyakas, Upaniṣads, Śākhās, Prātiśākhyas & Svara.",
+      "tracks": [
+        "net-73",
+        "net-25",
+        "ap-sanskrit",
+        "tgt-pgt",
+        "upsc-opt",
+        "phd"
+      ],
+      "weight_net73": 12,
+      "weight_net25": 10
+    },
+    {
+      "id": "vedanga-ling",
+      "number": 2,
+      "title_sa": "वेदाङ्ग एवं भाषाविज्ञान",
+      "title_hi": "वेदाङ्ग एवं भाषाविज्ञान",
+      "title_en": "Vedāṅgas & Linguistics",
+      "description": "Śikṣā, Kalpa, Nirukta, Chandas, Jyotiṣa & Indo-European phonology.",
+      "tracks": [
+        "net-73",
+        "net-25",
+        "ap-sanskrit",
+        "tgt-pgt",
+        "upsc-opt",
+        "phd"
+      ],
+      "weight_net73": 8,
+      "weight_net25": 8
+    },
+    {
+      "id": "vyakarana",
+      "number": 3,
+      "title_sa": "व्याकरणशास्त्रम्",
+      "title_hi": "व्याकरणशास्त्र",
+      "title_en": "Pāṇinian Grammar",
+      "description": "Aṣṭādhyāyī, Vārttika, Mahābhāṣya, Kaumudī, Kāraka, Samāsa & Vākyapadīya.",
+      "tracks": [
+        "net-73",
+        "net-25",
+        "ap-sanskrit",
+        "tgt-pgt",
+        "upsc-opt",
+        "phd"
+      ],
+      "weight_net73": 14,
+      "weight_net25": 14
+    },
+    {
+      "id": "darshana-astika",
+      "number": 4,
+      "title_sa": "आस्तिक षड्दर्शनम्",
+      "title_hi": "आस्तिक षड्दर्शन एवं नव्यन्याय",
+      "title_en": "Astika Darśanas & Navya-Nyāya",
+      "description": "Sāṅkhya, Yoga, Nyāya, Vaiśeṣika, Mīmāṃsā & Vedānta schools.",
+      "tracks": [
+        "net-73",
+        "net-25",
+        "ap-sanskrit",
+        "tgt-pgt",
+        "upsc-opt",
+        "phd"
+      ],
+      "weight_net73": 14,
+      "weight_net25": 14
+    },
+    {
+      "id": "darshana-nastika",
+      "number": 5,
+      "title_sa": "नास्तिक-अन्यदर्शनानि",
+      "title_hi": "नास्तिक एवं अन्य दर्शन",
+      "title_en": "Heterodox & Other Schools",
+      "description": "Cārvāka, Bauddha, Jaina, Śaiva/Pratyabhijñā & Śākta.",
+      "tracks": [
+        "net-73",
+        "net-25",
+        "ap-sanskrit",
+        "tgt-pgt",
+        "upsc-opt",
+        "phd"
+      ],
+      "weight_net73": 6,
+      "weight_net25": 6
+    },
+    {
+      "id": "sahitya-kavya",
+      "number": 6,
+      "title_sa": "साहित्यं काव्यं रूपकम्",
+      "title_hi": "साहित्य, काव्य, गद्य एवं रूपक",
+      "title_en": "Kāvya, Prose & Drama",
+      "description": "Mahākāvya, Khaṇḍakāvya, Gadya, Campū, Kathā & Classical Nāṭaka.",
+      "tracks": [
+        "net-73",
+        "net-25",
+        "ap-sanskrit",
+        "tgt-pgt",
+        "upsc-opt",
+        "phd"
+      ],
+      "weight_net73": 12,
+      "weight_net25": 14
+    },
+    {
+      "id": "kavyashastra",
+      "number": 7,
+      "title_sa": "काव्यशास्त्रं नाट्यशास्त्रम्",
+      "title_hi": "काव्यशास्त्र एवं नाट्यशास्त्र",
+      "title_en": "Poetics & Dramaturgy",
+      "description": "Rasa, Dhvani, Alaṅkāra, Rīti, Vakrokti, Aucitya & Daśarūpaka.",
+      "tracks": [
+        "net-73",
+        "net-25",
+        "ap-sanskrit",
+        "tgt-pgt",
+        "upsc-opt",
+        "phd"
+      ],
+      "weight_net73": 10,
+      "weight_net25": 10
+    },
+    {
+      "id": "itihasa-purana",
+      "number": 8,
+      "title_sa": "इतिहासः पुराणञ्च",
+      "title_hi": "इतिहास, पुराण एवं श्रीमद्भागवत",
+      "title_en": "Itihāsa, Purāṇas & Bhāgavata",
+      "description": "Vālmīki Rāmāyaṇa, Mahābhārata, Bhagavadgītā & 18 Mahāpurāṇas.",
+      "tracks": [
+        "net-73",
+        "net-25",
+        "ap-sanskrit",
+        "tgt-pgt",
+        "upsc-opt",
+        "phd"
+      ],
+      "weight_net73": 8,
+      "weight_net25": 8
+    },
+    {
+      "id": "dharma-artha",
+      "number": 9,
+      "title_sa": "धर्मशास्त्रम् अर्थशास्त्रम्",
+      "title_hi": "धर्मशास्त्र, अर्थशास्त्र एवं नीति",
+      "title_en": "Dharmaśāstra, Artha & Nīti",
+      "description": "Manusmṛti, Yājñavalkya, Kauṭilīya Arthaśāstra & Nīti texts.",
+      "tracks": [
+        "net-73",
+        "net-25",
+        "ap-sanskrit",
+        "tgt-pgt",
+        "upsc-opt",
+        "phd"
+      ],
+      "weight_net73": 5,
+      "weight_net25": 5
+    },
+    {
+      "id": "jyotisha-ayurveda",
+      "number": 10,
+      "title_sa": "ज्योतिषम् आयुर्वेदः",
+      "title_hi": "ज्योतिष, आयुर्वेद एवं विज्ञान",
+      "title_en": "Jyotiṣa, Āyurveda & Science",
+      "description": "Sūryasiddhānta, Siddhāntaśiromaṇi, Caraka, Suśruta & Vāstu.",
+      "tracks": [
+        "net-73",
+        "net-25",
+        "ap-sanskrit",
+        "tgt-pgt",
+        "upsc-opt",
+        "phd"
+      ],
+      "weight_net73": 4,
+      "weight_net25": 4
+    },
+    {
+      "id": "epigraphy-history",
+      "number": 11,
+      "title_sa": "अभिलेख-लिपिविज्ञानम्",
+      "title_hi": "अभिलेख, लिपि एवं साहित्य इतिहास",
+      "title_en": "Epigraphy, Scripts & History",
+      "description": "Brāhmī, Kharoṣṭhī, Aśokan/Gupta inscriptions & chronology.",
+      "tracks": [
+        "net-73",
+        "net-25",
+        "ap-sanskrit",
+        "tgt-pgt",
+        "upsc-opt",
+        "phd"
+      ],
+      "weight_net73": 4,
+      "weight_net25": 4
+    },
+    {
+      "id": "paper1-research",
+      "number": 12,
+      "title_sa": "सामान्य-अभियोग्यता",
+      "title_hi": "प्रथम-पत्र एवं शोध-पद्धति",
+      "title_en": "Research Methodology & Paper 1",
+      "description": "Teaching, Research Aptitude, Comprehension, Logic, ICT/NLP & Higher Ed.",
+      "tracks": [
+        "net-73",
+        "net-25",
+        "ap-sanskrit",
+        "tgt-pgt",
+        "upsc-opt",
+        "phd"
+      ],
+      "weight_net73": 3,
+      "weight_net25": 3
+    }
+  ]
+}

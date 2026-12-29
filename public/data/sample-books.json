@@ -1,0 +1,194 @@
+{
+  "license": "public-domain",
+  "books": [
+    {
+      "id": "gita-ch2",
+      "title": "श्रीमद्भगवद्गीता (अध्यायः २ चयनम्)",
+      "title_en": "Bhagavadgītā — Chapter 2 Selections",
+      "author": "महर्षि वेदव्यासः",
+      "genre": "shastra",
+      "domain": "itihasa-purana",
+      "sections": [
+        {
+          "name": "द्वितीयोऽध्यायः — सांख्ययोगः",
+          "entries": [
+            {
+              "n": "2.11",
+              "v": "अशोच्यानन्वशोचस्त्वं प्रज्ञावादांश्च भाषसे । गतासूनगतासूंश्च नानुशोचन्ति पण्डिताः ॥",
+              "padaccheda": "अशोच्यान् अन्वशोचः त्वम् प्रज्ञा-वादान् च भाषसे । गत-असून् अगत-असून् च न अनुशोचन्ति पण्डिताः ॥",
+              "anvaya": "त्वम् अशोच्यान् अन्वशोचः प्रज्ञावादान् च भाषसे; पण्डिताः गतासून् अगतासून् च न अनुशोचन्ति।",
+              "bhavartha_hi": "तुम जिनके लिए शोक नहीं करना चाहिए उनके लिए शोक कर रहे हो और पण्डितों जैसी बातें करते हो। ज्ञानी जन मृत या जीवित किसी के लिए शोक नहीं करते।",
+              "bhavartha_en": "You grieve for those who ought not be grieved for, yet speak words of wisdom; the wise grieve neither for the departed nor the living.",
+              "commentaries": [
+                {
+                  "name": "मूल-टीका-सारः",
+                  "author": "Original Study Gloss",
+                  "text": "Here begins the philosophical teaching of the Gītā distinguishing transient bodies from the imperishable Ātman.",
+                  "pratikas": [
+                    {
+                      "lemma": "पण्डिताः",
+                      "note": "आत्मज्ञाः (those possessing self-knowledge)."
+                    },
+                    {
+                      "lemma": "प्रज्ञावादान्",
+                      "note": "बुद्धिमद्वचनानि (words resembling wisdom)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "2.20",
+              "v": "न जायते म्रियते वा कदाचिन्नायं भूत्वा भविता वा न भूयः । अजो नित्यः शाश्वतोऽयं पुराणो न हन्यते हन्यमाने शरीरे ॥",
+              "padaccheda": "न जायते म्रियते वा कदाचित् न अयं भूत्वा भविता वा न भूयः । अजः नित्यः शाश्वतः अयं पुराणः न हन्यते हन्यमाने शरीरे ॥",
+              "anvaya": "अयम् आत्मा कदाचित् न जायते न वा म्रियते; अजः नित्यः शाश्वतः पुराणः अयं शरीरे हन्यमाने न हन्यते।",
+              "bhavartha_hi": "यह आत्मा न कभी जन्म लेता है, न मरता है। यह अजन्मा, नित्य, शाश्वत व पुरातन है; शरीर के मारे जाने पर भी नहीं मारा जाता।",
+              "bhavartha_en": "The Self is never born nor dies; unborn, eternal, everlasting, and ancient, it is not slain when the body is slain.",
+              "commentaries": [
+                {
+                  "name": "मूल-टीका-सारः",
+                  "author": "Original Study Gloss",
+                  "text": "Enumerates six bhāva-vikāras (modifications of becoming) absent in the Ātman.",
+                  "pratikas": [
+                    {
+                      "lemma": "अजः",
+                      "note": "जन्म-रहितः (unborn)."
+                    },
+                    {
+                      "lemma": "हन्यमाने शरीरे",
+                      "note": "सति सप्तमी (2.3.37 locative absolute)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "2.47",
+              "v": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन । मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥",
+              "padaccheda": "कर्मणि एव अधिकारः ते मा फलेषु कदाचन । मा कर्म-फल-हेतुः भूः मा ते सङ्गः अस्तु अकर्मणि ॥",
+              "anvaya": "ते कर्मणि एव अधिकारः, फलेषु कदाचन मा; कर्मफलहेतुः मा भूः, ते अकर्मणि सङ्गः मा अस्तु।",
+              "bhavartha_hi": "तुम्हारा अधिकार केवल कर्म करने में है, फल में कभी नहीं। कर्मफल का कारण मत बनो और अकर्म में भी आसक्ति मत रखो।",
+              "bhavartha_en": "Your right is solely to action, never to its fruits; neither make fruit your motive nor cling to inaction.",
+              "commentaries": [
+                {
+                  "name": "निष्कामकर्म-सङ्केतः",
+                  "author": "Original Study Gloss",
+                  "text": "Core four-part maxim defining karma-yoga against both selfish attachment and quietist inertia.",
+                  "pratikas": [
+                    {
+                      "lemma": "अधिकारः",
+                      "note": "कर्तव्य-योग्यता (jurisdiction of effort)."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sankshepa-ramayanam",
+      "title": "सङ्क्षेपरामायणम् (बालकाण्डे सर्गः १ चयनम्)",
+      "title_en": "Saṅkṣepa-Rāmāyaṇam (Selections)",
+      "author": "महर्षि वाल्मीकिः",
+      "genre": "itihasa",
+      "domain": "itihasa-purana",
+      "sections": [
+        {
+          "name": "बालकाण्डे प्रथमः सर्गः",
+          "entries": [
+            {
+              "n": "1.1",
+              "v": "तपःस्वाध्यायनिरतं तपस्वी वाग्विदां वरम् । नारदं परिपप्रच्छ वाल्मीकिर्मुनिपुङ्गवम् ॥",
+              "anvaya": "तपस्वी वाल्मीकिः तपःस्वाध्यायनिरतं वाग्विदां वरं मुनिपुङ्गवं नारदं परिपप्रच्छ।",
+              "bhavartha_hi": "तपस्वी वाल्मीकि ने तप व स्वाध्याय में निरत, वाक्पटुओं में श्रेष्ठ मुनि नारद से प्रश्न किया।",
+              "bhavartha_en": "Ascetic Vālmīki questioned Nārada, devoted to austerity and study, foremost among eloquent sages."
+            },
+            {
+              "n": "1.2",
+              "v": "को न्वस्मिन्साम्प्रतं लोके गुणवान्कश्च वीर्यवान् । धर्मज्ञश्च कृतज्ञश्च सत्यवाक्यो दृढव्रतः ॥",
+              "anvaya": "साम्प्रतम् अस्मिन् लोके गुणवान् वीर्यवान् धर्मज्ञः कृतज्ञः सत्यवाक्यः दृढव्रतः कः नु?",
+              "bhavartha_hi": "इस समय इस संसार में कौन गुणवान, पराक्रमी, धर्मज्ञ, कृतज्ञ, सत्यवादी और दृढ़व्रती है?",
+              "bhavartha_en": "Who today in this world is virtuous, heroic, righteous, grateful, truthful, and firm of vow?"
+            },
+            {
+              "n": "1.18",
+              "v": "सर्वदाभिगतः सद्भिः समुद्र इव सिन्धुभिः । आर्यः सर्वसमश्चैव सदैव प्रियदर्शनः ॥",
+              "anvaya": "सः सिन्धुभिः समुद्रः इव सद्भिः सर्वदा अभिगतः, आर्यः सर्वसमः सदैव प्रियदर्शनः च।",
+              "bhavartha_hi": "जैसे नदियाँ समुद्र से मिलती हैं वैसे ही सज्जन सदा उनके पास जाते हैं; वे आर्य, समदर्शी व प्रियदर्शी हैं।",
+              "bhavartha_en": "Always sought by the noble as oceans are by rivers, dignified, impartial to all, and ever pleasing to behold."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nitishatakam-sample",
+      "title": "नीतिशतकम् (चयनित पद्यानि)",
+      "title_en": "Nītiśatakam — Selected Verses",
+      "author": "भर्तृहरिः",
+      "genre": "khandakavya",
+      "domain": "sahitya-kavya",
+      "sections": [
+        {
+          "name": "विद्वत्पद्धतिः",
+          "entries": [
+            {
+              "n": "16",
+              "v": "विद्या नाम नरस्य रूपमधिकं प्रच्छन्नगुप्तं धनं विद्या भोगकरी यशः सुखकरी विद्या गुरूणां गुरुः ।",
+              "bhavartha_hi": "विद्या मनुष्य का श्रेष्ठ रूप, गुप्त धन, यश-सुखदायिनी और गुरुओं की भी गुरु है।",
+              "bhavartha_en": "Learning is man's finest beauty, hidden treasure, giver of honor and joy, and teacher of teachers."
+            },
+            {
+              "n": "20",
+              "v": "येषां न विद्या न तपो न दानं ज्ञानं न शीलं न गुणो न धर्मः । ते मर्त्यलोके भुवि भारभूता मनुष्यरूपेण मृगाश्चरन्ति ॥",
+              "bhavartha_hi": "जिनमें विद्या, तप, दान, ज्ञान, शील, गुण व धर्म नहीं वे मनुष्य रूप में पृथ्वी पर भारस्वरूप हैं।",
+              "bhavartha_en": "Those lacking learning, austerity, charity, wisdom, character, virtue, or dharma roam earth as burdens in human form."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tarkasangraha-sample",
+      "title": "तर्कसङ्ग्रहः (मूल-टीका-चयनम्)",
+      "title_en": "Tarkasaṅgraha — Core Definitions",
+      "author": "अन्नम्भट्टः",
+      "genre": "shastra",
+      "domain": "darshana-astika",
+      "sections": [
+        {
+          "name": "पदार्थ-उद्देशः",
+          "entries": [
+            {
+              "n": "1",
+              "v": "द्रव्यगुणकर्मसामान्यविशेषसमवायाभावाः सप्त पदार्थाः ।",
+              "bhavartha_hi": "द्रव्य, गुण, कर्म, सामान्य, विशेष, समवाय और अभाव ये सात पदार्थ हैं।",
+              "bhavartha_en": "Substance, quality, action, universal, particularity, inherence, and non-existence are the seven categories.",
+              "commentaries": [
+                {
+                  "name": "न्यायबोधिनी-सारः",
+                  "author": "Original Study Gloss",
+                  "text": "Lists the seven Vaiśeṣika padārthas systematically; dravya comprises nine substances.",
+                  "pratikas": [
+                    {
+                      "lemma": "समवाय",
+                      "note": "नित्य सम्बन्ध (inseparable relation)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "n": "2",
+              "v": "तत्र द्रव्याणि पृथिव्यप्तेजोवाय्वाकाशकालदिगात्ममनांसि नवैव ।",
+              "bhavartha_hi": "इनमें द्रव्य नौ ही हैं: पृथ्वी, जल, तेज, वायु, आकाश, काल, दिशा, आत्मा और मन।",
+              "bhavartha_en": "Substances are strictly nine: earth, water, fire, air, ether, time, space, self, and mind."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

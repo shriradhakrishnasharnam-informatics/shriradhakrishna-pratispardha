@@ -1,0 +1,993 @@
+{
+  "license": "original-shriradhakrishna-agplv3",
+  "guides": [
+    {
+      "id": "tg-01",
+      "domain": "vedic",
+      "title_sa": "ऋग्वेदः संहिता-सूक्तानि",
+      "title_hi": "ऋग्वेद संहिता एवं प्रमुख सूक्त",
+      "title_en": "Ṛgveda Saṃhitā & Major Hymns",
+      "summary_en": "10 Maṇḍalas, 1,028 Sūktas (incl. 11 Vālakhilya), Śākala Śākhā, Hotā priest.",
+      "summary_hi": "ऋग्वेद के १० मण्डल, १०२८ सूक्त, शाकल शाखा एवं होता ऋत्विक्।",
+      "key_points": [
+        "10 Maṇḍalas, 1,028 Sūktas (incl. 11 Vālakhilya), Śākala Śākhā, Hotā priest.",
+        "ऋग्वेद के १० मण्डल, १०२८ सूक्त, शाकल शाखा एवं होता ऋत्विक्।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Ṛgveda Saṃhitā & Major Hymns — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Ṛgveda Saṃhitā & Major Hymns: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "ऋग्वेद के १० मण्डल, १०२८ सूक्त, शाकल शाखा एवं होता ऋत्विक्। (10 Maṇḍalas, 1,028 Sūktas (incl. 11 Vālakhilya), Śākala Śākhā, Hotā priest.)"
+      }
+    },
+    {
+      "id": "tg-02",
+      "domain": "vedic",
+      "title_sa": "यजुर्वेदः शुक्ल-कृष्ण-भेदः",
+      "title_hi": "शुक्ल एवं कृष्ण यजुर्वेद",
+      "title_en": "Śukla & Kṛṣṇa Yajurveda",
+      "summary_en": "Vājasaneyi (Kāṇva/Mādhyandina) vs Taittirīya/Maitrāyaṇī/Kāṭhaka; Adhvaryu priest.",
+      "summary_hi": "यजुर्वेद के दो भेद, शाखाएँ एवं अध्वर्यु ऋत्विक्।",
+      "key_points": [
+        "Vājasaneyi (Kāṇva/Mādhyandina) vs Taittirīya/Maitrāyaṇī/Kāṭhaka; Adhvaryu priest.",
+        "यजुर्वेद के दो भेद, शाखाएँ एवं अध्वर्यु ऋत्विक्।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Śukla & Kṛṣṇa Yajurveda — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Śukla & Kṛṣṇa Yajurveda: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "यजुर्वेद के दो भेद, शाखाएँ एवं अध्वर्यु ऋत्विक्। (Vājasaneyi (Kāṇva/Mādhyandina) vs Taittirīya/Maitrāyaṇī/Kāṭhaka; Adhvaryu priest.)"
+      }
+    },
+    {
+      "id": "tg-03",
+      "domain": "vedic",
+      "title_sa": "सामवेद-सङ्गीतपरम्परा",
+      "title_hi": "सामवेद एवं शाखाएँ",
+      "title_en": "Sāmaveda & Musical Tradition",
+      "summary_en": "Pūrvārcika/Uttarārcika, Kauthuma/Rāṇāyanīya/Jaiminīya; Udgātā priest.",
+      "summary_hi": "सामवेद की शाखाएँ, गान-पद्धति और उद्गाता ऋत्विक्।",
+      "key_points": [
+        "Pūrvārcika/Uttarārcika, Kauthuma/Rāṇāyanīya/Jaiminīya; Udgātā priest.",
+        "सामवेद की शाखाएँ, गान-पद्धति और उद्गाता ऋत्विक्।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Sāmaveda & Musical Tradition — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Sāmaveda & Musical Tradition: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "सामवेद की शाखाएँ, गान-पद्धति और उद्गाता ऋत्विक्। (Pūrvārcika/Uttarārcika, Kauthuma/Rāṇāyanīya/Jaiminīya; Udgātā priest.)"
+      }
+    },
+    {
+      "id": "tg-04",
+      "domain": "vedic",
+      "title_sa": "अथर्ववेदः पञ्चकल्पः",
+      "title_hi": "अथर्ववेद एवं विषय-वस्तु",
+      "title_en": "Atharvaveda & Themes",
+      "summary_en": "20 Kāṇḍas, Śaunaka/Paippalāda Śākhās, Brahmā priest, Pṛthivīsūkta.",
+      "summary_hi": "अथर्ववेद के २० काण्ड, शौनक-पैप्पलाद शाखाएँ एवं पृथिवीसूक्त।",
+      "key_points": [
+        "20 Kāṇḍas, Śaunaka/Paippalāda Śākhās, Brahmā priest, Pṛthivīsūkta.",
+        "अथर्ववेद के २० काण्ड, शौनक-पैप्पलाद शाखाएँ एवं पृथिवीसूक्त।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Atharvaveda & Themes — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Atharvaveda & Themes: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "अथर्ववेद के २० काण्ड, शौनक-पैप्पलाद शाखाएँ एवं पृथिवीसूक्त। (20 Kāṇḍas, Śaunaka/Paippalāda Śākhās, Brahmā priest, Pṛthivīsūkta.)"
+      }
+    },
+    {
+      "id": "tg-05",
+      "domain": "vedic",
+      "title_sa": "ब्राह्मण-आरण्यक-समन्वयः",
+      "title_hi": "ब्राह्मण एवं आरण्यक साहित्य",
+      "title_en": "Brāhmaṇas & Āraṇyakas",
+      "summary_en": "Aitareya, Śatapatha, Gopatha, Taittirīya mapping to the 4 Vedas.",
+      "summary_hi": "प्रमुख ब्राह्मण एवं आरण्यक ग्रन्थों की वेदवार सारिणी।",
+      "key_points": [
+        "Aitareya, Śatapatha, Gopatha, Taittirīya mapping to the 4 Vedas.",
+        "प्रमुख ब्राह्मण एवं आरण्यक ग्रन्थों की वेदवार सारिणी।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Brāhmaṇas & Āraṇyakas — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Brāhmaṇas & Āraṇyakas: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "प्रमुख ब्राह्मण एवं आरण्यक ग्रन्थों की वेदवार सारिणी। (Aitareya, Śatapatha, Gopatha, Taittirīya mapping to the 4 Vedas.)"
+      }
+    },
+    {
+      "id": "tg-06",
+      "domain": "vedic",
+      "title_sa": "प्रमुख-दश-उपनिषदः",
+      "title_hi": "दश प्रमुख उपनिषदः",
+      "title_en": "Ten Principal Upaniṣads",
+      "summary_en": "Īśa, Kena, Kaṭha, Praśna, Muṇḍaka, Māṇḍūkya, Taittirīya, Aitareya, Chāndogya, Bṛhadāraṇyaka.",
+      "summary_hi": "दश प्रमुख उपनिषदों के वेद-सम्बन्ध व महावाक्य।",
+      "key_points": [
+        "Īśa, Kena, Kaṭha, Praśna, Muṇḍaka, Māṇḍūkya, Taittirīya, Aitareya, Chāndogya, Bṛhadāraṇyaka.",
+        "दश प्रमुख उपनिषदों के वेद-सम्बन्ध व महावाक्य।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Ten Principal Upaniṣads — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Ten Principal Upaniṣads: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "दश प्रमुख उपनिषदों के वेद-सम्बन्ध व महावाक्य। (Īśa, Kena, Kaṭha, Praśna, Muṇḍaka, Māṇḍūkya, Taittirīya, Aitareya, Chāndogya, Bṛhadāraṇyaka.)"
+      }
+    },
+    {
+      "id": "tg-07",
+      "domain": "vedanga-ling",
+      "title_sa": "पाणिनीयशिक्षा-वर्णोच्चारणम्",
+      "title_hi": "शिक्षा वेदाङ्ग एवं उच्चारण",
+      "title_en": "Śikṣā & Phonetics",
+      "summary_en": "8 places of articulation (sthāna), internal/external effort (prayatna).",
+      "summary_hi": "अष्ट उच्चारण-स्थान एवं आभ्यन्तर/बाह्य प्रयत्न।",
+      "key_points": [
+        "8 places of articulation (sthāna), internal/external effort (prayatna).",
+        "अष्ट उच्चारण-स्थान एवं आभ्यन्तर/बाह्य प्रयत्न।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Śikṣā & Phonetics — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Śikṣā & Phonetics: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "अष्ट उच्चारण-स्थान एवं आभ्यन्तर/बाह्य प्रयत्न। (8 places of articulation (sthāna), internal/external effort (prayatna).)"
+      }
+    },
+    {
+      "id": "tg-08",
+      "domain": "vedanga-ling",
+      "title_sa": "कल्पसूत्र-चतुष्टयम्",
+      "title_hi": "कल्पसूत्र (श्रौत/गृह्य/धर्म/शुल्ब)",
+      "title_en": "Kalpa Sūtras & Śulba Geometry",
+      "summary_en": "Four divisions of Kalpa including Baudhāyana/Āpastamba geometry.",
+      "summary_hi": "श्रौत, गृह्य, धर्म एवं शुल्बसूत्र परिचय।",
+      "key_points": [
+        "Four divisions of Kalpa including Baudhāyana/Āpastamba geometry.",
+        "श्रौत, गृह्य, धर्म एवं शुल्बसूत्र परिचय।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Kalpa Sūtras & Śulba Geometry — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Kalpa Sūtras & Śulba Geometry: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "श्रौत, गृह्य, धर्म एवं शुल्बसूत्र परिचय। (Four divisions of Kalpa including Baudhāyana/Āpastamba geometry.)"
+      }
+    },
+    {
+      "id": "tg-09",
+      "domain": "vedanga-ling",
+      "title_sa": "यास्क-निरुक्तम्",
+      "title_hi": "यास्क का निरुक्त एवं चतुर्विध पद",
+      "title_en": "Nirukta & Fourfold Word Class",
+      "summary_en": "Nāmā, ākhyāta, upasarga, nipāta; 3 kāṇḍas: Naighaṇṭuka, Naigama, Daivata.",
+      "summary_hi": "यास्क का पद-विभाजन और तीन काण्ड।",
+      "key_points": [
+        "Nāmā, ākhyāta, upasarga, nipāta; 3 kāṇḍas: Naighaṇṭuka, Naigama, Daivata.",
+        "यास्क का पद-विभाजन और तीन काण्ड।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Nirukta & Fourfold Word Class — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Nirukta & Fourfold Word Class: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "यास्क का पद-विभाजन और तीन काण्ड। (Nāmā, ākhyāta, upasarga, nipāta; 3 kāṇḍas: Naighaṇṭuka, Naigama, Daivata.)"
+      }
+    },
+    {
+      "id": "tg-10",
+      "domain": "vedanga-ling",
+      "title_sa": "वैदिक-लौकिक-छन्दोविवेकः",
+      "title_hi": "छन्दःशास्त्र (वैदिक व लौकिक)",
+      "title_en": "Prosody: Vedic & Classical",
+      "summary_en": "7 major Vedic meters (Gāyatrī→Jagatī) + classical Vṛtta/Jāti.",
+      "summary_hi": "गायत्री से जगती तक वैदिक छन्द एवं लौकिक गण।",
+      "key_points": [
+        "7 major Vedic meters (Gāyatrī→Jagatī) + classical Vṛtta/Jāti.",
+        "गायत्री से जगती तक वैदिक छन्द एवं लौकिक गण।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Prosody: Vedic & Classical — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Prosody: Vedic & Classical: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "गायत्री से जगती तक वैदिक छन्द एवं लौकिक गण। (7 major Vedic meters (Gāyatrī→Jagatī) + classical Vṛtta/Jāti.)"
+      }
+    },
+    {
+      "id": "tg-11",
+      "domain": "vedanga-ling",
+      "title_sa": "वेदाङ्गज्योतिषम्",
+      "title_hi": "लगध का वेदाङ्गज्योतिष",
+      "title_en": "Vedāṅga Jyotiṣa",
+      "summary_en": "Ṛg (36 vv.) and Yajuṣ (43 vv.) recensions attributed to Lagadha.",
+      "summary_hi": "लगधकृत ऋक्/याजुष वेदाङ्गज्योतिष एवं ५-वर्षीय युग।",
+      "key_points": [
+        "Ṛg (36 vv.) and Yajuṣ (43 vv.) recensions attributed to Lagadha.",
+        "लगधकृत ऋक्/याजुष वेदाङ्गज्योतिष एवं ५-वर्षीय युग।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Vedāṅga Jyotiṣa — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Vedāṅga Jyotiṣa: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "लगधकृत ऋक्/याजुष वेदाङ्गज्योतिष एवं ५-वर्षीय युग। (Ṛg (36 vv.) and Yajuṣ (43 vv.) recensions attributed to Lagadha.)"
+      }
+    },
+    {
+      "id": "tg-12",
+      "domain": "vedanga-ling",
+      "title_sa": "ध्वनि-नियमः भाषाविज्ञानञ्च",
+      "title_hi": "ग्रिम, ग्रासमान, वर्नर नियम",
+      "title_en": "Indo-European Sound Laws",
+      "summary_en": "Centum vs Satem split, Grimm's, Grassmann's & Verner's laws.",
+      "summary_hi": "केन्तुम्-सतेम् वर्ग तथा प्रमुख ध्वनि-परिवर्तन नियम।",
+      "key_points": [
+        "Centum vs Satem split, Grimm's, Grassmann's & Verner's laws.",
+        "केन्तुम्-सतेम् वर्ग तथा प्रमुख ध्वनि-परिवर्तन नियम।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Indo-European Sound Laws — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Indo-European Sound Laws: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "केन्तुम्-सतेम् वर्ग तथा प्रमुख ध्वनि-परिवर्तन नियम। (Centum vs Satem split, Grimm's, Grassmann's & Verner's laws.)"
+      }
+    },
+    {
+      "id": "tg-13",
+      "domain": "vyakarana",
+      "title_sa": "माहेश्वरसूत्राणि-प्रत्याहाराः",
+      "title_hi": "१४ माहेश्वर सूत्र एवं ४२ प्रत्याहार",
+      "title_en": "Māheśvara Sūtras & Pratyāhāras",
+      "summary_en": "Formation of अच्, हल्, अल्, इक्, यण्, झल् via 1.1.71.",
+      "summary_hi": "१४ माहेश्वर सूत्र और प्रत्याहार निर्माण विधि।",
+      "key_points": [
+        "Formation of अच्, हल्, अल्, इक्, यण्, झल् via 1.1.71.",
+        "१४ माहेश्वर सूत्र और प्रत्याहार निर्माण विधि।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Māheśvara Sūtras & Pratyāhāras — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Māheśvara Sūtras & Pratyāhāras: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "१४ माहेश्वर सूत्र और प्रत्याहार निर्माण विधि। (Formation of अच्, हल्, अल्, इक्, यण्, झल् via 1.1.71.)"
+      }
+    },
+    {
+      "id": "tg-14",
+      "domain": "vyakarana",
+      "title_sa": "सन्धि-सिद्धान्तः (अच्-हल्-विसर्ग)",
+      "title_hi": "अच्, हल् व विसर्ग सन्धि",
+      "title_en": "Ac, Hal & Visarga Sandhi",
+      "summary_en": "Core Pāṇinian joining rules (6.1.77–114, 8.2.39–8.4.55).",
+      "summary_hi": "स्वर, व्यञ्जन व विसर्ग सन्धि के प्रमुख सूत्र।",
+      "key_points": [
+        "Core Pāṇinian joining rules (6.1.77–114, 8.2.39–8.4.55).",
+        "स्वर, व्यञ्जन व विसर्ग सन्धि के प्रमुख सूत्र।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Ac, Hal & Visarga Sandhi — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Ac, Hal & Visarga Sandhi: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "स्वर, व्यञ्जन व विसर्ग सन्धि के प्रमुख सूत्र। (Core Pāṇinian joining rules (6.1.77–114, 8.2.39–8.4.55).)"
+      }
+    },
+    {
+      "id": "tg-15",
+      "domain": "vyakarana",
+      "title_sa": "कारक-विभक्ति-निर्णयः",
+      "title_hi": "६ कारक एवं ७ विभक्तियाँ",
+      "title_en": "Kārakas & Vibhaktis",
+      "summary_en": "Mapping semantic roles (1.4.23–55) to case endings (2.3.1–73).",
+      "summary_hi": "कारक-विभक्ति सूत्र व उपपद विभक्तियाँ।",
+      "key_points": [
+        "Mapping semantic roles (1.4.23–55) to case endings (2.3.1–73).",
+        "कारक-विभक्ति सूत्र व उपपद विभक्तियाँ।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Kārakas & Vibhaktis — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Kārakas & Vibhaktis: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "कारक-विभक्ति सूत्र व उपपद विभक्तियाँ। (Mapping semantic roles (1.4.23–55) to case endings (2.3.1–73).)"
+      }
+    },
+    {
+      "id": "tg-16",
+      "domain": "vyakarana",
+      "title_sa": "षट्समास-विवेचनम्",
+      "title_hi": "अव्ययीभाव से बहुव्रीहि तक समास",
+      "title_en": "Six Classical Samāsas",
+      "summary_en": "Distinguishing Karmadhāraya vs Bahuvrīhi, Nañ/Upapada Tatpuruṣa.",
+      "summary_hi": "समास भेद, विग्रह व प्रधान पद पहचान।",
+      "key_points": [
+        "Distinguishing Karmadhāraya vs Bahuvrīhi, Nañ/Upapada Tatpuruṣa.",
+        "समास भेद, विग्रह व प्रधान पद पहचान।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Six Classical Samāsas — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Six Classical Samāsas: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "समास भेद, विग्रह व प्रधान पद पहचान। (Distinguishing Karmadhāraya vs Bahuvrīhi, Nañ/Upapada Tatpuruṣa.)"
+      }
+    },
+    {
+      "id": "tg-17",
+      "domain": "vyakarana",
+      "title_sa": "कृदन्त-प्रत्यय-मञ्जरी",
+      "title_hi": "कृदन्त प्रत्यय (निष्ठा/तुमुन्/क्त्वा)",
+      "title_en": "Kṛt Verbal Derivatives",
+      "summary_en": "ktvā/lyap, tumun, kta/ktavatu, śatṛ/śānac, kṛtya participles.",
+      "summary_hi": "मुख्य कृदन्त प्रत्यय व उनके काल/वाच्य अर्थ।",
+      "key_points": [
+        "ktvā/lyap, tumun, kta/ktavatu, śatṛ/śānac, kṛtya participles.",
+        "मुख्य कृदन्त प्रत्यय व उनके काल/वाच्य अर्थ।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Kṛt Verbal Derivatives — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Kṛt Verbal Derivatives: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "मुख्य कृदन्त प्रत्यय व उनके काल/वाच्य अर्थ। (ktvā/lyap, tumun, kta/ktavatu, śatṛ/śānac, kṛtya participles.)"
+      }
+    },
+    {
+      "id": "tg-18",
+      "domain": "vyakarana",
+      "title_sa": "तद्धित-स्त्रीप्रत्यय-सारः",
+      "title_hi": "तद्धित एवं स्त्रीप्रत्यय",
+      "title_en": "Taddhita & Feminine Affixes",
+      "summary_en": "-tva/-tā, matup, ṭāpa/ḍāpa/ṅīp/ṅīṣ rules.",
+      "summary_hi": "तद्धित और प्रमुख स्त्रीप्रत्यय सूत्र।",
+      "key_points": [
+        "-tva/-tā, matup, ṭāpa/ḍāpa/ṅīp/ṅīṣ rules.",
+        "तद्धित और प्रमुख स्त्रीप्रत्यय सूत्र।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Taddhita & Feminine Affixes — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Taddhita & Feminine Affixes: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "तद्धित और प्रमुख स्त्रीप्रत्यय सूत्र। (-tva/-tā, matup, ṭāpa/ḍāpa/ṅīp/ṅīṣ rules.)"
+      }
+    },
+    {
+      "id": "tg-19",
+      "domain": "vyakarana",
+      "title_sa": "वाक्यपदीयम्-स्फोटवादः",
+      "title_hi": "भर्तृहरि का स्फोट एवं शब्दब्रह्म",
+      "title_en": "Vākyapadīya & Sphoṭa Theory",
+      "summary_en": "Three kāṇḍas: Brahma, Vākya, Pada; Paśyantī/Madhyamā/Vaikharī.",
+      "summary_hi": "भर्तृहरि के तीन काण्ड व वाणी के स्तर।",
+      "key_points": [
+        "Three kāṇḍas: Brahma, Vākya, Pada; Paśyantī/Madhyamā/Vaikharī.",
+        "भर्तृहरि के तीन काण्ड व वाणी के स्तर।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Vākyapadīya & Sphoṭa Theory — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Vākyapadīya & Sphoṭa Theory: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "भर्तृहरि के तीन काण्ड व वाणी के स्तर। (Three kāṇḍas: Brahma, Vākya, Pada; Paśyantī/Madhyamā/Vaikharī.)"
+      }
+    },
+    {
+      "id": "tg-20",
+      "domain": "vyakarana",
+      "title_sa": "महाभाष्य-परिभाषा-सङ्ग्रहः",
+      "title_hi": "पतञ्जलि महाभाष्य एवं परिभाषाएँ",
+      "title_en": "Mahābhāṣya & Paribhāṣās",
+      "summary_en": "85 āhnikas; key usages, प्रयोजन, and Nāgeśa's Paribhāṣenduśekhara.",
+      "summary_hi": "महाभाष्य के ५ मुख्य प्रयोजन एवं परिभाषा।",
+      "key_points": [
+        "85 āhnikas; key usages, प्रयोजन, and Nāgeśa's Paribhāṣenduśekhara.",
+        "महाभाष्य के ५ मुख्य प्रयोजन एवं परिभाषा।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Mahābhāṣya & Paribhāṣās — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Mahābhāṣya & Paribhāṣās: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "महाभाष्य के ५ मुख्य प्रयोजन एवं परिभाषा। (85 āhnikas; key usages, प्रयोजन, and Nāgeśa's Paribhāṣenduśekhara.)"
+      }
+    },
+    {
+      "id": "tg-21",
+      "domain": "darshana-astika",
+      "title_sa": "सांख्य-पञ्चविंशतितत्त्वानि",
+      "title_hi": "सांख्यदर्शन के २५ तत्त्व",
+      "title_en": "Sāṅkhya 25 Tattvas",
+      "summary_en": "Prakṛti→Mahat→Ahaṅkāra→Manas/10 Indriyas/5 Tanmātras/5 Bhūtas + Puruṣa.",
+      "summary_hi": "सांख्य तत्त्व-क्रम व सत्कार्यवाद।",
+      "key_points": [
+        "Prakṛti→Mahat→Ahaṅkāra→Manas/10 Indriyas/5 Tanmātras/5 Bhūtas + Puruṣa.",
+        "सांख्य तत्त्व-क्रम व सत्कार्यवाद।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Sāṅkhya 25 Tattvas — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Sāṅkhya 25 Tattvas: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "सांख्य तत्त्व-क्रम व सत्कार्यवाद। (Prakṛti→Mahat→Ahaṅkāra→Manas/10 Indriyas/5 Tanmātras/5 Bhūtas + Puruṣa.)"
+      }
+    },
+    {
+      "id": "tg-22",
+      "domain": "darshana-astika",
+      "title_sa": "योग-अष्टाङ्ग-चित्तवृत्तयः",
+      "title_hi": "पतञ्जलि योगसूत्र व अष्टाङ्गयोग",
+      "title_en": "Pātañjala Yoga & Aṣṭāṅga",
+      "summary_en": "5 cittavṛttis, 5 kleśas, 4 pādas (Samādhi, Sādhana, Vibhūti, Kaivalya).",
+      "summary_hi": "योग के चार पाद, चित्तवृत्तियाँ और अष्टाङ्ग मार्ग।",
+      "key_points": [
+        "5 cittavṛttis, 5 kleśas, 4 pādas (Samādhi, Sādhana, Vibhūti, Kaivalya).",
+        "योग के चार पाद, चित्तवृत्तियाँ और अष्टाङ्ग मार्ग।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Pātañjala Yoga & Aṣṭāṅga — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Pātañjala Yoga & Aṣṭāṅga: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "योग के चार पाद, चित्तवृत्तियाँ और अष्टाङ्ग मार्ग। (5 cittavṛttis, 5 kleśas, 4 pādas (Samādhi, Sādhana, Vibhūti, Kaivalya).)"
+      }
+    },
+    {
+      "id": "tg-23",
+      "domain": "darshana-astika",
+      "title_sa": "न्याय-षोडशपदार्थाः",
+      "title_hi": "गौतम न्यायसूत्र एवं १६ पदार्थ",
+      "title_en": "Nyāya 16 Padārthas",
+      "summary_en": "Pramāṇa through Nigrahasthāna; Pañcāvayava syllogism.",
+      "summary_hi": "न्याय के १६ पदार्थ एवं पञ्चावयव अनुमान।",
+      "key_points": [
+        "Pramāṇa through Nigrahasthāna; Pañcāvayava syllogism.",
+        "न्याय के १६ पदार्थ एवं पञ्चावयव अनुमान।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Nyāya 16 Padārthas — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Nyāya 16 Padārthas: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "न्याय के १६ पदार्थ एवं पञ्चावयव अनुमान। (Pramāṇa through Nigrahasthāna; Pañcāvayava syllogism.)"
+      }
+    },
+    {
+      "id": "tg-24",
+      "domain": "darshana-astika",
+      "title_sa": "नव्यन्याय-अवच्छेदकता",
+      "title_hi": "गङ्गेश एवं नव्यन्याय भाषा",
+      "title_en": "Navya-Nyāya Technical Idiom",
+      "summary_en": "Tattvacintāmaṇi, avacchedaka, pratiyogī, anuyogī, viṣayatā.",
+      "summary_hi": "नव्यन्याय की तकनीकी शब्दावली व टीका परम्परा।",
+      "key_points": [
+        "Tattvacintāmaṇi, avacchedaka, pratiyogī, anuyogī, viṣayatā.",
+        "नव्यन्याय की तकनीकी शब्दावली व टीका परम्परा।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Navya-Nyāya Technical Idiom — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Navya-Nyāya Technical Idiom: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "नव्यन्याय की तकनीकी शब्दावली व टीका परम्परा। (Tattvacintāmaṇi, avacchedaka, pratiyogī, anuyogī, viṣayatā.)"
+      }
+    },
+    {
+      "id": "tg-25",
+      "domain": "darshana-astika",
+      "title_sa": "वैशेषिक-सप्तपदार्थाः",
+      "title_hi": "वैशेषिक के ७ पदार्थ",
+      "title_en": "Vaiśeṣika 7 Categories",
+      "summary_en": "Dravya (9), Guṇa (24), Karma (5), Sāmānya, Viśeṣa, Samavāya, Abhāva.",
+      "summary_hi": "वैशेषिक के ७ पदार्थ व ९ द्रव्य।",
+      "key_points": [
+        "Dravya (9), Guṇa (24), Karma (5), Sāmānya, Viśeṣa, Samavāya, Abhāva.",
+        "वैशेषिक के ७ पदार्थ व ९ द्रव्य।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Vaiśeṣika 7 Categories — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Vaiśeṣika 7 Categories: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "वैशेषिक के ७ पदार्थ व ९ द्रव्य। (Dravya (9), Guṇa (24), Karma (5), Sāmānya, Viśeṣa, Samavāya, Abhāva.)"
+      }
+    },
+    {
+      "id": "tg-26",
+      "domain": "darshana-astika",
+      "title_sa": "पूर्वमीमांसा-भाट्ट-प्राभाकर",
+      "title_hi": "मीमांसा (कुमारिल व प्रभाकर)",
+      "title_en": "Pūrva Mīmāṃsā Schools",
+      "summary_en": "5 vs 6 pramāṇas, Vidhi/Niṣedha, Apūrva, Śabdanityatva.",
+      "summary_hi": "भाट्ट (६ प्रमाण) व प्राभाकर (५ प्रमाण) मत।",
+      "key_points": [
+        "5 vs 6 pramāṇas, Vidhi/Niṣedha, Apūrva, Śabdanityatva.",
+        "भाट्ट (६ प्रमाण) व प्राभाकर (५ प्रमाण) मत।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Pūrva Mīmāṃsā Schools — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Pūrva Mīmāṃsā Schools: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "भाट्ट (६ प्रमाण) व प्राभाकर (५ प्रमाण) मत। (5 vs 6 pramāṇas, Vidhi/Niṣedha, Apūrva, Śabdanityatva.)"
+      }
+    },
+    {
+      "id": "tg-27",
+      "domain": "darshana-astika",
+      "title_sa": "अद्वैतवेदान्त-वेदान्तसारः",
+      "title_hi": "शङ्कराद्वैत एवं वेदान्तसार",
+      "title_en": "Advaita Vedānta & Vedāntasāra",
+      "summary_en": "Adhyāsa, Sādhanacatuṣṭaya, Pañcīkaraṇa, Mahāvākyas, Vivarta.",
+      "summary_hi": "अध्यास, पञ्चीकरण, अनुबन्धचतुष्टय।",
+      "key_points": [
+        "Adhyāsa, Sādhanacatuṣṭaya, Pañcīkaraṇa, Mahāvākyas, Vivarta.",
+        "अध्यास, पञ्चीकरण, अनुबन्धचतुष्टय।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Advaita Vedānta & Vedāntasāra — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Advaita Vedānta & Vedāntasāra: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "अध्यास, पञ्चीकरण, अनुबन्धचतुष्टय। (Adhyāsa, Sādhanacatuṣṭaya, Pañcīkaraṇa, Mahāvākyas, Vivarta.)"
+      }
+    },
+    {
+      "id": "tg-28",
+      "domain": "darshana-astika",
+      "title_sa": "विशिष्टाद्वैत-द्वैत-शुद्धाद्वैत",
+      "title_hi": "वेदान्त के प्रमुख सम्प्रदाय",
+      "title_en": "Comparative Vedānta Schools",
+      "summary_en": "Rāmānuja, Madhva, Nimbārka, Vallabha, Caitanya schools.",
+      "summary_hi": "वेदान्त के विभिन्न मत व उनके भाष्यकार।",
+      "key_points": [
+        "Rāmānuja, Madhva, Nimbārka, Vallabha, Caitanya schools.",
+        "वेदान्त के विभिन्न मत व उनके भाष्यकार।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Comparative Vedānta Schools — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Comparative Vedānta Schools: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "वेदान्त के विभिन्न मत व उनके भाष्यकार। (Rāmānuja, Madhva, Nimbārka, Vallabha, Caitanya schools.)"
+      }
+    },
+    {
+      "id": "tg-29",
+      "domain": "darshana-nastika",
+      "title_sa": "चार्वाक-लोकायतमतम्",
+      "title_hi": "चार्वाक (लोकायत) दर्शन",
+      "title_en": "Cārvāka Materialism",
+      "summary_en": "Only pratyakṣa pramāṇa, 4 elements (excluding ākāśa).",
+      "summary_hi": "प्रत्यक्षमात्र प्रमाण व चार भूत सिद्धान्त।",
+      "key_points": [
+        "Only pratyakṣa pramāṇa, 4 elements (excluding ākāśa).",
+        "प्रत्यक्षमात्र प्रमाण व चार भूत सिद्धान्त।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Cārvāka Materialism — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Cārvāka Materialism: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "प्रत्यक्षमात्र प्रमाण व चार भूत सिद्धान्त। (Only pratyakṣa pramāṇa, 4 elements (excluding ākāśa).)"
+      }
+    },
+    {
+      "id": "tg-30",
+      "domain": "darshana-nastika",
+      "title_sa": "बौद्धदर्शन-चतुःसम्प्रदायः",
+      "title_hi": "बौद्ध दर्शन के चार सम्प्रदाय",
+      "title_en": "Four Buddhist Schools",
+      "summary_en": "Vaibhāṣika, Sautrāntika, Yogācāra, Mādhyamika; 4 Noble Truths.",
+      "summary_hi": "वैभाषिक, सौत्रान्तिक, योगाचार एवं माध्यमिक मत।",
+      "key_points": [
+        "Vaibhāṣika, Sautrāntika, Yogācāra, Mādhyamika; 4 Noble Truths.",
+        "वैभाषिक, सौत्रान्तिक, योगाचार एवं माध्यमिक मत।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Four Buddhist Schools — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Four Buddhist Schools: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "वैभाषिक, सौत्रान्तिक, योगाचार एवं माध्यमिक मत। (Vaibhāṣika, Sautrāntika, Yogācāra, Mādhyamika; 4 Noble Truths.)"
+      }
+    },
+    {
+      "id": "tg-31",
+      "domain": "darshana-nastika",
+      "title_sa": "जैन-अनेकान्तवाद-स्याद्वादः",
+      "title_hi": "जैन दर्शन: सप्तभङ्गीनय",
+      "title_en": "Jaina Anekāntavāda & Syādvāda",
+      "summary_en": "7 predications, Pañcāstikāya, Triratna, 2 pramāṇas.",
+      "summary_hi": "स्याद्वाद, अनेकान्तवाद व त्रिरत्न।",
+      "key_points": [
+        "7 predications, Pañcāstikāya, Triratna, 2 pramāṇas.",
+        "स्याद्वाद, अनेकान्तवाद व त्रिरत्न।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Jaina Anekāntavāda & Syādvāda — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Jaina Anekāntavāda & Syādvāda: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "स्याद्वाद, अनेकान्तवाद व त्रिरत्न। (7 predications, Pañcāstikāya, Triratna, 2 pramāṇas.)"
+      }
+    },
+    {
+      "id": "tg-32",
+      "domain": "darshana-nastika",
+      "title_sa": "प्रत्यभिज्ञा-शैवदर्शनम्",
+      "title_hi": "काश्मीरी शैव/प्रत्यभिज्ञा दर्शन",
+      "title_en": "Kashmir Śaivism",
+      "summary_en": "36 Tattvas, Paramaśiva, Pratyabhijñāhṛdayam, Abhinavagupta.",
+      "summary_hi": "प्रत्यभिज्ञा दर्शन व ३६ तत्त्व।",
+      "key_points": [
+        "36 Tattvas, Paramaśiva, Pratyabhijñāhṛdayam, Abhinavagupta.",
+        "प्रत्यभिज्ञा दर्शन व ३६ तत्त्व।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Kashmir Śaivism — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Kashmir Śaivism: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "प्रत्यभिज्ञा दर्शन व ३६ तत्त्व। (36 Tattvas, Paramaśiva, Pratyabhijñāhṛdayam, Abhinavagupta.)"
+      }
+    },
+    {
+      "id": "tg-33",
+      "domain": "sahitya-kavya",
+      "title_sa": "बृहत्त्रयी-महाकाव्यानि",
+      "title_hi": "बृहत्त्रयी (किरात/शिशुपाल/नैषध)",
+      "title_en": "Bṛhattrayī Mahākāvyas",
+      "summary_en": "Kirātārjunīya (18), Śiśupālavadha (20), Naiṣadhīyacarita (22).",
+      "summary_hi": "बृहत्त्रयी के सर्ग, कवि व मुख्य कथानक।",
+      "key_points": [
+        "Kirātārjunīya (18), Śiśupālavadha (20), Naiṣadhīyacarita (22).",
+        "बृहत्त्रयी के सर्ग, कवि व मुख्य कथानक।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Bṛhattrayī Mahākāvyas — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Bṛhattrayī Mahākāvyas: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "बृहत्त्रयी के सर्ग, कवि व मुख्य कथानक। (Kirātārjunīya (18), Śiśupālavadha (20), Naiṣadhīyacarita (22).)"
+      }
+    },
+    {
+      "id": "tg-34",
+      "domain": "sahitya-kavya",
+      "title_sa": "लघुत्रयी-कालिदासकाव्यम्",
+      "title_hi": "लघुत्रयी (रघु/कुमार/मेघ)",
+      "title_en": "Laghutrayī of Kālidāsa",
+      "summary_en": "Raghuvaṃśa (19), Kumārasambhava (17), Meghadūta (2 parts).",
+      "summary_hi": "कालिदास के महाकाव्य व खण्डकाव्य।",
+      "key_points": [
+        "Raghuvaṃśa (19), Kumārasambhava (17), Meghadūta (2 parts).",
+        "कालिदास के महाकाव्य व खण्डकाव्य।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Laghutrayī of Kālidāsa — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Laghutrayī of Kālidāsa: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "कालिदास के महाकाव्य व खण्डकाव्य। (Raghuvaṃśa (19), Kumārasambhava (17), Meghadūta (2 parts).)"
+      }
+    },
+    {
+      "id": "tg-35",
+      "domain": "sahitya-kavya",
+      "title_sa": "गद्यत्रयी-बाण-दण्डी-सुबन्धु",
+      "title_hi": "गद्यकाव्य एवं गद्यत्रयी",
+      "title_en": "Classical Prose Classics",
+      "summary_en": "Kādambarī, Harṣacarita, Daśakumāracarita, Vāsavadattā.",
+      "summary_hi": "कथा व आख्यायिका में भेद एवं प्रमुख गद्यग्रन्थ।",
+      "key_points": [
+        "Kādambarī, Harṣacarita, Daśakumāracarita, Vāsavadattā.",
+        "कथा व आख्यायिका में भेद एवं प्रमुख गद्यग्रन्थ।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Classical Prose Classics — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Classical Prose Classics: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "कथा व आख्यायिका में भेद एवं प्रमुख गद्यग्रन्थ। (Kādambarī, Harṣacarita, Daśakumāracarita, Vāsavadattā.)"
+      }
+    },
+    {
+      "id": "tg-36",
+      "domain": "sahitya-kavya",
+      "title_sa": "भास-नाटकचक्रम्",
+      "title_hi": "भास के १३ नाटक",
+      "title_en": "13 Plays of Bhāsa",
+      "summary_en": "Svapnavāsavadattam, Pratijñāyaugandharāyaṇam, Dūtavākya etc.",
+      "summary_hi": "भास के त्रयोदश रूपक एवं विशेषताएँ।",
+      "key_points": [
+        "Svapnavāsavadattam, Pratijñāyaugandharāyaṇam, Dūtavākya etc.",
+        "भास के त्रयोदश रूपक एवं विशेषताएँ।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "13 Plays of Bhāsa — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "13 Plays of Bhāsa: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "भास के त्रयोदश रूपक एवं विशेषताएँ। (Svapnavāsavadattam, Pratijñāyaugandharāyaṇam, Dūtavākya etc.)"
+      }
+    },
+    {
+      "id": "tg-37",
+      "domain": "sahitya-kavya",
+      "title_sa": "प्रमुख-रूपक-सङ्ग्रहः",
+      "title_hi": "अभिज्ञानशाकुन्तलम् आदि रूपक",
+      "title_en": "Major Sanskrit Dramas",
+      "summary_en": "Śākuntalam, Mṛcchakaṭikam, Uttararāmacaritam, Mudrārākṣasam.",
+      "summary_hi": "प्रमुख नाटकों के अङ्क, नायक व रस।",
+      "key_points": [
+        "Śākuntalam, Mṛcchakaṭikam, Uttararāmacaritam, Mudrārākṣasam.",
+        "प्रमुख नाटकों के अङ्क, नायक व रस।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Major Sanskrit Dramas — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Major Sanskrit Dramas: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "प्रमुख नाटकों के अङ्क, नायक व रस। (Śākuntalam, Mṛcchakaṭikam, Uttararāmacaritam, Mudrārākṣasam.)"
+      }
+    },
+    {
+      "id": "tg-38",
+      "domain": "kavyashastra",
+      "title_sa": "भरत-नाट्यशास्त्र-रससूत्रम्",
+      "title_hi": "नाट्यशास्त्र एवं रस-व्याख्याकार",
+      "title_en": "Nāṭyaśāstra & Rasa Commentators",
+      "summary_en": "Bhaṭṭa Lollaṭa (Utpatti), Śaṅkuka (Anumiti), Bhaṭṭa Nāyaka (Bhukti), Abhinava (Abhivyakti).",
+      "summary_hi": "रससूत्र के चारों व्याख्याकारों के मत।",
+      "key_points": [
+        "Bhaṭṭa Lollaṭa (Utpatti), Śaṅkuka (Anumiti), Bhaṭṭa Nāyaka (Bhukti), Abhinava (Abhivyakti).",
+        "रससूत्र के चारों व्याख्याकारों के मत।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Nāṭyaśāstra & Rasa Commentators — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Nāṭyaśāstra & Rasa Commentators: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "रससूत्र के चारों व्याख्याकारों के मत। (Bhaṭṭa Lollaṭa (Utpatti), Śaṅkuka (Anumiti), Bhaṭṭa Nāyaka (Bhukti), Abhinava (Abhivyakti).)"
+      }
+    },
+    {
+      "id": "tg-39",
+      "domain": "kavyashastra",
+      "title_sa": "ध्वनि-सिद्धान्तः (आनन्दवर्धनः)",
+      "title_hi": "ध्वन्यालोक एवं ध्वनि-भेद",
+      "title_en": "Dhvani Theory",
+      "summary_en": "Vastu, Alaṅkāra, Rasa dhvani; Avivecitavācya vs Vivakṣitānyaparavācya.",
+      "summary_hi": "ध्वनि के प्रमुख भेद व व्यञ्जना शक्ति।",
+      "key_points": [
+        "Vastu, Alaṅkāra, Rasa dhvani; Avivecitavācya vs Vivakṣitānyaparavācya.",
+        "ध्वनि के प्रमुख भेद व व्यञ्जना शक्ति।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Dhvani Theory — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Dhvani Theory: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "ध्वनि के प्रमुख भेद व व्यञ्जना शक्ति। (Vastu, Alaṅkāra, Rasa dhvani; Avivecitavācya vs Vivakṣitānyaparavācya.)"
+      }
+    },
+    {
+      "id": "tg-40",
+      "domain": "kavyashastra",
+      "title_sa": "शब्दशक्ति-विवेकः",
+      "title_hi": "अभिधा, लक्षणा एवं व्यञ्जना",
+      "title_en": "Three Powers of Word",
+      "summary_en": "Rūḍhi/Prayojana lakṣaṇā, Śābdī/Ārthī vyañjanā.",
+      "summary_hi": "अभिधा, लक्षणा, व्यञ्जना एवं तात्पर्य।",
+      "key_points": [
+        "Rūḍhi/Prayojana lakṣaṇā, Śābdī/Ārthī vyañjanā.",
+        "अभिधा, लक्षणा, व्यञ्जना एवं तात्पर्य।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Three Powers of Word — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Three Powers of Word: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "अभिधा, लक्षणा, व्यञ्जना एवं तात्पर्य। (Rūḍhi/Prayojana lakṣaṇā, Śābdī/Ārthī vyañjanā.)"
+      }
+    },
+    {
+      "id": "tg-41",
+      "domain": "kavyashastra",
+      "title_sa": "अलंकार-रीति-वक्रोक्ति-औचित्यम्",
+      "title_hi": "काव्यशास्त्र के ६ सम्प्रदाय",
+      "title_en": "Six Schools of Poetics",
+      "summary_en": "Rasa, Alaṅkāra, Rīti, Dhvani, Vakrokti, Aucitya founders & texts.",
+      "summary_hi": "छह काव्यसम्प्रदाय व उनके प्रवर्तक।",
+      "key_points": [
+        "Rasa, Alaṅkāra, Rīti, Dhvani, Vakrokti, Aucitya founders & texts.",
+        "छह काव्यसम्प्रदाय व उनके प्रवर्तक।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Six Schools of Poetics — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Six Schools of Poetics: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "छह काव्यसम्प्रदाय व उनके प्रवर्तक। (Rasa, Alaṅkāra, Rīti, Dhvani, Vakrokti, Aucitya founders & texts.)"
+      }
+    },
+    {
+      "id": "tg-42",
+      "domain": "kavyashastra",
+      "title_sa": "मम्मट-विश्वनाथ-जगन्नाथः",
+      "title_hi": "काव्यप्रकाश, साहित्यदर्पण, रसगङ्गाधर",
+      "title_en": "Late Canonical Poetics",
+      "summary_en": "10 Ullāsas of Kāvyaprakāśa, 10 Paricchedas of Sāhityadarpaṇa.",
+      "summary_hi": "मम्मट, विश्वनाथ व जगन्नाथ के काव्यलक्षण।",
+      "key_points": [
+        "10 Ullāsas of Kāvyaprakāśa, 10 Paricchedas of Sāhityadarpaṇa.",
+        "मम्मट, विश्वनाथ व जगन्नाथ के काव्यलक्षण।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Late Canonical Poetics — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Late Canonical Poetics: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "मम्मट, विश्वनाथ व जगन्नाथ के काव्यलक्षण। (10 Ullāsas of Kāvyaprakāśa, 10 Paricchedas of Sāhityadarpaṇa.)"
+      }
+    },
+    {
+      "id": "tg-43",
+      "domain": "itihasa-purana",
+      "title_sa": "वाल्मीकि-रामायण-काण्डानि",
+      "title_hi": "रामायण के ७ काण्ड व २४००० श्लोक",
+      "title_en": "Vālmīki Rāmāyaṇa Structure",
+      "summary_en": "Bāla through Uttara Kāṇḍas, Sarga highlights & ādikāvya metrics.",
+      "summary_hi": "रामायण के सप्तकाण्ड एवं साहित्यिक महत्त्व।",
+      "key_points": [
+        "Bāla through Uttara Kāṇḍas, Sarga highlights & ādikāvya metrics.",
+        "रामायण के सप्तकाण्ड एवं साहित्यिक महत्त्व।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Vālmīki Rāmāyaṇa Structure — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Vālmīki Rāmāyaṇa Structure: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "रामायण के सप्तकाण्ड एवं साहित्यिक महत्त्व। (Bāla through Uttara Kāṇḍas, Sarga highlights & ādikāvya metrics.)"
+      }
+    },
+    {
+      "id": "tg-44",
+      "domain": "itihasa-purana",
+      "title_sa": "महाभारत-अष्टादशपर्वाणि",
+      "title_hi": "महाभारत के १८ पर्व एवं गीता",
+      "title_en": "Mahābhārata 18 Parvans",
+      "summary_en": "Ādi through Svargārohaṇa; Bhīṣmaparva contains Bhagavadgītā.",
+      "summary_hi": "महाभारत के १८ पर्व व मुख्य प्रसंग।",
+      "key_points": [
+        "Ādi through Svargārohaṇa; Bhīṣmaparva contains Bhagavadgītā.",
+        "महाभारत के १८ पर्व व मुख्य प्रसंग।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Mahābhārata 18 Parvans — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Mahābhārata 18 Parvans: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "महाभारत के १८ पर्व व मुख्य प्रसंग। (Ādi through Svargārohaṇa; Bhīṣmaparva contains Bhagavadgītā.)"
+      }
+    },
+    {
+      "id": "tg-45",
+      "domain": "itihasa-purana",
+      "title_sa": "अष्टादश-महापुराणानि",
+      "title_hi": "१८ महापुराण एवं पञ्चलक्षण",
+      "title_en": "18 Mahāpurāṇas",
+      "summary_en": "Sāttvika, Rājasa, Tāmasa classification & 5 Purāṇa marks.",
+      "summary_hi": "पुराण पञ्चलक्षण व अष्टादश नाम।",
+      "key_points": [
+        "Sāttvika, Rājasa, Tāmasa classification & 5 Purāṇa marks.",
+        "पुराण पञ्चलक्षण व अष्टादश नाम।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "18 Mahāpurāṇas — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "18 Mahāpurāṇas: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "पुराण पञ्चलक्षण व अष्टादश नाम। (Sāttvika, Rājasa, Tāmasa classification & 5 Purāṇa marks.)"
+      }
+    },
+    {
+      "id": "tg-46",
+      "domain": "itihasa-purana",
+      "title_sa": "श्रीमद्भागवत-दार्शनिकदृष्टिः",
+      "title_hi": "श्रीमद्भागवत के १२ स्कन्ध एवं तत्त्वज्ञान",
+      "title_en": "Bhāgavata Purāṇa Philosophy",
+      "summary_en": "12 Skandhas, Daśalakṣaṇa, Navadhā Bhakti, cosmology.",
+      "summary_hi": "श्रीमद्भागवत की नवधा भक्ति व दशलक्षण।",
+      "key_points": [
+        "12 Skandhas, Daśalakṣaṇa, Navadhā Bhakti, cosmology.",
+        "श्रीमद्भागवत की नवधा भक्ति व दशलक्षण।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Bhāgavata Purāṇa Philosophy — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Bhāgavata Purāṇa Philosophy: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "श्रीमद्भागवत की नवधा भक्ति व दशलक्षण। (12 Skandhas, Daśalakṣaṇa, Navadhā Bhakti, cosmology.)"
+      }
+    },
+    {
+      "id": "tg-47",
+      "domain": "dharma-artha",
+      "title_sa": "मनु-याज्ञवल्क्य-स्मृती",
+      "title_hi": "मनुस्मृति एवं याज्ञवल्क्यस्मृति",
+      "title_en": "Manusmṛti & Yājñavalkya",
+      "summary_en": "12 Adhyāyas of Manu; Ācāra/Vyavahāra/Prāyaścitta in Yājñavalkya.",
+      "summary_hi": "स्मृतियों का संरचनात्मक विभाजन व टीकाकार।",
+      "key_points": [
+        "12 Adhyāyas of Manu; Ācāra/Vyavahāra/Prāyaścitta in Yājñavalkya.",
+        "स्मृतियों का संरचनात्मक विभाजन व टीकाकार।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Manusmṛti & Yājñavalkya — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Manusmṛti & Yājñavalkya: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "स्मृतियों का संरचनात्मक विभाजन व टीकाकार। (12 Adhyāyas of Manu; Ācāra/Vyavahāra/Prāyaścitta in Yājñavalkya.)"
+      }
+    },
+    {
+      "id": "tg-48",
+      "domain": "dharma-artha",
+      "title_sa": "कौटिलीय-अर्थशास्त्रम्",
+      "title_hi": "कौटिल्य का सप्ताङ्ग एवं षाड्गुण्य",
+      "title_en": "Kauṭilīya Arthaśāstra",
+      "summary_en": "15 Adhikaraṇas, 150 Adhyāyas, 7 limbs, Maṇḍala & 6 policies.",
+      "summary_hi": "कौटिल्य के १५ अधिकरण व राजमण्डल।",
+      "key_points": [
+        "15 Adhikaraṇas, 150 Adhyāyas, 7 limbs, Maṇḍala & 6 policies.",
+        "कौटिल्य के १५ अधिकरण व राजमण्डल।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Kauṭilīya Arthaśāstra — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Kauṭilīya Arthaśāstra: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "कौटिल्य के १५ अधिकरण व राजमण्डल। (15 Adhikaraṇas, 150 Adhyāyas, 7 limbs, Maṇḍala & 6 policies.)"
+      }
+    },
+    {
+      "id": "tg-49",
+      "domain": "jyotisha-ayurveda",
+      "title_sa": "सूर्यसिद्धान्त-सिद्धान्तशिरोमणिः",
+      "title_hi": "भारतीय ज्योतिष-सिद्धान्त ग्रन्थ",
+      "title_en": "Classical Indian Astronomy",
+      "summary_en": "Āryabhaṭīya, Sūryasiddhānta, Brāhmasphuṭasiddhānta, Bhāskara II.",
+      "summary_hi": "प्रमुख खगोलशास्त्री एवं उनके ग्रन्थ।",
+      "key_points": [
+        "Āryabhaṭīya, Sūryasiddhānta, Brāhmasphuṭasiddhānta, Bhāskara II.",
+        "प्रमुख खगोलशास्त्री एवं उनके ग्रन्थ।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Classical Indian Astronomy — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Classical Indian Astronomy: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "प्रमुख खगोलशास्त्री एवं उनके ग्रन्थ। (Āryabhaṭīya, Sūryasiddhānta, Brāhmasphuṭasiddhānta, Bhāskara II.)"
+      }
+    },
+    {
+      "id": "tg-50",
+      "domain": "jyotisha-ayurveda",
+      "title_sa": "आयुर्वेद-बृहत्त्रयी",
+      "title_hi": "चरक, सुश्रुत एवं अष्टाङ्गहृदय",
+      "title_en": "Āyurveda Bṛhattrayī",
+      "summary_en": "Caraka, Suśruta (surgery), Vāgbhaṭa; tridoṣa & saptadhātu.",
+      "summary_hi": "त्रिदोष, सप्तधातु व बृहत्त्रयी परिचय।",
+      "key_points": [
+        "Caraka, Suśruta (surgery), Vāgbhaṭa; tridoṣa & saptadhātu.",
+        "त्रिदोष, सप्तधातु व बृहत्त्रयी परिचय।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Āyurveda Bṛhattrayī — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Āyurveda Bṛhattrayī: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "त्रिदोष, सप्तधातु व बृहत्त्रयी परिचय। (Caraka, Suśruta (surgery), Vāgbhaṭa; tridoṣa & saptadhātu.)"
+      }
+    },
+    {
+      "id": "tg-51",
+      "domain": "epigraphy-history",
+      "title_sa": "अशोक-गुप्त-अभिलेखाः",
+      "title_hi": "ब्राह्मी-खरोष्ठी एवं प्रमुख अभिलेख",
+      "title_en": "Major Inscriptions & Scripts",
+      "summary_en": "Girnār (Rudradāman), Prayāga (Samudragupta), Junāgaḍh (Skandagupta).",
+      "summary_hi": "प्रमुख अभिलेख, लिपि, शासक व रचयिता।",
+      "key_points": [
+        "Girnār (Rudradāman), Prayāga (Samudragupta), Junāgaḍh (Skandagupta).",
+        "प्रमुख अभिलेख, लिपि, शासक व रचयिता।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Major Inscriptions & Scripts — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Major Inscriptions & Scripts: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "प्रमुख अभिलेख, लिपि, शासक व रचयिता। (Girnār (Rudradāman), Prayāga (Samudragupta), Junāgaḍh (Skandagupta).)"
+      }
+    },
+    {
+      "id": "tg-52",
+      "domain": "paper1-research",
+      "title_sa": "शोधपद्धति-ICT-संस्कृतNLP",
+      "title_hi": "शोध पद्धति एवं डिजिटल संस्कृत",
+      "title_en": "Research Methods & Sanskrit NLP",
+      "summary_en": "Hypothesis, citation ethics, Unicode Devanāgarī, transliteration & morphological tools.",
+      "summary_hi": "शोध चरण, नैतिकता एवं डिजिटल संस्कृत उपकरण।",
+      "key_points": [
+        "Hypothesis, citation ethics, Unicode Devanāgarī, transliteration & morphological tools.",
+        "शोध चरण, नैतिकता एवं डिजिटल संस्कृत उपकरण।",
+        "Verify locus and commentator gloss via the Pramāṇa-Liṅka Citation Drawer."
+      ],
+      "citation": "Research Methods & Sanskrit NLP — Shriradhakrishna Pratispardha Study Atlas",
+      "self_check": {
+        "q": "Research Methods & Sanskrit NLP: मुख्य सिद्धान्त/संरचना संक्षेप में बताइए।",
+        "a": "शोध चरण, नैतिकता एवं डिजिटल संस्कृत उपकरण। (Hypothesis, citation ethics, Unicode Devanāgarī, transliteration & morphological tools.)"
+      }
+    }
+  ]
+}

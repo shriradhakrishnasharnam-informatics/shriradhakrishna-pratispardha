@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-pratispardha/schemas/curriculum.schema.json",
+  "title": "Shriradhakrishna Pratispardha 11-Tier Curriculum",
+  "type": "object",
+  "required": ["license", "tiers"],
+  "properties": {
+    "license": { "type": "string", "enum": ["public-domain", "CC0-1.0", "CC-BY-4.0", "original-shriradhakrishna-agplv3"] },
+    "tiers": {
+      "type": "array",
+      "minItems": 11,
+      "items": {
+        "type": "object",
+        "required": ["id", "number", "title_sa", "title_hi", "title_en", "lessons", "readiness_quiz"],
+        "properties": {
+          "id": { "type": "string" },
+          "number": { "type": "integer", "minimum": 1, "maximum": 11 },
+          "title_sa": { "type": "string" },
+          "title_hi": { "type": "string" },
+          "title_en": { "type": "string" },
+          "lessons": { "type": "array" },
+          "readiness_quiz": { "type": "array" }
+        }
+      }
+    }
+  }
+}

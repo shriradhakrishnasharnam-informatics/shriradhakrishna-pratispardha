@@ -1,0 +1,773 @@
+{
+  "license": "original-shriradhakrishna-agplv3",
+  "frames": [
+    {
+      "id": "tf-1-01",
+      "category": "Title & Abstract",
+      "sa": "अस्य शोधप्रबन्धस्य मुख्योद्देश्यं «विषयः 1» इत्यस्य मूलग्रन्थाधारितं समीक्षात्मकम् अध्ययनम् अस्ति।",
+      "hi": "[Title & Abstract #1] शोध-अध्याय में title & abstract हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Title & Abstract #1] Formal scholarly Sanskrit frame for title & abstract sections.",
+      "usage_note": "Insert into Lekhanī (Title & Abstract) and replace the placeholder."
+    },
+    {
+      "id": "tf-1-02",
+      "category": "Title & Abstract",
+      "sa": "अस्य शोधप्रबन्धस्य मुख्योद्देश्यं «विषयः 2» इत्यस्य मूलग्रन्थाधारितं समीक्षात्मकम् अध्ययनम् अस्ति।",
+      "hi": "[Title & Abstract #2] शोध-अध्याय में title & abstract हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Title & Abstract #2] Formal scholarly Sanskrit frame for title & abstract sections.",
+      "usage_note": "Insert into Lekhanī (Title & Abstract) and replace the placeholder."
+    },
+    {
+      "id": "tf-1-03",
+      "category": "Title & Abstract",
+      "sa": "अस्य शोधप्रबन्धस्य मुख्योद्देश्यं «विषयः 3» इत्यस्य मूलग्रन्थाधारितं समीक्षात्मकम् अध्ययनम् अस्ति।",
+      "hi": "[Title & Abstract #3] शोध-अध्याय में title & abstract हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Title & Abstract #3] Formal scholarly Sanskrit frame for title & abstract sections.",
+      "usage_note": "Insert into Lekhanī (Title & Abstract) and replace the placeholder."
+    },
+    {
+      "id": "tf-1-04",
+      "category": "Title & Abstract",
+      "sa": "अस्य शोधप्रबन्धस्य मुख्योद्देश्यं «विषयः 4» इत्यस्य मूलग्रन्थाधारितं समीक्षात्मकम् अध्ययनम् अस्ति।",
+      "hi": "[Title & Abstract #4] शोध-अध्याय में title & abstract हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Title & Abstract #4] Formal scholarly Sanskrit frame for title & abstract sections.",
+      "usage_note": "Insert into Lekhanī (Title & Abstract) and replace the placeholder."
+    },
+    {
+      "id": "tf-1-05",
+      "category": "Title & Abstract",
+      "sa": "अस्य शोधप्रबन्धस्य मुख्योद्देश्यं «विषयः 5» इत्यस्य मूलग्रन्थाधारितं समीक्षात्मकम् अध्ययनम् अस्ति।",
+      "hi": "[Title & Abstract #5] शोध-अध्याय में title & abstract हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Title & Abstract #5] Formal scholarly Sanskrit frame for title & abstract sections.",
+      "usage_note": "Insert into Lekhanī (Title & Abstract) and replace the placeholder."
+    },
+    {
+      "id": "tf-1-06",
+      "category": "Title & Abstract",
+      "sa": "अस्य शोधप्रबन्धस्य मुख्योद्देश्यं «विषयः 6» इत्यस्य मूलग्रन्थाधारितं समीक्षात्मकम् अध्ययनम् अस्ति।",
+      "hi": "[Title & Abstract #6] शोध-अध्याय में title & abstract हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Title & Abstract #6] Formal scholarly Sanskrit frame for title & abstract sections.",
+      "usage_note": "Insert into Lekhanī (Title & Abstract) and replace the placeholder."
+    },
+    {
+      "id": "tf-1-07",
+      "category": "Title & Abstract",
+      "sa": "अस्य शोधप्रबन्धस्य मुख्योद्देश्यं «विषयः 7» इत्यस्य मूलग्रन्थाधारितं समीक्षात्मकम् अध्ययनम् अस्ति।",
+      "hi": "[Title & Abstract #7] शोध-अध्याय में title & abstract हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Title & Abstract #7] Formal scholarly Sanskrit frame for title & abstract sections.",
+      "usage_note": "Insert into Lekhanī (Title & Abstract) and replace the placeholder."
+    },
+    {
+      "id": "tf-1-08",
+      "category": "Title & Abstract",
+      "sa": "अस्य शोधप्रबन्धस्य मुख्योद्देश्यं «विषयः 8» इत्यस्य मूलग्रन्थाधारितं समीक्षात्मकम् अध्ययनम् अस्ति।",
+      "hi": "[Title & Abstract #8] शोध-अध्याय में title & abstract हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Title & Abstract #8] Formal scholarly Sanskrit frame for title & abstract sections.",
+      "usage_note": "Insert into Lekhanī (Title & Abstract) and replace the placeholder."
+    },
+    {
+      "id": "tf-1-09",
+      "category": "Title & Abstract",
+      "sa": "अस्य शोधप्रबन्धस्य मुख्योद्देश्यं «विषयः 9» इत्यस्य मूलग्रन्थाधारितं समीक्षात्मकम् अध्ययनम् अस्ति।",
+      "hi": "[Title & Abstract #9] शोध-अध्याय में title & abstract हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Title & Abstract #9] Formal scholarly Sanskrit frame for title & abstract sections.",
+      "usage_note": "Insert into Lekhanī (Title & Abstract) and replace the placeholder."
+    },
+    {
+      "id": "tf-1-10",
+      "category": "Title & Abstract",
+      "sa": "अस्य शोधप्रबन्धस्य मुख्योद्देश्यं «विषयः 10» इत्यस्य मूलग्रन्थाधारितं समीक्षात्मकम् अध्ययनम् अस्ति।",
+      "hi": "[Title & Abstract #10] शोध-अध्याय में title & abstract हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Title & Abstract #10] Formal scholarly Sanskrit frame for title & abstract sections.",
+      "usage_note": "Insert into Lekhanī (Title & Abstract) and replace the placeholder."
+    },
+    {
+      "id": "tf-1-11",
+      "category": "Title & Abstract",
+      "sa": "अस्य शोधप्रबन्धस्य मुख्योद्देश्यं «विषयः 11» इत्यस्य मूलग्रन्थाधारितं समीक्षात्मकम् अध्ययनम् अस्ति।",
+      "hi": "[Title & Abstract #11] शोध-अध्याय में title & abstract हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Title & Abstract #11] Formal scholarly Sanskrit frame for title & abstract sections.",
+      "usage_note": "Insert into Lekhanī (Title & Abstract) and replace the placeholder."
+    },
+    {
+      "id": "tf-1-12",
+      "category": "Title & Abstract",
+      "sa": "अस्य शोधप्रबन्धस्य मुख्योद्देश्यं «विषयः 12» इत्यस्य मूलग्रन्थाधारितं समीक्षात्मकम् अध्ययनम् अस्ति।",
+      "hi": "[Title & Abstract #12] शोध-अध्याय में title & abstract हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Title & Abstract #12] Formal scholarly Sanskrit frame for title & abstract sections.",
+      "usage_note": "Insert into Lekhanī (Title & Abstract) and replace the placeholder."
+    },
+    {
+      "id": "tf-2-01",
+      "category": "Research Problem & Objectives",
+      "sa": "प्रस्तुते अध्ययने «समस्या 1» इति विषयं पुरस्कृत्य नूतनः विमर्शः उपस्थाप्यते।",
+      "hi": "[Research Problem & Objectives #1] शोध-अध्याय में research problem & objectives हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Research Problem & Objectives #1] Formal scholarly Sanskrit frame for research problem & objectives sections.",
+      "usage_note": "Insert into Lekhanī (Research Problem & Objectives) and replace the placeholder."
+    },
+    {
+      "id": "tf-2-02",
+      "category": "Research Problem & Objectives",
+      "sa": "प्रस्तुते अध्ययने «समस्या 2» इति विषयं पुरस्कृत्य नूतनः विमर्शः उपस्थाप्यते।",
+      "hi": "[Research Problem & Objectives #2] शोध-अध्याय में research problem & objectives हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Research Problem & Objectives #2] Formal scholarly Sanskrit frame for research problem & objectives sections.",
+      "usage_note": "Insert into Lekhanī (Research Problem & Objectives) and replace the placeholder."
+    },
+    {
+      "id": "tf-2-03",
+      "category": "Research Problem & Objectives",
+      "sa": "प्रस्तुते अध्ययने «समस्या 3» इति विषयं पुरस्कृत्य नूतनः विमर्शः उपस्थाप्यते।",
+      "hi": "[Research Problem & Objectives #3] शोध-अध्याय में research problem & objectives हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Research Problem & Objectives #3] Formal scholarly Sanskrit frame for research problem & objectives sections.",
+      "usage_note": "Insert into Lekhanī (Research Problem & Objectives) and replace the placeholder."
+    },
+    {
+      "id": "tf-2-04",
+      "category": "Research Problem & Objectives",
+      "sa": "प्रस्तुते अध्ययने «समस्या 4» इति विषयं पुरस्कृत्य नूतनः विमर्शः उपस्थाप्यते।",
+      "hi": "[Research Problem & Objectives #4] शोध-अध्याय में research problem & objectives हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Research Problem & Objectives #4] Formal scholarly Sanskrit frame for research problem & objectives sections.",
+      "usage_note": "Insert into Lekhanī (Research Problem & Objectives) and replace the placeholder."
+    },
+    {
+      "id": "tf-2-05",
+      "category": "Research Problem & Objectives",
+      "sa": "प्रस्तुते अध्ययने «समस्या 5» इति विषयं पुरस्कृत्य नूतनः विमर्शः उपस्थाप्यते।",
+      "hi": "[Research Problem & Objectives #5] शोध-अध्याय में research problem & objectives हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Research Problem & Objectives #5] Formal scholarly Sanskrit frame for research problem & objectives sections.",
+      "usage_note": "Insert into Lekhanī (Research Problem & Objectives) and replace the placeholder."
+    },
+    {
+      "id": "tf-2-06",
+      "category": "Research Problem & Objectives",
+      "sa": "प्रस्तुते अध्ययने «समस्या 6» इति विषयं पुरस्कृत्य नूतनः विमर्शः उपस्थाप्यते।",
+      "hi": "[Research Problem & Objectives #6] शोध-अध्याय में research problem & objectives हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Research Problem & Objectives #6] Formal scholarly Sanskrit frame for research problem & objectives sections.",
+      "usage_note": "Insert into Lekhanī (Research Problem & Objectives) and replace the placeholder."
+    },
+    {
+      "id": "tf-2-07",
+      "category": "Research Problem & Objectives",
+      "sa": "प्रस्तुते अध्ययने «समस्या 7» इति विषयं पुरस्कृत्य नूतनः विमर्शः उपस्थाप्यते।",
+      "hi": "[Research Problem & Objectives #7] शोध-अध्याय में research problem & objectives हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Research Problem & Objectives #7] Formal scholarly Sanskrit frame for research problem & objectives sections.",
+      "usage_note": "Insert into Lekhanī (Research Problem & Objectives) and replace the placeholder."
+    },
+    {
+      "id": "tf-2-08",
+      "category": "Research Problem & Objectives",
+      "sa": "प्रस्तुते अध्ययने «समस्या 8» इति विषयं पुरस्कृत्य नूतनः विमर्शः उपस्थाप्यते।",
+      "hi": "[Research Problem & Objectives #8] शोध-अध्याय में research problem & objectives हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Research Problem & Objectives #8] Formal scholarly Sanskrit frame for research problem & objectives sections.",
+      "usage_note": "Insert into Lekhanī (Research Problem & Objectives) and replace the placeholder."
+    },
+    {
+      "id": "tf-2-09",
+      "category": "Research Problem & Objectives",
+      "sa": "प्रस्तुते अध्ययने «समस्या 9» इति विषयं पुरस्कृत्य नूतनः विमर्शः उपस्थाप्यते।",
+      "hi": "[Research Problem & Objectives #9] शोध-अध्याय में research problem & objectives हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Research Problem & Objectives #9] Formal scholarly Sanskrit frame for research problem & objectives sections.",
+      "usage_note": "Insert into Lekhanī (Research Problem & Objectives) and replace the placeholder."
+    },
+    {
+      "id": "tf-2-10",
+      "category": "Research Problem & Objectives",
+      "sa": "प्रस्तुते अध्ययने «समस्या 10» इति विषयं पुरस्कृत्य नूतनः विमर्शः उपस्थाप्यते।",
+      "hi": "[Research Problem & Objectives #10] शोध-अध्याय में research problem & objectives हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Research Problem & Objectives #10] Formal scholarly Sanskrit frame for research problem & objectives sections.",
+      "usage_note": "Insert into Lekhanī (Research Problem & Objectives) and replace the placeholder."
+    },
+    {
+      "id": "tf-2-11",
+      "category": "Research Problem & Objectives",
+      "sa": "प्रस्तुते अध्ययने «समस्या 11» इति विषयं पुरस्कृत्य नूतनः विमर्शः उपस्थाप्यते।",
+      "hi": "[Research Problem & Objectives #11] शोध-अध्याय में research problem & objectives हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Research Problem & Objectives #11] Formal scholarly Sanskrit frame for research problem & objectives sections.",
+      "usage_note": "Insert into Lekhanī (Research Problem & Objectives) and replace the placeholder."
+    },
+    {
+      "id": "tf-2-12",
+      "category": "Research Problem & Objectives",
+      "sa": "प्रस्तुते अध्ययने «समस्या 12» इति विषयं पुरस्कृत्य नूतनः विमर्शः उपस्थाप्यते।",
+      "hi": "[Research Problem & Objectives #12] शोध-अध्याय में research problem & objectives हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Research Problem & Objectives #12] Formal scholarly Sanskrit frame for research problem & objectives sections.",
+      "usage_note": "Insert into Lekhanī (Research Problem & Objectives) and replace the placeholder."
+    },
+    {
+      "id": "tf-3-01",
+      "category": "Literature Review",
+      "sa": "पूर्ववर्तिभिः विद्वद्भिः «सन्दर्भः 1» भागे यत् प्रतिपादितं, तस्य पुनरावलोकनं क्रियते।",
+      "hi": "[Literature Review #1] शोध-अध्याय में literature review हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Literature Review #1] Formal scholarly Sanskrit frame for literature review sections.",
+      "usage_note": "Insert into Lekhanī (Literature Review) and replace the placeholder."
+    },
+    {
+      "id": "tf-3-02",
+      "category": "Literature Review",
+      "sa": "पूर्ववर्तिभिः विद्वद्भिः «सन्दर्भः 2» भागे यत् प्रतिपादितं, तस्य पुनरावलोकनं क्रियते।",
+      "hi": "[Literature Review #2] शोध-अध्याय में literature review हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Literature Review #2] Formal scholarly Sanskrit frame for literature review sections.",
+      "usage_note": "Insert into Lekhanī (Literature Review) and replace the placeholder."
+    },
+    {
+      "id": "tf-3-03",
+      "category": "Literature Review",
+      "sa": "पूर्ववर्तिभिः विद्वद्भिः «सन्दर्भः 3» भागे यत् प्रतिपादितं, तस्य पुनरावलोकनं क्रियते।",
+      "hi": "[Literature Review #3] शोध-अध्याय में literature review हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Literature Review #3] Formal scholarly Sanskrit frame for literature review sections.",
+      "usage_note": "Insert into Lekhanī (Literature Review) and replace the placeholder."
+    },
+    {
+      "id": "tf-3-04",
+      "category": "Literature Review",
+      "sa": "पूर्ववर्तिभिः विद्वद्भिः «सन्दर्भः 4» भागे यत् प्रतिपादितं, तस्य पुनरावलोकनं क्रियते।",
+      "hi": "[Literature Review #4] शोध-अध्याय में literature review हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Literature Review #4] Formal scholarly Sanskrit frame for literature review sections.",
+      "usage_note": "Insert into Lekhanī (Literature Review) and replace the placeholder."
+    },
+    {
+      "id": "tf-3-05",
+      "category": "Literature Review",
+      "sa": "पूर्ववर्तिभिः विद्वद्भिः «सन्दर्भः 5» भागे यत् प्रतिपादितं, तस्य पुनरावलोकनं क्रियते।",
+      "hi": "[Literature Review #5] शोध-अध्याय में literature review हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Literature Review #5] Formal scholarly Sanskrit frame for literature review sections.",
+      "usage_note": "Insert into Lekhanī (Literature Review) and replace the placeholder."
+    },
+    {
+      "id": "tf-3-06",
+      "category": "Literature Review",
+      "sa": "पूर्ववर्तिभिः विद्वद्भिः «सन्दर्भः 6» भागे यत् प्रतिपादितं, तस्य पुनरावलोकनं क्रियते।",
+      "hi": "[Literature Review #6] शोध-अध्याय में literature review हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Literature Review #6] Formal scholarly Sanskrit frame for literature review sections.",
+      "usage_note": "Insert into Lekhanī (Literature Review) and replace the placeholder."
+    },
+    {
+      "id": "tf-3-07",
+      "category": "Literature Review",
+      "sa": "पूर्ववर्तिभिः विद्वद्भिः «सन्दर्भः 7» भागे यत् प्रतिपादितं, तस्य पुनरावलोकनं क्रियते।",
+      "hi": "[Literature Review #7] शोध-अध्याय में literature review हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Literature Review #7] Formal scholarly Sanskrit frame for literature review sections.",
+      "usage_note": "Insert into Lekhanī (Literature Review) and replace the placeholder."
+    },
+    {
+      "id": "tf-3-08",
+      "category": "Literature Review",
+      "sa": "पूर्ववर्तिभिः विद्वद्भिः «सन्दर्भः 8» भागे यत् प्रतिपादितं, तस्य पुनरावलोकनं क्रियते।",
+      "hi": "[Literature Review #8] शोध-अध्याय में literature review हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Literature Review #8] Formal scholarly Sanskrit frame for literature review sections.",
+      "usage_note": "Insert into Lekhanī (Literature Review) and replace the placeholder."
+    },
+    {
+      "id": "tf-3-09",
+      "category": "Literature Review",
+      "sa": "पूर्ववर्तिभिः विद्वद्भिः «सन्दर्भः 9» भागे यत् प्रतिपादितं, तस्य पुनरावलोकनं क्रियते।",
+      "hi": "[Literature Review #9] शोध-अध्याय में literature review हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Literature Review #9] Formal scholarly Sanskrit frame for literature review sections.",
+      "usage_note": "Insert into Lekhanī (Literature Review) and replace the placeholder."
+    },
+    {
+      "id": "tf-3-10",
+      "category": "Literature Review",
+      "sa": "पूर्ववर्तिभिः विद्वद्भिः «सन्दर्भः 10» भागे यत् प्रतिपादितं, तस्य पुनरावलोकनं क्रियते।",
+      "hi": "[Literature Review #10] शोध-अध्याय में literature review हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Literature Review #10] Formal scholarly Sanskrit frame for literature review sections.",
+      "usage_note": "Insert into Lekhanī (Literature Review) and replace the placeholder."
+    },
+    {
+      "id": "tf-3-11",
+      "category": "Literature Review",
+      "sa": "पूर्ववर्तिभिः विद्वद्भिः «सन्दर्भः 11» भागे यत् प्रतिपादितं, तस्य पुनरावलोकनं क्रियते।",
+      "hi": "[Literature Review #11] शोध-अध्याय में literature review हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Literature Review #11] Formal scholarly Sanskrit frame for literature review sections.",
+      "usage_note": "Insert into Lekhanī (Literature Review) and replace the placeholder."
+    },
+    {
+      "id": "tf-3-12",
+      "category": "Literature Review",
+      "sa": "पूर्ववर्तिभिः विद्वद्भिः «सन्दर्भः 12» भागे यत् प्रतिपादितं, तस्य पुनरावलोकनं क्रियते।",
+      "hi": "[Literature Review #12] शोध-अध्याय में literature review हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Literature Review #12] Formal scholarly Sanskrit frame for literature review sections.",
+      "usage_note": "Insert into Lekhanī (Literature Review) and replace the placeholder."
+    },
+    {
+      "id": "tf-4-01",
+      "category": "Primary Text Citation & Ṭīkā Comparison",
+      "sa": "यथोक्तं मूलग्रन्थे (उद्धरणं 1) — टीकाकाराणां मतभेदाः अत्र तुलनात्मकतया दर्शिताः।",
+      "hi": "[Primary Text Citation & Ṭīkā Comparison #1] शोध-अध्याय में primary text citation & ṭīkā comparison हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Primary Text Citation & Ṭīkā Comparison #1] Formal scholarly Sanskrit frame for primary text citation & ṭīkā comparison sections.",
+      "usage_note": "Insert into Lekhanī (Primary Text Citation & Ṭīkā Comparison) and replace the placeholder."
+    },
+    {
+      "id": "tf-4-02",
+      "category": "Primary Text Citation & Ṭīkā Comparison",
+      "sa": "यथोक्तं मूलग्रन्थे (उद्धरणं 2) — टीकाकाराणां मतभेदाः अत्र तुलनात्मकतया दर्शिताः।",
+      "hi": "[Primary Text Citation & Ṭīkā Comparison #2] शोध-अध्याय में primary text citation & ṭīkā comparison हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Primary Text Citation & Ṭīkā Comparison #2] Formal scholarly Sanskrit frame for primary text citation & ṭīkā comparison sections.",
+      "usage_note": "Insert into Lekhanī (Primary Text Citation & Ṭīkā Comparison) and replace the placeholder."
+    },
+    {
+      "id": "tf-4-03",
+      "category": "Primary Text Citation & Ṭīkā Comparison",
+      "sa": "यथोक्तं मूलग्रन्थे (उद्धरणं 3) — टीकाकाराणां मतभेदाः अत्र तुलनात्मकतया दर्शिताः।",
+      "hi": "[Primary Text Citation & Ṭīkā Comparison #3] शोध-अध्याय में primary text citation & ṭīkā comparison हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Primary Text Citation & Ṭīkā Comparison #3] Formal scholarly Sanskrit frame for primary text citation & ṭīkā comparison sections.",
+      "usage_note": "Insert into Lekhanī (Primary Text Citation & Ṭīkā Comparison) and replace the placeholder."
+    },
+    {
+      "id": "tf-4-04",
+      "category": "Primary Text Citation & Ṭīkā Comparison",
+      "sa": "यथोक्तं मूलग्रन्थे (उद्धरणं 4) — टीकाकाराणां मतभेदाः अत्र तुलनात्मकतया दर्शिताः।",
+      "hi": "[Primary Text Citation & Ṭīkā Comparison #4] शोध-अध्याय में primary text citation & ṭīkā comparison हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Primary Text Citation & Ṭīkā Comparison #4] Formal scholarly Sanskrit frame for primary text citation & ṭīkā comparison sections.",
+      "usage_note": "Insert into Lekhanī (Primary Text Citation & Ṭīkā Comparison) and replace the placeholder."
+    },
+    {
+      "id": "tf-4-05",
+      "category": "Primary Text Citation & Ṭīkā Comparison",
+      "sa": "यथोक्तं मूलग्रन्थे (उद्धरणं 5) — टीकाकाराणां मतभेदाः अत्र तुलनात्मकतया दर्शिताः।",
+      "hi": "[Primary Text Citation & Ṭīkā Comparison #5] शोध-अध्याय में primary text citation & ṭīkā comparison हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Primary Text Citation & Ṭīkā Comparison #5] Formal scholarly Sanskrit frame for primary text citation & ṭīkā comparison sections.",
+      "usage_note": "Insert into Lekhanī (Primary Text Citation & Ṭīkā Comparison) and replace the placeholder."
+    },
+    {
+      "id": "tf-4-06",
+      "category": "Primary Text Citation & Ṭīkā Comparison",
+      "sa": "यथोक्तं मूलग्रन्थे (उद्धरणं 6) — टीकाकाराणां मतभेदाः अत्र तुलनात्मकतया दर्शिताः।",
+      "hi": "[Primary Text Citation & Ṭīkā Comparison #6] शोध-अध्याय में primary text citation & ṭīkā comparison हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Primary Text Citation & Ṭīkā Comparison #6] Formal scholarly Sanskrit frame for primary text citation & ṭīkā comparison sections.",
+      "usage_note": "Insert into Lekhanī (Primary Text Citation & Ṭīkā Comparison) and replace the placeholder."
+    },
+    {
+      "id": "tf-4-07",
+      "category": "Primary Text Citation & Ṭīkā Comparison",
+      "sa": "यथोक्तं मूलग्रन्थे (उद्धरणं 7) — टीकाकाराणां मतभेदाः अत्र तुलनात्मकतया दर्शिताः।",
+      "hi": "[Primary Text Citation & Ṭīkā Comparison #7] शोध-अध्याय में primary text citation & ṭīkā comparison हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Primary Text Citation & Ṭīkā Comparison #7] Formal scholarly Sanskrit frame for primary text citation & ṭīkā comparison sections.",
+      "usage_note": "Insert into Lekhanī (Primary Text Citation & Ṭīkā Comparison) and replace the placeholder."
+    },
+    {
+      "id": "tf-4-08",
+      "category": "Primary Text Citation & Ṭīkā Comparison",
+      "sa": "यथोक्तं मूलग्रन्थे (उद्धरणं 8) — टीकाकाराणां मतभेदाः अत्र तुलनात्मकतया दर्शिताः।",
+      "hi": "[Primary Text Citation & Ṭīkā Comparison #8] शोध-अध्याय में primary text citation & ṭīkā comparison हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Primary Text Citation & Ṭīkā Comparison #8] Formal scholarly Sanskrit frame for primary text citation & ṭīkā comparison sections.",
+      "usage_note": "Insert into Lekhanī (Primary Text Citation & Ṭīkā Comparison) and replace the placeholder."
+    },
+    {
+      "id": "tf-4-09",
+      "category": "Primary Text Citation & Ṭīkā Comparison",
+      "sa": "यथोक्तं मूलग्रन्थे (उद्धरणं 9) — टीकाकाराणां मतभेदाः अत्र तुलनात्मकतया दर्शिताः।",
+      "hi": "[Primary Text Citation & Ṭīkā Comparison #9] शोध-अध्याय में primary text citation & ṭīkā comparison हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Primary Text Citation & Ṭīkā Comparison #9] Formal scholarly Sanskrit frame for primary text citation & ṭīkā comparison sections.",
+      "usage_note": "Insert into Lekhanī (Primary Text Citation & Ṭīkā Comparison) and replace the placeholder."
+    },
+    {
+      "id": "tf-4-10",
+      "category": "Primary Text Citation & Ṭīkā Comparison",
+      "sa": "यथोक्तं मूलग्रन्थे (उद्धरणं 10) — टीकाकाराणां मतभेदाः अत्र तुलनात्मकतया दर्शिताः।",
+      "hi": "[Primary Text Citation & Ṭīkā Comparison #10] शोध-अध्याय में primary text citation & ṭīkā comparison हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Primary Text Citation & Ṭīkā Comparison #10] Formal scholarly Sanskrit frame for primary text citation & ṭīkā comparison sections.",
+      "usage_note": "Insert into Lekhanī (Primary Text Citation & Ṭīkā Comparison) and replace the placeholder."
+    },
+    {
+      "id": "tf-4-11",
+      "category": "Primary Text Citation & Ṭīkā Comparison",
+      "sa": "यथोक्तं मूलग्रन्थे (उद्धरणं 11) — टीकाकाराणां मतभेदाः अत्र तुलनात्मकतया दर्शिताः।",
+      "hi": "[Primary Text Citation & Ṭīkā Comparison #11] शोध-अध्याय में primary text citation & ṭīkā comparison हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Primary Text Citation & Ṭīkā Comparison #11] Formal scholarly Sanskrit frame for primary text citation & ṭīkā comparison sections.",
+      "usage_note": "Insert into Lekhanī (Primary Text Citation & Ṭīkā Comparison) and replace the placeholder."
+    },
+    {
+      "id": "tf-4-12",
+      "category": "Primary Text Citation & Ṭīkā Comparison",
+      "sa": "यथोक्तं मूलग्रन्थे (उद्धरणं 12) — टीकाकाराणां मतभेदाः अत्र तुलनात्मकतया दर्शिताः।",
+      "hi": "[Primary Text Citation & Ṭīkā Comparison #12] शोध-अध्याय में primary text citation & ṭīkā comparison हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Primary Text Citation & Ṭīkā Comparison #12] Formal scholarly Sanskrit frame for primary text citation & ṭīkā comparison sections.",
+      "usage_note": "Insert into Lekhanī (Primary Text Citation & Ṭīkā Comparison) and replace the placeholder."
+    },
+    {
+      "id": "tf-5-01",
+      "category": "Methodology & Hypothesis",
+      "sa": "शोधपरिकल्पना 1: वर्णनात्मक-विश्लेषणात्मक-तुलनात्मक-पद्धतयः अस्मिन् प्रयुक्ताः।",
+      "hi": "[Methodology & Hypothesis #1] शोध-अध्याय में methodology & hypothesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Methodology & Hypothesis #1] Formal scholarly Sanskrit frame for methodology & hypothesis sections.",
+      "usage_note": "Insert into Lekhanī (Methodology & Hypothesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-5-02",
+      "category": "Methodology & Hypothesis",
+      "sa": "शोधपरिकल्पना 2: वर्णनात्मक-विश्लेषणात्मक-तुलनात्मक-पद्धतयः अस्मिन् प्रयुक्ताः।",
+      "hi": "[Methodology & Hypothesis #2] शोध-अध्याय में methodology & hypothesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Methodology & Hypothesis #2] Formal scholarly Sanskrit frame for methodology & hypothesis sections.",
+      "usage_note": "Insert into Lekhanī (Methodology & Hypothesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-5-03",
+      "category": "Methodology & Hypothesis",
+      "sa": "शोधपरिकल्पना 3: वर्णनात्मक-विश्लेषणात्मक-तुलनात्मक-पद्धतयः अस्मिन् प्रयुक्ताः।",
+      "hi": "[Methodology & Hypothesis #3] शोध-अध्याय में methodology & hypothesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Methodology & Hypothesis #3] Formal scholarly Sanskrit frame for methodology & hypothesis sections.",
+      "usage_note": "Insert into Lekhanī (Methodology & Hypothesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-5-04",
+      "category": "Methodology & Hypothesis",
+      "sa": "शोधपरिकल्पना 4: वर्णनात्मक-विश्लेषणात्मक-तुलनात्मक-पद्धतयः अस्मिन् प्रयुक्ताः।",
+      "hi": "[Methodology & Hypothesis #4] शोध-अध्याय में methodology & hypothesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Methodology & Hypothesis #4] Formal scholarly Sanskrit frame for methodology & hypothesis sections.",
+      "usage_note": "Insert into Lekhanī (Methodology & Hypothesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-5-05",
+      "category": "Methodology & Hypothesis",
+      "sa": "शोधपरिकल्पना 5: वर्णनात्मक-विश्लेषणात्मक-तुलनात्मक-पद्धतयः अस्मिन् प्रयुक्ताः।",
+      "hi": "[Methodology & Hypothesis #5] शोध-अध्याय में methodology & hypothesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Methodology & Hypothesis #5] Formal scholarly Sanskrit frame for methodology & hypothesis sections.",
+      "usage_note": "Insert into Lekhanī (Methodology & Hypothesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-5-06",
+      "category": "Methodology & Hypothesis",
+      "sa": "शोधपरिकल्पना 6: वर्णनात्मक-विश्लेषणात्मक-तुलनात्मक-पद्धतयः अस्मिन् प्रयुक्ताः।",
+      "hi": "[Methodology & Hypothesis #6] शोध-अध्याय में methodology & hypothesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Methodology & Hypothesis #6] Formal scholarly Sanskrit frame for methodology & hypothesis sections.",
+      "usage_note": "Insert into Lekhanī (Methodology & Hypothesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-5-07",
+      "category": "Methodology & Hypothesis",
+      "sa": "शोधपरिकल्पना 7: वर्णनात्मक-विश्लेषणात्मक-तुलनात्मक-पद्धतयः अस्मिन् प्रयुक्ताः।",
+      "hi": "[Methodology & Hypothesis #7] शोध-अध्याय में methodology & hypothesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Methodology & Hypothesis #7] Formal scholarly Sanskrit frame for methodology & hypothesis sections.",
+      "usage_note": "Insert into Lekhanī (Methodology & Hypothesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-5-08",
+      "category": "Methodology & Hypothesis",
+      "sa": "शोधपरिकल्पना 8: वर्णनात्मक-विश्लेषणात्मक-तुलनात्मक-पद्धतयः अस्मिन् प्रयुक्ताः।",
+      "hi": "[Methodology & Hypothesis #8] शोध-अध्याय में methodology & hypothesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Methodology & Hypothesis #8] Formal scholarly Sanskrit frame for methodology & hypothesis sections.",
+      "usage_note": "Insert into Lekhanī (Methodology & Hypothesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-5-09",
+      "category": "Methodology & Hypothesis",
+      "sa": "शोधपरिकल्पना 9: वर्णनात्मक-विश्लेषणात्मक-तुलनात्मक-पद्धतयः अस्मिन् प्रयुक्ताः।",
+      "hi": "[Methodology & Hypothesis #9] शोध-अध्याय में methodology & hypothesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Methodology & Hypothesis #9] Formal scholarly Sanskrit frame for methodology & hypothesis sections.",
+      "usage_note": "Insert into Lekhanī (Methodology & Hypothesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-5-10",
+      "category": "Methodology & Hypothesis",
+      "sa": "शोधपरिकल्पना 10: वर्णनात्मक-विश्लेषणात्मक-तुलनात्मक-पद्धतयः अस्मिन् प्रयुक्ताः।",
+      "hi": "[Methodology & Hypothesis #10] शोध-अध्याय में methodology & hypothesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Methodology & Hypothesis #10] Formal scholarly Sanskrit frame for methodology & hypothesis sections.",
+      "usage_note": "Insert into Lekhanī (Methodology & Hypothesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-5-11",
+      "category": "Methodology & Hypothesis",
+      "sa": "शोधपरिकल्पना 11: वर्णनात्मक-विश्लेषणात्मक-तुलनात्मक-पद्धतयः अस्मिन् प्रयुक्ताः।",
+      "hi": "[Methodology & Hypothesis #11] शोध-अध्याय में methodology & hypothesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Methodology & Hypothesis #11] Formal scholarly Sanskrit frame for methodology & hypothesis sections.",
+      "usage_note": "Insert into Lekhanī (Methodology & Hypothesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-5-12",
+      "category": "Methodology & Hypothesis",
+      "sa": "शोधपरिकल्पना 12: वर्णनात्मक-विश्लेषणात्मक-तुलनात्मक-पद्धतयः अस्मिन् प्रयुक्ताः।",
+      "hi": "[Methodology & Hypothesis #12] शोध-अध्याय में methodology & hypothesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Methodology & Hypothesis #12] Formal scholarly Sanskrit frame for methodology & hypothesis sections.",
+      "usage_note": "Insert into Lekhanī (Methodology & Hypothesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-6-01",
+      "category": "Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)",
+      "sa": "ननु एवं सति (पूर्वपक्षः 1)… चेन्न, मूलसूत्रप्रामाण्यात् सिद्धान्तपक्षः प्रबलतरः।",
+      "hi": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #1] शोध-अध्याय में logical refutation (पूर्वपक्ष-उत्तरपक्ष) हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #1] Formal scholarly Sanskrit frame for logical refutation (पूर्वपक्ष-उत्तरपक्ष) sections.",
+      "usage_note": "Insert into Lekhanī (Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)) and replace the placeholder."
+    },
+    {
+      "id": "tf-6-02",
+      "category": "Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)",
+      "sa": "ननु एवं सति (पूर्वपक्षः 2)… चेन्न, मूलसूत्रप्रामाण्यात् सिद्धान्तपक्षः प्रबलतरः।",
+      "hi": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #2] शोध-अध्याय में logical refutation (पूर्वपक्ष-उत्तरपक्ष) हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #2] Formal scholarly Sanskrit frame for logical refutation (पूर्वपक्ष-उत्तरपक्ष) sections.",
+      "usage_note": "Insert into Lekhanī (Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)) and replace the placeholder."
+    },
+    {
+      "id": "tf-6-03",
+      "category": "Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)",
+      "sa": "ननु एवं सति (पूर्वपक्षः 3)… चेन्न, मूलसूत्रप्रामाण्यात् सिद्धान्तपक्षः प्रबलतरः।",
+      "hi": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #3] शोध-अध्याय में logical refutation (पूर्वपक्ष-उत्तरपक्ष) हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #3] Formal scholarly Sanskrit frame for logical refutation (पूर्वपक्ष-उत्तरपक्ष) sections.",
+      "usage_note": "Insert into Lekhanī (Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)) and replace the placeholder."
+    },
+    {
+      "id": "tf-6-04",
+      "category": "Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)",
+      "sa": "ननु एवं सति (पूर्वपक्षः 4)… चेन्न, मूलसूत्रप्रामाण्यात् सिद्धान्तपक्षः प्रबलतरः।",
+      "hi": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #4] शोध-अध्याय में logical refutation (पूर्वपक्ष-उत्तरपक्ष) हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #4] Formal scholarly Sanskrit frame for logical refutation (पूर्वपक्ष-उत्तरपक्ष) sections.",
+      "usage_note": "Insert into Lekhanī (Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)) and replace the placeholder."
+    },
+    {
+      "id": "tf-6-05",
+      "category": "Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)",
+      "sa": "ननु एवं सति (पूर्वपक्षः 5)… चेन्न, मूलसूत्रप्रामाण्यात् सिद्धान्तपक्षः प्रबलतरः।",
+      "hi": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #5] शोध-अध्याय में logical refutation (पूर्वपक्ष-उत्तरपक्ष) हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #5] Formal scholarly Sanskrit frame for logical refutation (पूर्वपक्ष-उत्तरपक्ष) sections.",
+      "usage_note": "Insert into Lekhanī (Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)) and replace the placeholder."
+    },
+    {
+      "id": "tf-6-06",
+      "category": "Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)",
+      "sa": "ननु एवं सति (पूर्वपक्षः 6)… चेन्न, मूलसूत्रप्रामाण्यात् सिद्धान्तपक्षः प्रबलतरः।",
+      "hi": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #6] शोध-अध्याय में logical refutation (पूर्वपक्ष-उत्तरपक्ष) हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #6] Formal scholarly Sanskrit frame for logical refutation (पूर्वपक्ष-उत्तरपक्ष) sections.",
+      "usage_note": "Insert into Lekhanī (Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)) and replace the placeholder."
+    },
+    {
+      "id": "tf-6-07",
+      "category": "Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)",
+      "sa": "ननु एवं सति (पूर्वपक्षः 7)… चेन्न, मूलसूत्रप्रामाण्यात् सिद्धान्तपक्षः प्रबलतरः।",
+      "hi": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #7] शोध-अध्याय में logical refutation (पूर्वपक्ष-उत्तरपक्ष) हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #7] Formal scholarly Sanskrit frame for logical refutation (पूर्वपक्ष-उत्तरपक्ष) sections.",
+      "usage_note": "Insert into Lekhanī (Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)) and replace the placeholder."
+    },
+    {
+      "id": "tf-6-08",
+      "category": "Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)",
+      "sa": "ननु एवं सति (पूर्वपक्षः 8)… चेन्न, मूलसूत्रप्रामाण्यात् सिद्धान्तपक्षः प्रबलतरः।",
+      "hi": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #8] शोध-अध्याय में logical refutation (पूर्वपक्ष-उत्तरपक्ष) हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #8] Formal scholarly Sanskrit frame for logical refutation (पूर्वपक्ष-उत्तरपक्ष) sections.",
+      "usage_note": "Insert into Lekhanī (Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)) and replace the placeholder."
+    },
+    {
+      "id": "tf-6-09",
+      "category": "Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)",
+      "sa": "ननु एवं सति (पूर्वपक्षः 9)… चेन्न, मूलसूत्रप्रामाण्यात् सिद्धान्तपक्षः प्रबलतरः।",
+      "hi": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #9] शोध-अध्याय में logical refutation (पूर्वपक्ष-उत्तरपक्ष) हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #9] Formal scholarly Sanskrit frame for logical refutation (पूर्वपक्ष-उत्तरपक्ष) sections.",
+      "usage_note": "Insert into Lekhanī (Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)) and replace the placeholder."
+    },
+    {
+      "id": "tf-6-10",
+      "category": "Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)",
+      "sa": "ननु एवं सति (पूर्वपक्षः 10)… चेन्न, मूलसूत्रप्रामाण्यात् सिद्धान्तपक्षः प्रबलतरः।",
+      "hi": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #10] शोध-अध्याय में logical refutation (पूर्वपक्ष-उत्तरपक्ष) हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #10] Formal scholarly Sanskrit frame for logical refutation (पूर्वपक्ष-उत्तरपक्ष) sections.",
+      "usage_note": "Insert into Lekhanī (Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)) and replace the placeholder."
+    },
+    {
+      "id": "tf-6-11",
+      "category": "Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)",
+      "sa": "ननु एवं सति (पूर्वपक्षः 11)… चेन्न, मूलसूत्रप्रामाण्यात् सिद्धान्तपक्षः प्रबलतरः।",
+      "hi": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #11] शोध-अध्याय में logical refutation (पूर्वपक्ष-उत्तरपक्ष) हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #11] Formal scholarly Sanskrit frame for logical refutation (पूर्वपक्ष-उत्तरपक्ष) sections.",
+      "usage_note": "Insert into Lekhanī (Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)) and replace the placeholder."
+    },
+    {
+      "id": "tf-6-12",
+      "category": "Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)",
+      "sa": "ननु एवं सति (पूर्वपक्षः 12)… चेन्न, मूलसूत्रप्रामाण्यात् सिद्धान्तपक्षः प्रबलतरः।",
+      "hi": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #12] शोध-अध्याय में logical refutation (पूर्वपक्ष-उत्तरपक्ष) हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Logical Refutation (पूर्वपक्ष-उत्तरपक्ष) #12] Formal scholarly Sanskrit frame for logical refutation (पूर्वपक्ष-उत्तरपक्ष) sections.",
+      "usage_note": "Insert into Lekhanī (Logical Refutation (पूर्वपक्ष-उत्तरपक्ष)) and replace the placeholder."
+    },
+    {
+      "id": "tf-7-01",
+      "category": "Comparative Science-Philosophy Synthesis",
+      "sa": "भारतीय-शास्त्र-दृष्टेः आधुनिक-विज्ञान-विचारेण सह (1) समन्वयात्मकः तुलना-अभ्यासः।",
+      "hi": "[Comparative Science-Philosophy Synthesis #1] शोध-अध्याय में comparative science-philosophy synthesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Comparative Science-Philosophy Synthesis #1] Formal scholarly Sanskrit frame for comparative science-philosophy synthesis sections.",
+      "usage_note": "Insert into Lekhanī (Comparative Science-Philosophy Synthesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-7-02",
+      "category": "Comparative Science-Philosophy Synthesis",
+      "sa": "भारतीय-शास्त्र-दृष्टेः आधुनिक-विज्ञान-विचारेण सह (2) समन्वयात्मकः तुलना-अभ्यासः।",
+      "hi": "[Comparative Science-Philosophy Synthesis #2] शोध-अध्याय में comparative science-philosophy synthesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Comparative Science-Philosophy Synthesis #2] Formal scholarly Sanskrit frame for comparative science-philosophy synthesis sections.",
+      "usage_note": "Insert into Lekhanī (Comparative Science-Philosophy Synthesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-7-03",
+      "category": "Comparative Science-Philosophy Synthesis",
+      "sa": "भारतीय-शास्त्र-दृष्टेः आधुनिक-विज्ञान-विचारेण सह (3) समन्वयात्मकः तुलना-अभ्यासः।",
+      "hi": "[Comparative Science-Philosophy Synthesis #3] शोध-अध्याय में comparative science-philosophy synthesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Comparative Science-Philosophy Synthesis #3] Formal scholarly Sanskrit frame for comparative science-philosophy synthesis sections.",
+      "usage_note": "Insert into Lekhanī (Comparative Science-Philosophy Synthesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-7-04",
+      "category": "Comparative Science-Philosophy Synthesis",
+      "sa": "भारतीय-शास्त्र-दृष्टेः आधुनिक-विज्ञान-विचारेण सह (4) समन्वयात्मकः तुलना-अभ्यासः।",
+      "hi": "[Comparative Science-Philosophy Synthesis #4] शोध-अध्याय में comparative science-philosophy synthesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Comparative Science-Philosophy Synthesis #4] Formal scholarly Sanskrit frame for comparative science-philosophy synthesis sections.",
+      "usage_note": "Insert into Lekhanī (Comparative Science-Philosophy Synthesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-7-05",
+      "category": "Comparative Science-Philosophy Synthesis",
+      "sa": "भारतीय-शास्त्र-दृष्टेः आधुनिक-विज्ञान-विचारेण सह (5) समन्वयात्मकः तुलना-अभ्यासः।",
+      "hi": "[Comparative Science-Philosophy Synthesis #5] शोध-अध्याय में comparative science-philosophy synthesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Comparative Science-Philosophy Synthesis #5] Formal scholarly Sanskrit frame for comparative science-philosophy synthesis sections.",
+      "usage_note": "Insert into Lekhanī (Comparative Science-Philosophy Synthesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-7-06",
+      "category": "Comparative Science-Philosophy Synthesis",
+      "sa": "भारतीय-शास्त्र-दृष्टेः आधुनिक-विज्ञान-विचारेण सह (6) समन्वयात्मकः तुलना-अभ्यासः।",
+      "hi": "[Comparative Science-Philosophy Synthesis #6] शोध-अध्याय में comparative science-philosophy synthesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Comparative Science-Philosophy Synthesis #6] Formal scholarly Sanskrit frame for comparative science-philosophy synthesis sections.",
+      "usage_note": "Insert into Lekhanī (Comparative Science-Philosophy Synthesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-7-07",
+      "category": "Comparative Science-Philosophy Synthesis",
+      "sa": "भारतीय-शास्त्र-दृष्टेः आधुनिक-विज्ञान-विचारेण सह (7) समन्वयात्मकः तुलना-अभ्यासः।",
+      "hi": "[Comparative Science-Philosophy Synthesis #7] शोध-अध्याय में comparative science-philosophy synthesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Comparative Science-Philosophy Synthesis #7] Formal scholarly Sanskrit frame for comparative science-philosophy synthesis sections.",
+      "usage_note": "Insert into Lekhanī (Comparative Science-Philosophy Synthesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-7-08",
+      "category": "Comparative Science-Philosophy Synthesis",
+      "sa": "भारतीय-शास्त्र-दृष्टेः आधुनिक-विज्ञान-विचारेण सह (8) समन्वयात्मकः तुलना-अभ्यासः।",
+      "hi": "[Comparative Science-Philosophy Synthesis #8] शोध-अध्याय में comparative science-philosophy synthesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Comparative Science-Philosophy Synthesis #8] Formal scholarly Sanskrit frame for comparative science-philosophy synthesis sections.",
+      "usage_note": "Insert into Lekhanī (Comparative Science-Philosophy Synthesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-7-09",
+      "category": "Comparative Science-Philosophy Synthesis",
+      "sa": "भारतीय-शास्त्र-दृष्टेः आधुनिक-विज्ञान-विचारेण सह (9) समन्वयात्मकः तुलना-अभ्यासः।",
+      "hi": "[Comparative Science-Philosophy Synthesis #9] शोध-अध्याय में comparative science-philosophy synthesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Comparative Science-Philosophy Synthesis #9] Formal scholarly Sanskrit frame for comparative science-philosophy synthesis sections.",
+      "usage_note": "Insert into Lekhanī (Comparative Science-Philosophy Synthesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-7-10",
+      "category": "Comparative Science-Philosophy Synthesis",
+      "sa": "भारतीय-शास्त्र-दृष्टेः आधुनिक-विज्ञान-विचारेण सह (10) समन्वयात्मकः तुलना-अभ्यासः।",
+      "hi": "[Comparative Science-Philosophy Synthesis #10] शोध-अध्याय में comparative science-philosophy synthesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Comparative Science-Philosophy Synthesis #10] Formal scholarly Sanskrit frame for comparative science-philosophy synthesis sections.",
+      "usage_note": "Insert into Lekhanī (Comparative Science-Philosophy Synthesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-7-11",
+      "category": "Comparative Science-Philosophy Synthesis",
+      "sa": "भारतीय-शास्त्र-दृष्टेः आधुनिक-विज्ञान-विचारेण सह (11) समन्वयात्मकः तुलना-अभ्यासः।",
+      "hi": "[Comparative Science-Philosophy Synthesis #11] शोध-अध्याय में comparative science-philosophy synthesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Comparative Science-Philosophy Synthesis #11] Formal scholarly Sanskrit frame for comparative science-philosophy synthesis sections.",
+      "usage_note": "Insert into Lekhanī (Comparative Science-Philosophy Synthesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-7-12",
+      "category": "Comparative Science-Philosophy Synthesis",
+      "sa": "भारतीय-शास्त्र-दृष्टेः आधुनिक-विज्ञान-विचारेण सह (12) समन्वयात्मकः तुलना-अभ्यासः।",
+      "hi": "[Comparative Science-Philosophy Synthesis #12] शोध-अध्याय में comparative science-philosophy synthesis हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Comparative Science-Philosophy Synthesis #12] Formal scholarly Sanskrit frame for comparative science-philosophy synthesis sections.",
+      "usage_note": "Insert into Lekhanī (Comparative Science-Philosophy Synthesis) and replace the placeholder."
+    },
+    {
+      "id": "tf-8-01",
+      "category": "Findings & Conclusion",
+      "sa": "निष्कर्षः 1: प्राप्त-प्रमाणानां संकलनेन इदं सिद्धं यत् शास्त्रपरम्परा सुसम्बद्धा अस्ति।",
+      "hi": "[Findings & Conclusion #1] शोध-अध्याय में findings & conclusion हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Findings & Conclusion #1] Formal scholarly Sanskrit frame for findings & conclusion sections.",
+      "usage_note": "Insert into Lekhanī (Findings & Conclusion) and replace the placeholder."
+    },
+    {
+      "id": "tf-8-02",
+      "category": "Findings & Conclusion",
+      "sa": "निष्कर्षः 2: प्राप्त-प्रमाणानां संकलनेन इदं सिद्धं यत् शास्त्रपरम्परा सुसम्बद्धा अस्ति।",
+      "hi": "[Findings & Conclusion #2] शोध-अध्याय में findings & conclusion हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Findings & Conclusion #2] Formal scholarly Sanskrit frame for findings & conclusion sections.",
+      "usage_note": "Insert into Lekhanī (Findings & Conclusion) and replace the placeholder."
+    },
+    {
+      "id": "tf-8-03",
+      "category": "Findings & Conclusion",
+      "sa": "निष्कर्षः 3: प्राप्त-प्रमाणानां संकलनेन इदं सिद्धं यत् शास्त्रपरम्परा सुसम्बद्धा अस्ति।",
+      "hi": "[Findings & Conclusion #3] शोध-अध्याय में findings & conclusion हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Findings & Conclusion #3] Formal scholarly Sanskrit frame for findings & conclusion sections.",
+      "usage_note": "Insert into Lekhanī (Findings & Conclusion) and replace the placeholder."
+    },
+    {
+      "id": "tf-8-04",
+      "category": "Findings & Conclusion",
+      "sa": "निष्कर्षः 4: प्राप्त-प्रमाणानां संकलनेन इदं सिद्धं यत् शास्त्रपरम्परा सुसम्बद्धा अस्ति।",
+      "hi": "[Findings & Conclusion #4] शोध-अध्याय में findings & conclusion हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Findings & Conclusion #4] Formal scholarly Sanskrit frame for findings & conclusion sections.",
+      "usage_note": "Insert into Lekhanī (Findings & Conclusion) and replace the placeholder."
+    },
+    {
+      "id": "tf-8-05",
+      "category": "Findings & Conclusion",
+      "sa": "निष्कर्षः 5: प्राप्त-प्रमाणानां संकलनेन इदं सिद्धं यत् शास्त्रपरम्परा सुसम्बद्धा अस्ति।",
+      "hi": "[Findings & Conclusion #5] शोध-अध्याय में findings & conclusion हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Findings & Conclusion #5] Formal scholarly Sanskrit frame for findings & conclusion sections.",
+      "usage_note": "Insert into Lekhanī (Findings & Conclusion) and replace the placeholder."
+    },
+    {
+      "id": "tf-8-06",
+      "category": "Findings & Conclusion",
+      "sa": "निष्कर्षः 6: प्राप्त-प्रमाणानां संकलनेन इदं सिद्धं यत् शास्त्रपरम्परा सुसम्बद्धा अस्ति।",
+      "hi": "[Findings & Conclusion #6] शोध-अध्याय में findings & conclusion हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Findings & Conclusion #6] Formal scholarly Sanskrit frame for findings & conclusion sections.",
+      "usage_note": "Insert into Lekhanī (Findings & Conclusion) and replace the placeholder."
+    },
+    {
+      "id": "tf-8-07",
+      "category": "Findings & Conclusion",
+      "sa": "निष्कर्षः 7: प्राप्त-प्रमाणानां संकलनेन इदं सिद्धं यत् शास्त्रपरम्परा सुसम्बद्धा अस्ति।",
+      "hi": "[Findings & Conclusion #7] शोध-अध्याय में findings & conclusion हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Findings & Conclusion #7] Formal scholarly Sanskrit frame for findings & conclusion sections.",
+      "usage_note": "Insert into Lekhanī (Findings & Conclusion) and replace the placeholder."
+    },
+    {
+      "id": "tf-8-08",
+      "category": "Findings & Conclusion",
+      "sa": "निष्कर्षः 8: प्राप्त-प्रमाणानां संकलनेन इदं सिद्धं यत् शास्त्रपरम्परा सुसम्बद्धा अस्ति।",
+      "hi": "[Findings & Conclusion #8] शोध-अध्याय में findings & conclusion हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Findings & Conclusion #8] Formal scholarly Sanskrit frame for findings & conclusion sections.",
+      "usage_note": "Insert into Lekhanī (Findings & Conclusion) and replace the placeholder."
+    },
+    {
+      "id": "tf-8-09",
+      "category": "Findings & Conclusion",
+      "sa": "निष्कर्षः 9: प्राप्त-प्रमाणानां संकलनेन इदं सिद्धं यत् शास्त्रपरम्परा सुसम्बद्धा अस्ति।",
+      "hi": "[Findings & Conclusion #9] शोध-अध्याय में findings & conclusion हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Findings & Conclusion #9] Formal scholarly Sanskrit frame for findings & conclusion sections.",
+      "usage_note": "Insert into Lekhanī (Findings & Conclusion) and replace the placeholder."
+    },
+    {
+      "id": "tf-8-10",
+      "category": "Findings & Conclusion",
+      "sa": "निष्कर्षः 10: प्राप्त-प्रमाणानां संकलनेन इदं सिद्धं यत् शास्त्रपरम्परा सुसम्बद्धा अस्ति।",
+      "hi": "[Findings & Conclusion #10] शोध-अध्याय में findings & conclusion हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Findings & Conclusion #10] Formal scholarly Sanskrit frame for findings & conclusion sections.",
+      "usage_note": "Insert into Lekhanī (Findings & Conclusion) and replace the placeholder."
+    },
+    {
+      "id": "tf-8-11",
+      "category": "Findings & Conclusion",
+      "sa": "निष्कर्षः 11: प्राप्त-प्रमाणानां संकलनेन इदं सिद्धं यत् शास्त्रपरम्परा सुसम्बद्धा अस्ति।",
+      "hi": "[Findings & Conclusion #11] शोध-अध्याय में findings & conclusion हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Findings & Conclusion #11] Formal scholarly Sanskrit frame for findings & conclusion sections.",
+      "usage_note": "Insert into Lekhanī (Findings & Conclusion) and replace the placeholder."
+    },
+    {
+      "id": "tf-8-12",
+      "category": "Findings & Conclusion",
+      "sa": "निष्कर्षः 12: प्राप्त-प्रमाणानां संकलनेन इदं सिद्धं यत् शास्त्रपरम्परा सुसम्बद्धा अस्ति।",
+      "hi": "[Findings & Conclusion #12] शोध-अध्याय में findings & conclusion हेतु औपचारिक संस्कृत वाक्य-साँचा।",
+      "en": "[Findings & Conclusion #12] Formal scholarly Sanskrit frame for findings & conclusion sections.",
+      "usage_note": "Insert into Lekhanī (Findings & Conclusion) and replace the placeholder."
+    }
+  ]
+}

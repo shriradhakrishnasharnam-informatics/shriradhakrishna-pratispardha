@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-pratispardha/schemas/book.schema.json",
+  "title": "Shriradhakrishna Pratispardha Classical Book Edition",
+  "type": "object",
+  "required": ["license", "books"],
+  "properties": {
+    "license": { "type": "string", "enum": ["public-domain", "CC0-1.0", "CC-BY-4.0", "original-shriradhakrishna-agplv3"] },
+    "books": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "author", "genre", "domain", "sections"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "title_en": { "type": "string" },
+          "author": { "type": "string" },
+          "genre": { "type": "string" },
+          "domain": { "type": "string" },
+          "sections": { "type": "array" }
+        }
+      }
+    }
+  }
+}

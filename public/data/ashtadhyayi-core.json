@@ -1,0 +1,1317 @@
+{
+  "license": "public-domain",
+  "sutras": [
+    {
+      "id": "1.1.1",
+      "text": "वृद्धिरादैच्",
+      "topic": "संज्ञा",
+      "gloss_hi": "आ, ऐ, औ की वृद्धि संज्ञा होती है।",
+      "gloss_en": "ā, ai, au are named vṛddhi.",
+      "example": "पावकः, देव्यै"
+    },
+    {
+      "id": "1.1.2",
+      "text": "अदेङ् गुणः",
+      "topic": "संज्ञा",
+      "gloss_hi": "अ, ए, ओ की गुण संज्ञा होती है।",
+      "gloss_en": "a, e, o are named guṇa.",
+      "example": "रमेशः, सूर्योदयः"
+    },
+    {
+      "id": "1.1.3",
+      "text": "इको गुणवृद्धी",
+      "topic": "परिभाषा",
+      "gloss_hi": "गुण व वृद्धि का आदेश इक् (इ, उ, ऋ, ऌ) के स्थान पर होता है।",
+      "gloss_en": "Guṇa/vṛddhi replace ik vowels.",
+      "example": "भविता"
+    },
+    {
+      "id": "1.1.7",
+      "text": "हलोऽनन्तराः संयोगः",
+      "topic": "संज्ञा",
+      "gloss_hi": "स्वर-रहित दो या अधिक व्यञ्जनों की संयोग संज्ञा।",
+      "gloss_en": "Adjacent consonants without vowel form conjunct (saṃyoga).",
+      "example": "कृष् + ण"
+    },
+    {
+      "id": "1.1.9",
+      "text": "तुल्यास्यप्रयत्नं सवर्णम्",
+      "topic": "संज्ञा",
+      "gloss_hi": "उच्चारण-स्थान व आभ्यन्तर-प्रयत्न समान हों तो सवर्ण संज्ञा।",
+      "gloss_en": "Same place & effort yields savarṇa.",
+      "example": "अ-आ"
+    },
+    {
+      "id": "1.1.11",
+      "text": "ईदूदेद्द्विवचनं प्रगृह्यम्",
+      "topic": "संज्ञा",
+      "gloss_hi": "ई, ऊ, ए अन्त वाले द्विवचन की प्रगृह्य संज्ञा।",
+      "gloss_en": "Dual ending in ī, ū, e is pragṛhya (no sandhi).",
+      "example": "हरी एतौ"
+    },
+    {
+      "id": "1.1.20",
+      "text": "दाधा घ्वदाप्",
+      "topic": "संज्ञा",
+      "gloss_hi": "दा व धा धातुओं की घु संज्ञा (दाप् को छोड़कर)।",
+      "gloss_en": "dā/dhā roots (except dāp) are named ghu.",
+      "example": "प्रदत्तः"
+    },
+    {
+      "id": "1.1.26",
+      "text": "क्तक्तवतू निष्ठा",
+      "topic": "संज्ञा",
+      "gloss_hi": "क्त एवं क्तवतु प्रत्ययों की निष्ठा संज्ञा।",
+      "gloss_en": "kta and ktavatu are niṣṭhā participles.",
+      "example": "गतः, गतवान्"
+    },
+    {
+      "id": "1.1.27",
+      "text": "सर्वादीनि सर्वनामानि",
+      "topic": "संज्ञा",
+      "gloss_hi": "सर्वादि गण के शब्द सर्वनाम कहलाते हैं।",
+      "gloss_en": "Words in the sarva list are pronouns.",
+      "example": "सर्वः, तत्"
+    },
+    {
+      "id": "1.1.37",
+      "text": "स्वरादिनिपातमव्ययम्",
+      "topic": "संज्ञा",
+      "gloss_hi": "स्वरादि और निपात अव्यय कहलाते हैं।",
+      "gloss_en": "Indeclinables.",
+      "example": "स्वः, च, वा"
+    },
+    {
+      "id": "1.1.45",
+      "text": "इग्यणः सम्प्रसारणम्",
+      "topic": "संज्ञा",
+      "gloss_hi": "यण् (य्, व्, र्, ल्) के स्थान पर इक् (इ, उ, ऋ, ऌ) होना।",
+      "gloss_en": "Vocalization of semivowel to vowel.",
+      "example": "यज् → इष्टः"
+    },
+    {
+      "id": "1.1.60",
+      "text": "अदर्शनं लोपः",
+      "topic": "संज्ञा",
+      "gloss_hi": "प्रसक्त वर्ण का न दिखना लोप है।",
+      "gloss_en": "Non-appearance of an expected element is lopa.",
+      "example": "तस्य लोपः"
+    },
+    {
+      "id": "1.1.68",
+      "text": "स्वं रूपं शब्दस्याशब्दसंज्ञा",
+      "topic": "परिभाषा",
+      "gloss_hi": "व्याकरण में शब्द अपने स्वरूप का बोध कराता है।",
+      "gloss_en": "In grammar a word denotes its own phonetic form.",
+      "example": "अग्नेः ढक्"
+    },
+    {
+      "id": "1.1.70",
+      "text": "तपरस्तत्कालस्य",
+      "topic": "परिभाषा",
+      "gloss_hi": "तपर वर्ण केवल समान काल वाले स्वर का बोधक है।",
+      "gloss_en": "Vowels tagged with t signify exact length.",
+      "example": "अत्"
+    },
+    {
+      "id": "1.1.71",
+      "text": "आदिरन्त्येन सहेता",
+      "topic": "संज्ञा",
+      "gloss_hi": "प्रत्याहार-निर्माण सूत्र।",
+      "gloss_en": "Pratyāhāra abbreviation rule.",
+      "example": "अच्, हल्"
+    },
+    {
+      "id": "1.2.41",
+      "text": "अपृक्त एकाल् प्रत्ययः",
+      "topic": "संज्ञा",
+      "gloss_hi": "एक अक्षर वाला प्रत्यय अपृक्त कहलाता है।",
+      "gloss_en": "Single-sound affix is apṛkta.",
+      "example": "तिप् → त्"
+    },
+    {
+      "id": "1.2.45",
+      "text": "अर्थवदधातुरप्रत्ययः प्रातिपदिकम्",
+      "topic": "संज्ञा",
+      "gloss_hi": "धातु/प्रत्यय से भिन्न अर्थवान् शब्द प्रातिपदिक है।",
+      "gloss_en": "Meaningful non-root/non-affix stem is prātipadika.",
+      "example": "राम, फल"
+    },
+    {
+      "id": "1.2.46",
+      "text": "कृत्तद्धितसमासाश्च",
+      "topic": "संज्ञा",
+      "gloss_hi": "कृदन्त, तद्धितान्त व समास भी प्रातिपदिक हैं।",
+      "gloss_en": "Kṛt, taddhita & compounds are also prātipadika.",
+      "example": "राजपुरुषः"
+    },
+    {
+      "id": "1.3.1",
+      "text": "भूवादयो धातवः",
+      "topic": "संज्ञा",
+      "gloss_hi": "भू आदि क्रियावाची शब्द धातु कहलाते हैं।",
+      "gloss_en": "bhū etc. are verbal roots (dhātus).",
+      "example": "भू, गम्"
+    },
+    {
+      "id": "1.3.2",
+      "text": "उपदेशेऽजनुनासिक इत्",
+      "topic": "संज्ञा",
+      "gloss_hi": "उपदेश में अनुनासिक स्वर की इत् संज्ञा।",
+      "gloss_en": "Nasalized vowel in original instruction is it.",
+      "example": "डुकृञ्"
+    },
+    {
+      "id": "1.3.3",
+      "text": "हलन्त्यम्",
+      "topic": "संज्ञा",
+      "gloss_hi": "उपदेश में अन्तिम हल् की इत् संज्ञा।",
+      "gloss_en": "Final consonant in upadeśa is it.",
+      "example": "लट् → ट्"
+    },
+    {
+      "id": "1.3.9",
+      "text": "तस्य लोपः",
+      "topic": "इत्-लोप",
+      "gloss_hi": "इत् संज्ञक वर्ण का लोप हो जाता है।",
+      "gloss_en": "An it marker is deleted.",
+      "example": "लट् → ल्"
+    },
+    {
+      "id": "1.3.12",
+      "text": "अनुदात्तङित आत्मनेपदम्",
+      "topic": "पद",
+      "gloss_hi": "अनुदात्तेत् व ङित् धातु आत्मनेपदी होती है।",
+      "gloss_en": "Roots with anudātta or ṅ as it take Ātmanepada.",
+      "example": "एधते, लभते"
+    },
+    {
+      "id": "1.3.13",
+      "text": "भावकर्मणोः",
+      "topic": "वाच्य",
+      "gloss_hi": "भाव व कर्म में आत्मनेपद लकार लगता है।",
+      "gloss_en": "Passive & impersonal voices take Ātmanepada endings.",
+      "example": "गम्यते, स्थीयते"
+    },
+    {
+      "id": "1.3.78",
+      "text": "शेषात् कर्तरि परस्मैपदम्",
+      "topic": "पद",
+      "gloss_hi": "शेष धातुओं से कर्तरि परस्मैपद।",
+      "gloss_en": "Remaining roots take Parasmaipada in active voice.",
+      "example": "भवति"
+    },
+    {
+      "id": "1.4.14",
+      "text": "सुप्तिङन्तं पदम्",
+      "topic": "संज्ञा",
+      "gloss_hi": "सुबन्त और तिङन्त की पद संज्ञा।",
+      "gloss_en": "Word ending in sup or tiṅ is a pada.",
+      "example": "रामः, गच्छति"
+    },
+    {
+      "id": "1.4.24",
+      "text": "ध्रुवमपायेऽपादानम्",
+      "topic": "कारक",
+      "gloss_hi": "विश्लेष में अवधिभूत कारक अपादान है।",
+      "gloss_en": "Fixed point of separation is apādāna.",
+      "example": "वृक्षात् पत्रं पतति"
+    },
+    {
+      "id": "1.4.28",
+      "text": "आख्यातोपयोगे",
+      "topic": "कारक",
+      "gloss_hi": "नियमपूर्वक विद्या पढ़ने के गुरु में अपादान।",
+      "gloss_en": "Teacher in formal instruction is apādāna.",
+      "example": "उपाध्यायात् अधीते"
+    },
+    {
+      "id": "1.4.29",
+      "text": "भीत्रार्थानां भयहेतुः",
+      "topic": "कारक",
+      "gloss_hi": "भय और रक्षार्थक धातुओं में भयहेतु अपादान।",
+      "gloss_en": "Source of fear with bhī/trā is apādāna.",
+      "example": "चोरात् बिभेति"
+    },
+    {
+      "id": "1.4.32",
+      "text": "कर्मणा यमभिप्रैति स सम्प्रदानम्",
+      "topic": "कारक",
+      "gloss_hi": "दान के कर्म द्वारा जिसे अभीष्ट किया जाए वह सम्प्रदान।",
+      "gloss_en": "Recipient of giving is sampradāna.",
+      "example": "विप्राय गां ददाति"
+    },
+    {
+      "id": "1.4.33",
+      "text": "रुच्यर्थानां प्रीयमाणः",
+      "topic": "कारक",
+      "gloss_hi": "रुच् आदि धातुओं में प्रसन्न होने वाला सम्प्रदान।",
+      "gloss_en": "Pleased person with ruc verbs is sampradāna.",
+      "example": "बालाय मोदकं रोचते"
+    },
+    {
+      "id": "1.4.36",
+      "text": "स्पृहेरीप्सितः",
+      "topic": "कारक",
+      "gloss_hi": "स्पृह धातु के योग में ईप्सित वस्तु सम्प्रदान।",
+      "gloss_en": "Desired object of spṛh is sampradāna.",
+      "example": "पुष्पेभ्यः स्पृहयति"
+    },
+    {
+      "id": "1.4.42",
+      "text": "साधकतमं करणम्",
+      "topic": "कारक",
+      "gloss_hi": "क्रियासिद्धि में सर्वाधिक उपकारक करण है।",
+      "gloss_en": "Most effective instrument is karaṇa.",
+      "example": "बाणेन हतः"
+    },
+    {
+      "id": "1.4.45",
+      "text": "आधारोऽधिकरणम्",
+      "topic": "कारक",
+      "gloss_hi": "कर्तृ-कर्मनिष्ठ क्रिया का आधार अधिकरण है।",
+      "gloss_en": "Locus of action is adhikaraṇa.",
+      "example": "कटे आस्ते"
+    },
+    {
+      "id": "1.4.49",
+      "text": "कर्तुरीप्सिततमं कर्म",
+      "topic": "कारक",
+      "gloss_hi": "कर्ता का सर्वाधिक अभीष्ट कारक कर्म है।",
+      "gloss_en": "Most desired object of agent is karma.",
+      "example": "ओदनं पचति"
+    },
+    {
+      "id": "1.4.51",
+      "text": "अकथितं च",
+      "topic": "कारक",
+      "gloss_hi": "दुहादि 16 द्विकर्मक धातुओं में अपादानादि भी कर्म।",
+      "gloss_en": "16 double-object verbs promote secondary roles to karma.",
+      "example": "गां दोग्धि पयः"
+    },
+    {
+      "id": "1.4.54",
+      "text": "स्वतन्त्रः कर्ता",
+      "topic": "कारक",
+      "gloss_hi": "क्रिया में स्वतन्त्र प्रयोक्ता कर्ता है।",
+      "gloss_en": "Independent agent is kartṛ.",
+      "example": "रामः पठति"
+    },
+    {
+      "id": "1.4.58",
+      "text": "प्रादयः",
+      "topic": "उपसर्ग",
+      "gloss_hi": "प्र आदि 22 क्रियायोगे उपसर्ग कहलाते हैं।",
+      "gloss_en": "pra etc. are upasargas when joined to verbs.",
+      "example": "प्रगच्छति"
+    },
+    {
+      "id": "1.4.83",
+      "text": "कर्मप्रवचनीयाः",
+      "topic": "संज्ञा",
+      "gloss_hi": "अनु, प्रति आदि कर्मप्रवचनीय संज्ञक।",
+      "gloss_en": "Karmapravacanīya adpositions.",
+      "example": "जपमनु प्रावर्षत्"
+    },
+    {
+      "id": "2.1.3",
+      "text": "प्राक्कडारात् समासः",
+      "topic": "समास",
+      "gloss_hi": "समास अधिकार सूत्र।",
+      "gloss_en": "Heading rule for compounds.",
+      "example": "राजपुरुषः"
+    },
+    {
+      "id": "2.1.6",
+      "text": "अव्ययं विभक्तिसमीपसमृद्धि...",
+      "topic": "समास",
+      "gloss_hi": "अव्ययीभाव समास विधान।",
+      "gloss_en": "Avyayībhāva compound definition.",
+      "example": "उपकृष्णम्"
+    },
+    {
+      "id": "2.1.24",
+      "text": "द्वितीया श्रितातीतपतितगतात्यस्तप्राप्तापन्नैः",
+      "topic": "समास",
+      "gloss_hi": "द्वितीया तत्पुरुष।",
+      "gloss_en": "Accusative tatpuruṣa.",
+      "example": "कृष्णश्रितः"
+    },
+    {
+      "id": "2.1.51",
+      "text": "तद्धितार्थोत्तरपदसमाहारे च",
+      "topic": "समास",
+      "gloss_hi": "द्विगु समास प्रसंग।",
+      "gloss_en": "Dvigu numeral compound.",
+      "example": "पञ्चगवम्"
+    },
+    {
+      "id": "2.2.6",
+      "text": "नञ्",
+      "topic": "समास",
+      "gloss_hi": "नञ् तत्पुरुष समास।",
+      "gloss_en": "Negative tatpuruṣa.",
+      "example": "अधार्मिकः"
+    },
+    {
+      "id": "2.2.8",
+      "text": "षष्ठी",
+      "topic": "समास",
+      "gloss_hi": "षष्ठी तत्पुरुष।",
+      "gloss_en": "Genitive tatpuruṣa.",
+      "example": "राजपुरुषः"
+    },
+    {
+      "id": "2.2.18",
+      "text": "कुगतिप्रादयः",
+      "topic": "समास",
+      "gloss_hi": "कु, गति, प्रादि तत्पुरुष।",
+      "gloss_en": "Prādi/gati tatpuruṣa.",
+      "example": "कुपुरुषः"
+    },
+    {
+      "id": "2.2.24",
+      "text": "अनेकमन्यपदार्थे",
+      "topic": "समास",
+      "gloss_hi": "बहुव्रीहि समास।",
+      "gloss_en": "Exocentric Bahuvrīhi compound.",
+      "example": "पीताम्बरः"
+    },
+    {
+      "id": "2.2.29",
+      "text": "चार्थे द्वन्द्वः",
+      "topic": "समास",
+      "gloss_hi": "द्वन्द्व समास।",
+      "gloss_en": "Coordinative Dvandva compound.",
+      "example": "रामकृष्णौ"
+    },
+    {
+      "id": "2.3.2",
+      "text": "कर्मणि द्वितीया",
+      "topic": "विभक्ति",
+      "gloss_hi": "अनुक्त कर्म में द्वितीया।",
+      "gloss_en": "Accusative for unexpressed object.",
+      "example": "पुस्तकं पठति"
+    },
+    {
+      "id": "2.3.4",
+      "text": "अन्तराऽन्तरेण युक्ते",
+      "topic": "विभक्ति",
+      "gloss_hi": "अन्तरा/अन्तरेण के योग में द्वितीया।",
+      "gloss_en": "Accusative with antarā/antareṇa.",
+      "example": "ज्ञानमन्तरेण"
+    },
+    {
+      "id": "2.3.13",
+      "text": "चतुर्थी सम्प्रदाने",
+      "topic": "विभक्ति",
+      "gloss_hi": "सम्प्रदान में चतुर्थी।",
+      "gloss_en": "Dative for recipient.",
+      "example": "गुरवे नमः"
+    },
+    {
+      "id": "2.3.16",
+      "text": "नमःस्वस्तिस्वाहास्वधालंवषड्योगाच्च",
+      "topic": "विभक्ति",
+      "gloss_hi": "नमः, स्वस्ति, स्वाहा आदि के योग में चतुर्थी।",
+      "gloss_en": "Dative with namaḥ, svasti, svāhā.",
+      "example": "श्रीगणेशाय नमः"
+    },
+    {
+      "id": "2.3.18",
+      "text": "कर्तृकरणयोस्तृतीया",
+      "topic": "विभक्ति",
+      "gloss_hi": "अनुक्त कर्ता व करण में तृतीया।",
+      "gloss_en": "Instrumental for agent/instrument.",
+      "example": "रामेण बाणेन हतः"
+    },
+    {
+      "id": "2.3.19",
+      "text": "सहयुक्तेऽप्रधाने",
+      "topic": "विभक्ति",
+      "gloss_hi": "सह आदि के योग में अप्रधान में तृतीया।",
+      "gloss_en": "Instrumental with saha (accompaniment).",
+      "example": "रामेण सह सीता"
+    },
+    {
+      "id": "2.3.20",
+      "text": "येनाङ्गविकारः",
+      "topic": "विभक्ति",
+      "gloss_hi": "अङ्गविकार में तृतीया।",
+      "gloss_en": "Instrumental for bodily defect.",
+      "example": "अक्ष्णा काणः"
+    },
+    {
+      "id": "2.3.28",
+      "text": "अपादाने पञ्चमी",
+      "topic": "विभक्ति",
+      "gloss_hi": "अपादान में पञ्चमी।",
+      "gloss_en": "Ablative for separation.",
+      "example": "ग्रामात् आगच्छति"
+    },
+    {
+      "id": "2.3.36",
+      "text": "सप्तम्यधिकरणे च",
+      "topic": "विभक्ति",
+      "gloss_hi": "अधिकरण में सप्तमी।",
+      "gloss_en": "Locative for locus.",
+      "example": "आसने उपविशति"
+    },
+    {
+      "id": "2.3.37",
+      "text": "यस्य च भावेन भावलक्षणम्",
+      "topic": "विभक्ति",
+      "gloss_hi": "सति सप्तमी (एक क्रिया से दूसरी क्रिया काल-लक्षण)।",
+      "gloss_en": "Locative absolute construction.",
+      "example": "सूर्ये अस्तं गते"
+    },
+    {
+      "id": "2.3.41",
+      "text": "यतश्च निर्धारणम्",
+      "topic": "विभक्ति",
+      "gloss_hi": "जाति/गुण/क्रिया से श्रेष्ठता निर्धारण में षष्ठी/सप्तमी।",
+      "gloss_en": "Genitive/Locative for superlative selection.",
+      "example": "कवीनां कालिदासः"
+    },
+    {
+      "id": "2.3.46",
+      "text": "प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा",
+      "topic": "विभक्ति",
+      "gloss_hi": "प्रातिपदिकार्थ आदि में प्रथमा।",
+      "gloss_en": "Nominative denotes stem meaning, gender, measure.",
+      "example": "रामः, द्रोणः"
+    },
+    {
+      "id": "2.3.50",
+      "text": "षष्ठी शेषे",
+      "topic": "विभक्ति",
+      "gloss_hi": "सम्बन्ध आदि शेष अर्थ में षष्ठी।",
+      "gloss_en": "Genitive for remaining relations.",
+      "example": "दशरथस्य पुत्रः"
+    },
+    {
+      "id": "2.4.71",
+      "text": "सुपो धातुप्रातिपदिकयोः",
+      "topic": "समास",
+      "gloss_hi": "समास के अन्दर सुप् विभक्ति का लोप।",
+      "gloss_en": "Deletion of case endings inside compound.",
+      "example": "राज-पुरुषः"
+    },
+    {
+      "id": "3.1.67",
+      "text": "सार्वधातुके यक्",
+      "topic": "वाच्य",
+      "gloss_hi": "भाव व कर्म में यक् प्रत्यय।",
+      "gloss_en": "Passive/impersonal infix -ya-.",
+      "example": "क्रियते, पठ्यते"
+    },
+    {
+      "id": "3.1.68",
+      "text": "कर्तरि शप्",
+      "topic": "विकरण",
+      "gloss_hi": "भ्वादि गण में शप् विकरण।",
+      "gloss_en": "Gaṇa 1 thematic vowel -a-.",
+      "example": "भवति"
+    },
+    {
+      "id": "3.1.78",
+      "text": "रुधादिभ्यः श्नम्",
+      "topic": "विकरण",
+      "gloss_hi": "रुधादि (7) गण में श्नम्।",
+      "gloss_en": "Gaṇa 7 nasal infix -na-.",
+      "example": "रुणद्धि"
+    },
+    {
+      "id": "3.1.81",
+      "text": "क्र्यादिभ्यः श्ना",
+      "topic": "विकरण",
+      "gloss_hi": "क्र्यादि (9) गण में श्ना।",
+      "gloss_en": "Gaṇa 9 infix -nā-.",
+      "example": "क्रीणाति"
+    },
+    {
+      "id": "3.1.26",
+      "text": "हेतुमति च",
+      "topic": "णिजन्त",
+      "gloss_hi": "प्रेरणार्थ में णिच् (आय/इ) प्रत्यय।",
+      "gloss_en": "Causative -i- suffix.",
+      "example": "पाठयति"
+    },
+    {
+      "id": "3.1.7",
+      "text": "धातोः कर्मणः समानकर्तृकादिच्छायां वा",
+      "topic": "सन्नन्त",
+      "gloss_hi": "इच्छा अर्थ में सन् प्रत्यय।",
+      "gloss_en": "Desiderative -sa- suffix.",
+      "example": "पिपठिषति"
+    },
+    {
+      "id": "3.2.84",
+      "text": "भूते",
+      "topic": "कृदन्त",
+      "gloss_hi": "भूतकाल अर्थ में कृत् प्रत्यय अधिकार।",
+      "gloss_en": "Past tense kṛt heading.",
+      "example": "गतः"
+    },
+    {
+      "id": "3.2.102",
+      "text": "निष्ठा",
+      "topic": "कृदन्त",
+      "gloss_hi": "भूत में क्त/क्तवतु।",
+      "gloss_en": "Past participles kta/ktavatu.",
+      "example": "पठितः, पठितवान्"
+    },
+    {
+      "id": "3.2.124",
+      "text": "लटः शतृशानचावप्रथमासमानाधिकरणे",
+      "topic": "कृदन्त",
+      "gloss_hi": "वर्तमान काल में शतृ/शानच्।",
+      "gloss_en": "Present participles śatṛ/śānac.",
+      "example": "पठन्, पचमानः"
+    },
+    {
+      "id": "3.3.10",
+      "text": "तुमुन्ण्वुलौ क्रियायां क्रियार्थायाम्",
+      "topic": "कृदन्त",
+      "gloss_hi": "हेतु-क्रिया के लिए तुमुन्।",
+      "gloss_en": "Infinitive -tum.",
+      "example": "पठितुम्"
+    },
+    {
+      "id": "3.4.21",
+      "text": "समानकर्तृकयोः पूर्वकाले",
+      "topic": "कृदन्त",
+      "gloss_hi": "समान कर्ता में पूर्वकालिक क्त्वा।",
+      "gloss_en": "Absolutive -tvā.",
+      "example": "पठित्वा"
+    },
+    {
+      "id": "3.4.67",
+      "text": "कर्तरि कृत्",
+      "topic": "कृदन्त",
+      "gloss_hi": "कृत् प्रत्यय कर्ता में होते हैं।",
+      "gloss_en": "Default agent meaning for kṛt.",
+      "example": "कारकः"
+    },
+    {
+      "id": "3.4.77",
+      "text": "लस्य",
+      "topic": "तिङन्त",
+      "gloss_hi": "लकारों के स्थान पर तिङ् आदेश।",
+      "gloss_en": "Tiṅ endings replace lakāra markers.",
+      "example": "तिप्, तस्, झि"
+    },
+    {
+      "id": "4.1.4",
+      "text": "अजाद्यतष्टाप्",
+      "topic": "स्त्रीप्रत्यय",
+      "gloss_hi": "अजादि व अकारान्त से टाप् (आ)।",
+      "gloss_en": "Feminine -ā suffix.",
+      "example": "अजा, बाला"
+    },
+    {
+      "id": "4.1.15",
+      "text": "टिड्ढाणञ्द्वयसज्दघ्नञ्मात्रच्तयप्ठक्ठञ्कञ्क्वरपः",
+      "topic": "स्त्रीप्रत्यय",
+      "gloss_hi": "ङीप् (ई) स्त्रीप्रत्यय विधान।",
+      "gloss_en": "Feminine -ī (ṅīp).",
+      "example": "नदी, कुमारी"
+    },
+    {
+      "id": "4.1.41",
+      "text": "षिद्गौरादिभ्यश्च",
+      "topic": "स्त्रीप्रत्यय",
+      "gloss_hi": "गौरादि शब्दों से ङीष् (ई)।",
+      "gloss_en": "Feminine -ī (ṅīṣ).",
+      "example": "गौरी, नटी"
+    },
+    {
+      "id": "5.1.119",
+      "text": "तस्य भावस्त्वतलौ",
+      "topic": "तद्धित",
+      "gloss_hi": "भाव अर्थ में त्व / ता प्रत्यय।",
+      "gloss_en": "Abstract nouns in -tva / -tā.",
+      "example": "देवत्वम्, देवत्वता"
+    },
+    {
+      "id": "6.1.77",
+      "text": "इको यणचि",
+      "topic": "सन्धि",
+      "gloss_hi": "इ/उ/ऋ/ऌ → य्/व्/र्/ल्।",
+      "gloss_en": "Yaṇ sandhi.",
+      "example": "यद्यपि"
+    },
+    {
+      "id": "6.1.78",
+      "text": "एचोऽयवायावः",
+      "topic": "सन्धि",
+      "gloss_hi": "ए/ओ/ऐ/औ → अय्/अव्/आय्/आव्।",
+      "gloss_en": "Ayādi sandhi.",
+      "example": "नयनम्"
+    },
+    {
+      "id": "6.1.87",
+      "text": "आद्गुणः",
+      "topic": "सन्धि",
+      "gloss_hi": "अ/आ + इ/उ/ऋ → ए/ओ/अर्।",
+      "gloss_en": "Guṇa sandhi.",
+      "example": "देवेन्द्रः"
+    },
+    {
+      "id": "6.1.88",
+      "text": "वृद्धिरेचि",
+      "topic": "सन्धि",
+      "gloss_hi": "अ/आ + ए/ऐ/ओ/औ → ऐ/औ।",
+      "gloss_en": "Vṛddhi sandhi.",
+      "example": "सदैव"
+    },
+    {
+      "id": "6.1.101",
+      "text": "अकः सवर्णे दीर्घः",
+      "topic": "सन्धि",
+      "gloss_hi": "सवर्ण स्वर दीर्घ एकादेश।",
+      "gloss_en": "Dīrgha sandhi.",
+      "example": "विद्यालयः"
+    },
+    {
+      "id": "6.1.109",
+      "text": "एङः पदान्तादति",
+      "topic": "सन्धि",
+      "gloss_hi": "पूर्वरूप सन्धि (अवग्रह)।",
+      "gloss_en": "Pūrvarūpa sandhi.",
+      "example": "हरेऽव"
+    },
+    {
+      "id": "6.1.113",
+      "text": "अतो रोरप्लुतादप्लुते",
+      "topic": "सन्धि",
+      "gloss_hi": "ह्रस्व अ के बाद रु को उ आदेश।",
+      "gloss_en": "Utva before short a.",
+      "example": "रामोऽपि"
+    },
+    {
+      "id": "6.1.114",
+      "text": "हशि च",
+      "topic": "सन्धि",
+      "gloss_hi": "हश् व्यञ्जन परे रु को उ।",
+      "gloss_en": "Utva before voiced consonants.",
+      "example": "नमो नमः"
+    },
+    {
+      "id": "7.1.37",
+      "text": "समासेऽनञ्पूर्वे क्त्वो ल्यप्",
+      "topic": "कृदन्त",
+      "gloss_hi": "उपसर्गपूर्वक क्त्वा के स्थान पर ल्यप्।",
+      "gloss_en": "Absolutive -ya after preverb.",
+      "example": "आगत्य"
+    },
+    {
+      "id": "7.2.115",
+      "text": "अचो ञ्णिति",
+      "topic": "वृद्धि",
+      "gloss_hi": "ञित्/णित् परे अच् की वृद्धि।",
+      "gloss_en": "Vṛddhi of final vowel before ñit/ṇit.",
+      "example": "कारकः"
+    },
+    {
+      "id": "7.3.84",
+      "text": "सार्वधातुकार्धधातुकयोः",
+      "topic": "गुण",
+      "gloss_hi": "इगन्त अङ्ग को गुण।",
+      "gloss_en": "Guṇa before sārvadhātuka/ārdhadhātuka.",
+      "example": "भवति, नेति"
+    },
+    {
+      "id": "8.2.39",
+      "text": "झलां जशोऽन्ते",
+      "topic": "सन्धि",
+      "gloss_hi": "पदान्त झल् को जश् (वर्ग तृतीय)।",
+      "gloss_en": "Word-final obstruent voicing.",
+      "example": "वागीशः"
+    },
+    {
+      "id": "8.2.66",
+      "text": "ससजुषो रुः",
+      "topic": "सन्धि",
+      "gloss_hi": "पदान्त स् को रु आदेश।",
+      "gloss_en": "Final s becomes ru.",
+      "example": "पुनर्"
+    },
+    {
+      "id": "8.3.15",
+      "text": "खरवसानयोर्विसर्जनीयः",
+      "topic": "सन्धि",
+      "gloss_hi": "खर् या अवसान परे रेफ को विसर्ग।",
+      "gloss_en": "Final r becomes visarga.",
+      "example": "रामः"
+    },
+    {
+      "id": "8.3.23",
+      "text": "मोऽनुस्वारः",
+      "topic": "सन्धि",
+      "gloss_hi": "पदान्त म् को हल् परे अनुस्वार।",
+      "gloss_en": "Final m becomes anusvāra before consonant.",
+      "example": "हरिं वन्दे"
+    },
+    {
+      "id": "8.3.34",
+      "text": "विसर्जनीयस्य सः",
+      "topic": "सन्धि",
+      "gloss_hi": "खर् परे विसर्ग को स्।",
+      "gloss_en": "Visarga becomes s before voiceless stop.",
+      "example": "नमस्ते"
+    },
+    {
+      "id": "8.4.40",
+      "text": "स्तोः श्चुना श्चुः",
+      "topic": "सन्धि",
+      "gloss_hi": "स्/तवर्ग को श्/चवर्ग।",
+      "gloss_en": "Palatalization (ścutva).",
+      "example": "सच्चित्"
+    },
+    {
+      "id": "8.4.41",
+      "text": "ष्टुना ष्टुः",
+      "topic": "सन्धि",
+      "gloss_hi": "स्/तवर्ग को ष्/टवर्ग।",
+      "gloss_en": "Retroflexion (ṣṭutva).",
+      "example": "तट्टीका"
+    },
+    {
+      "id": "8.4.55",
+      "text": "खरि च",
+      "topic": "सन्धि",
+      "gloss_hi": "खर् परे झल् को चर् (प्रथम वर्ण)।",
+      "gloss_en": "Devoicing (cartva).",
+      "example": "सत्कारः"
+    },
+    {
+      "id": "1.1.4",
+      "text": "न धातुलोप आर्धधातुके",
+      "topic": "परिभाषा",
+      "gloss_hi": "आर्धधातुक के लोप पर गुण-वृद्धि निषेध।",
+      "gloss_en": "No guṇa/vṛddhi on zeroed root vowel.",
+      "example": "लोलुवः"
+    },
+    {
+      "id": "1.1.5",
+      "text": "क्ङिति च",
+      "topic": "परिभाषा",
+      "gloss_hi": "कित्/ङित् प्रत्यय परे गुण-वृद्धि निषेध।",
+      "gloss_en": "No guṇa/vṛddhi before kit/ṅit.",
+      "example": "भूतः, चितः"
+    },
+    {
+      "id": "1.1.6",
+      "text": "दीधीवेवीटाम्",
+      "topic": "परिभाषा",
+      "gloss_hi": "दीधी, वेवी, इट् को गुण-वृद्धि नहीं।",
+      "gloss_en": "Exception to guṇa/vṛddhi.",
+      "example": "आदीधेत"
+    },
+    {
+      "id": "1.1.8",
+      "text": "मुखनासिकावचनोऽनुनासिकः",
+      "topic": "संज्ञा",
+      "gloss_hi": "मुख व नासिका से उच्चरित वर्ण अनुनासिक।",
+      "gloss_en": "Oral-nasal articulation.",
+      "example": "ञ्, म्, ङ्, ण्, न्"
+    },
+    {
+      "id": "1.1.10",
+      "text": "नाज्झलौ",
+      "topic": "संज्ञा",
+      "gloss_hi": "अच् और हल् की परस्पर सवर्ण संज्ञा नहीं।",
+      "gloss_en": "Vowels and consonants are never savarṇa.",
+      "example": "अ vs क्"
+    },
+    {
+      "id": "1.1.12",
+      "text": "अदसो मात्",
+      "topic": "संज्ञा",
+      "gloss_hi": "अदस् के मकारोत्तर ई/ऊ प्रगृह्य।",
+      "gloss_en": "adas duals/plurals pragṛhya.",
+      "example": "अमी ईशाः"
+    },
+    {
+      "id": "1.1.14",
+      "text": "निपात एकाजनाङ्",
+      "topic": "संज्ञा",
+      "gloss_hi": "आङ् से भिन्न एकाच् निपात प्रगृह्य।",
+      "gloss_en": "Single-vowel particle (non-āṅ) pragṛhya.",
+      "example": "इ इन्द्रः"
+    },
+    {
+      "id": "1.1.16",
+      "text": "सम्बुद्धौ शाकल्यस्येतावनार्षे",
+      "topic": "संज्ञा",
+      "gloss_hi": "ओकारान्त सम्बोधन विकल्पेन प्रगृह्य।",
+      "gloss_en": "Vocative -o optional pragṛhya.",
+      "example": "विष्णो इति"
+    },
+    {
+      "id": "1.1.23",
+      "text": "बहुगणवतुडति सङ्ख्या",
+      "topic": "संज्ञा",
+      "gloss_hi": "बहु, गण आदि की सङ्ख्या संज्ञा।",
+      "gloss_en": "Quantifier words termed saṅkhyā.",
+      "example": "बहु, कति"
+    },
+    {
+      "id": "1.1.24",
+      "text": "ष्णान्ता षट्",
+      "topic": "संज्ञा",
+      "gloss_hi": "ष्/न् अन्त सङ्ख्या शब्द षट् संज्ञक।",
+      "gloss_en": "ṣ/n-ending numerals termed ṣaṭ.",
+      "example": "षष्, पञ्चन्"
+    },
+    {
+      "id": "1.1.38",
+      "text": "तद्धितश्चासर्वविभक्तिः",
+      "topic": "संज्ञा",
+      "gloss_hi": "सर्वविभक्ति-रहित तद्धित अव्यय है।",
+      "gloss_en": "Taddhitas lacking full declension are avyaya.",
+      "example": "तत्र, यत्र"
+    },
+    {
+      "id": "1.1.39",
+      "text": "कृन्मेजन्तः",
+      "topic": "संज्ञा",
+      "gloss_hi": "मकारान्त व एजन्त कृदन्त अव्यय हैं।",
+      "gloss_en": "Kṛt ending in m/e/o/ai/au are avyaya.",
+      "example": "पठितुम्"
+    },
+    {
+      "id": "1.1.40",
+      "text": "क्त्वातोसुन्कसुनः",
+      "topic": "संज्ञा",
+      "gloss_hi": "क्त्वा आदि प्रत्ययान्त अव्यय।",
+      "gloss_en": "ktvā/tosun/kasun forms are avyaya.",
+      "example": "गत्वा"
+    },
+    {
+      "id": "1.1.41",
+      "text": "अव्ययीभावश्च",
+      "topic": "संज्ञा",
+      "gloss_hi": "अव्ययीभाव समास अव्यय संज्ञक।",
+      "gloss_en": "Avyayībhāva compound is indeclinable.",
+      "example": "यथाशक्ति"
+    },
+    {
+      "id": "1.1.42",
+      "text": "शि सर्वनामस्थानम्",
+      "topic": "संज्ञा",
+      "gloss_hi": "शि आदेश सर्वनामस्थान।",
+      "gloss_en": "śi (neuter pl) is sarvanāmasthāna.",
+      "example": "फलानि"
+    },
+    {
+      "id": "1.1.43",
+      "text": "सुडनपुंसकस्य",
+      "topic": "संज्ञा",
+      "gloss_hi": "अ-नपुंसक के प्रथम 5 प्रत्यय सर्वनामस्थान।",
+      "gloss_en": "First 5 case endings (non-neuter).",
+      "example": "रामः, रामौ, रामाः"
+    },
+    {
+      "id": "1.1.49",
+      "text": "षष्ठी स्थानेयोगा",
+      "topic": "परिभाषा",
+      "gloss_hi": "अनिर्दिष्ट षष्ठी स्थान-अर्थक।",
+      "gloss_en": "Unqualified genitive means 'in place of'.",
+      "example": "इको यणचि"
+    },
+    {
+      "id": "1.1.50",
+      "text": "स्थानेऽन्तरतमः",
+      "topic": "परिभाषा",
+      "gloss_hi": "सदृशतम आदेश होता है।",
+      "gloss_en": "Most similar substitute is chosen.",
+      "example": "इ → य्"
+    },
+    {
+      "id": "1.1.52",
+      "text": "अलोऽन्त्यस्य",
+      "topic": "परिभाषा",
+      "gloss_hi": "षष्ठीनिदिष्ट आदेश अन्तिम अल् के स्थान पर।",
+      "gloss_en": "Substitution replaces final sound.",
+      "example": "अंशि"
+    },
+    {
+      "id": "1.1.56",
+      "text": "स्थानिवदादेशोऽनल्विधौ",
+      "topic": "परिभाषा",
+      "gloss_hi": "आदेश स्थानी के समान (अल्विधि को छोड़कर)।",
+      "gloss_en": "Substitute acts like original except phonetic rules.",
+      "example": "ल्यप्"
+    },
+    {
+      "id": "1.1.57",
+      "text": "अचः परस्मिन् पूर्वविधौ",
+      "topic": "परिभाषा",
+      "gloss_hi": "पर-निमित्त अजादेश पूर्वविधि में स्थानिवत्।",
+      "gloss_en": "Vowel substitute preserves prior context.",
+      "example": "अविदत्"
+    },
+    {
+      "id": "1.1.66",
+      "text": "तस्मिन्निति निर्दिष्टे पूर्वस्य",
+      "topic": "परिभाषा",
+      "gloss_hi": "सप्तमी निर्देश में पूर्व के स्थान पर कार्य।",
+      "gloss_en": "Locative condition triggers action on preceding.",
+      "example": "अचि → इकः"
+    },
+    {
+      "id": "1.1.67",
+      "text": "तस्मादित्युत्तरस्य",
+      "topic": "परिभाषा",
+      "gloss_hi": "पञ्चमी निर्देश में पर के स्थान पर कार्य।",
+      "gloss_en": "Ablative condition triggers action on following.",
+      "example": "उत् → स्"
+    },
+    {
+      "id": "1.1.72",
+      "text": "येन विधिस्तदन्तस्य",
+      "topic": "परिभाषा",
+      "gloss_hi": "तदन्त विधि परिभाषा।",
+      "gloss_en": "Rule applying to X applies to words ending in X.",
+      "example": "अकारान्त"
+    },
+    {
+      "id": "1.3.10",
+      "text": "यथासङ्ख्यमनुदेशः समानाम्",
+      "topic": "परिभाषा",
+      "gloss_hi": "समान संख्या में क्रमशः आदेश।",
+      "gloss_en": "Corresponding order rule.",
+      "example": "इ-उ-ऋ-ऌ → य-व-र-ल"
+    },
+    {
+      "id": "1.3.11",
+      "text": "स्वरितेनाधिकारः",
+      "topic": "परिभाषा",
+      "gloss_hi": "स्वरित चिह्न से अधिकार ज्ञात होता है।",
+      "gloss_en": "Svarita marks governing heading rule.",
+      "example": "कारके"
+    },
+    {
+      "id": "1.4.2",
+      "text": "विप्रतिषेधे परं कार्यम्",
+      "topic": "परिभाषा",
+      "gloss_hi": "तुल्यबल विरोध में परसूत्र बलवान्।",
+      "gloss_en": "When two equal rules conflict, the later prevails.",
+      "example": "रामेभ्यः"
+    },
+    {
+      "id": "1.4.7",
+      "text": "शेषो घ्यसखि",
+      "topic": "संज्ञा",
+      "gloss_hi": "सखि को छोड़ ह्रस्व इ/उ की घि संज्ञा।",
+      "gloss_en": "Short i/u nouns (except sakhi) are ghi.",
+      "example": "हरि, गुरु"
+    },
+    {
+      "id": "1.4.10",
+      "text": "ह्रस्वं लघु",
+      "topic": "संज्ञा",
+      "gloss_hi": "ह्रस्व स्वर लघु कहलाता है।",
+      "gloss_en": "Short vowel is light (laghu).",
+      "example": "अ, इ, उ"
+    },
+    {
+      "id": "1.4.11",
+      "text": "संयोगे गुरु",
+      "topic": "संज्ञा",
+      "gloss_hi": "संयोग परे ह्रस्व भी गुरु।",
+      "gloss_en": "Short vowel before conjunct is heavy (guru).",
+      "example": "धर्म"
+    },
+    {
+      "id": "1.4.12",
+      "text": "दीर्घं च",
+      "topic": "संज्ञा",
+      "gloss_hi": "दीर्घ स्वर की गुरु संज्ञा।",
+      "gloss_en": "Long vowel is heavy (guru).",
+      "example": "आ, ई, ऊ"
+    },
+    {
+      "id": "1.4.13",
+      "text": "यस्मात् प्रत्ययविधिस्तदादि प्रत्ययेऽङ्गम्",
+      "topic": "संज्ञा",
+      "gloss_hi": "अङ्ग संज्ञा सूत्र।",
+      "gloss_en": "Stem before affix is aṅga.",
+      "example": "राम + स्य"
+    },
+    {
+      "id": "1.4.17",
+      "text": "स्वादिष्वसर्वनामस्थाने",
+      "topic": "संज्ञा",
+      "gloss_hi": "असर्वनामस्थान प्रत्यय परे पद संज्ञा।",
+      "gloss_en": "Padatva before consonant endings.",
+      "example": "राजभिः"
+    },
+    {
+      "id": "1.4.18",
+      "text": "यचि भम्",
+      "topic": "संज्ञा",
+      "gloss_hi": "य्/अच् परे भ संज्ञा।",
+      "gloss_en": "Bha stem before y/vowel endings.",
+      "example": "राज्ञः"
+    },
+    {
+      "id": "1.4.21",
+      "text": "बहुषु बहुवचनम्",
+      "topic": "वचन",
+      "gloss_hi": "बहुत के अर्थ में बहुवचन।",
+      "gloss_en": "Plural for many.",
+      "example": "रामाः"
+    },
+    {
+      "id": "1.4.22",
+      "text": "द्व्येकयोर्द्विवचनैकवचने",
+      "topic": "वचन",
+      "gloss_hi": "दो में द्विवचन, एक में एकवचन।",
+      "gloss_en": "Dual for two, singular for one.",
+      "example": "रामौ, रामः"
+    },
+    {
+      "id": "1.4.23",
+      "text": "कारके",
+      "topic": "कारक",
+      "gloss_hi": "कारक अधिकार सूत्र।",
+      "gloss_en": "Heading for syntactic roles.",
+      "example": "कर्तृ-कर्म"
+    },
+    {
+      "id": "1.4.30",
+      "text": "जनीकर्तुः प्रकृतिः",
+      "topic": "कारक",
+      "gloss_hi": "जन् धातु के कर्ता का उत्पत्ति-स्थान अपादान।",
+      "gloss_en": "Origin of being-born is apādāna.",
+      "example": "शृङ्गात् शरो जायते"
+    },
+    {
+      "id": "1.4.31",
+      "text": "भुवः प्रभवः",
+      "topic": "कारक",
+      "gloss_hi": "भू धातु के कर्ता का प्रथम प्रकाशस्थान अपादान।",
+      "gloss_en": "First emergence source is apādāna.",
+      "example": "हिमवतः गङ्गा प्रभवति"
+    },
+    {
+      "id": "1.4.34",
+      "text": "श्लाघह्नुङ्स्थाशपां ज्ञीप्स्यमानः",
+      "topic": "कारक",
+      "gloss_hi": "श्लाघा आदि में बोध्यमान सम्प्रदान।",
+      "gloss_en": "Intended audience of praise/swear is sampradāna.",
+      "example": "रामाय श्लाघते"
+    },
+    {
+      "id": "1.4.37",
+      "text": "क्रुधद्रुहेर्ष्यासूयार्थानां यं प्रति कोपः",
+      "topic": "कारक",
+      "gloss_hi": "क्रुध्/द्रुह् आदि में क्रोधपात्र सम्प्रदान।",
+      "gloss_en": "Target of anger/envy is sampradāna.",
+      "example": "दुष्टाय क्रुध्यति"
+    },
+    {
+      "id": "1.4.43",
+      "text": "दिवः कर्म च",
+      "topic": "कारक",
+      "gloss_hi": "दिव् धातु का साधकतम करण व कर्म दोनों।",
+      "gloss_en": "Instrument of div can also be karma.",
+      "example": "अक्षैः / अक्षान् दीव्यति"
+    },
+    {
+      "id": "1.4.46",
+      "text": "अधिशीङ्स्थासां कर्म",
+      "topic": "कारक",
+      "gloss_hi": "अधि+शी/स्था/आस् का आधार कर्म।",
+      "gloss_en": "Locus with adhi-śī/sthā/ās is karma.",
+      "example": "वैकुण्ठमधितिष्ठति"
+    },
+    {
+      "id": "1.4.48",
+      "text": "उपान्वध्याङ्वसः",
+      "topic": "कारक",
+      "gloss_hi": "उप/अनु/अधि/आङ् पूर्वक वस् का आधार कर्म।",
+      "gloss_en": "Locus with prefixed vas is karma.",
+      "example": "वनमुपवसति"
+    },
+    {
+      "id": "1.4.55",
+      "text": "तत्प्रयोजको हेतुश्च",
+      "topic": "कारक",
+      "gloss_hi": "कर्ता का प्रेरक हेतु कर्ता कहलाता है।",
+      "gloss_en": "Instigator of agent is hetu (causative agent).",
+      "example": "गुरुः शिष्यं पाठयति"
+    },
+    {
+      "id": "2.1.57",
+      "text": "विशेषणं विशेष्येण बहुलम्",
+      "topic": "समास",
+      "gloss_hi": "कर्मधारय समास सूत्र।",
+      "gloss_en": "Karmadhāraya modifier compound.",
+      "example": "नीलोत्पलम्"
+    },
+    {
+      "id": "2.1.60",
+      "text": "क्त्वा च",
+      "topic": "समास",
+      "gloss_hi": "पूर्वपद विशेषण कृदन्त।",
+      "gloss_en": "Participle compound.",
+      "example": "कृताकृतम्"
+    },
+    {
+      "id": "2.2.19",
+      "text": "उपपदमतिङ्",
+      "topic": "समास",
+      "gloss_hi": "उपपद तत्पुरुष।",
+      "gloss_en": "Upapada compound.",
+      "example": "कुम्भकारः"
+    },
+    {
+      "id": "2.3.1",
+      "text": "अनभिहिते",
+      "topic": "विभक्ति",
+      "gloss_hi": "अनभिहित कारक अधिकार।",
+      "gloss_en": "Unexpressed role triggers case ending.",
+      "example": "रामेण"
+    },
+    {
+      "id": "2.3.5",
+      "text": "कालाध्वनोरत्यन्तसंयोगे",
+      "topic": "विभक्ति",
+      "gloss_hi": "निरन्तर काल/मार्ग में द्वितीया।",
+      "gloss_en": "Accusative for continuous time/distance.",
+      "example": "मासमधीते"
+    },
+    {
+      "id": "2.3.23",
+      "text": "हेतौ",
+      "topic": "विभक्ति",
+      "gloss_hi": "हेतु (कारण) में तृतीया।",
+      "gloss_en": "Instrumental for cause.",
+      "example": "विद्यया यशः"
+    },
+    {
+      "id": "2.3.29",
+      "text": "अन्यारादितरर्तेदिक्शब्दाञ्चूत्तरपदाजाहियुक्ते",
+      "topic": "विभक्ति",
+      "gloss_hi": "अन्य, ऋते आदि के योग में पञ्चमी।",
+      "gloss_en": "Ablative with anya, ṛte, direction words.",
+      "example": "ज्ञानात् ऋते"
+    },
+    {
+      "id": "2.3.65",
+      "text": "कर्तृकर्मणोः कृति",
+      "topic": "विभक्ति",
+      "gloss_hi": "कृदन्त के योग में कर्ता/कर्म में षष्ठी।",
+      "gloss_en": "Genitive with kṛt nominal.",
+      "example": "काव्यस्य कर्ता"
+    },
+    {
+      "id": "3.1.1",
+      "text": "प्रत्ययः",
+      "topic": "प्रत्यय",
+      "gloss_hi": "प्रत्यय अधिकार सूत्र।",
+      "gloss_en": "Heading rule for suffixes.",
+      "example": "तिप्"
+    },
+    {
+      "id": "3.1.2",
+      "text": "परश्च",
+      "topic": "प्रत्यय",
+      "gloss_hi": "प्रत्यय प्रकृति के बाद लगते हैं।",
+      "gloss_en": "Suffixes follow the stem.",
+      "example": "राम + सु"
+    },
+    {
+      "id": "3.1.79",
+      "text": "तनादिकृञ्भ्य उः",
+      "topic": "विकरण",
+      "gloss_hi": "तनादि (8) गण में उ विकरण।",
+      "gloss_en": "Gaṇa 8 affix -u-.",
+      "example": "तनोति, करोति"
+    },
+    {
+      "id": "3.1.73",
+      "text": "स्वादिभ्यः श्नुः",
+      "topic": "विकरण",
+      "gloss_hi": "स्वादि (5) गण में श्नु विकरण।",
+      "gloss_en": "Gaṇa 5 affix -nu-.",
+      "example": "सुनोति"
+    },
+    {
+      "id": "3.1.77",
+      "text": "तुदादिभ्यः शः",
+      "topic": "विकरण",
+      "gloss_hi": "तुदादि (6) गण में श विकरण।",
+      "gloss_en": "Gaṇa 6 affix -a-.",
+      "example": "तुदति"
+    },
+    {
+      "id": "3.1.69",
+      "text": "दिवादिभ्यः श्यन्",
+      "topic": "विकरण",
+      "gloss_hi": "दिवादि (4) गण में श्यन् विकरण।",
+      "gloss_en": "Gaṇa 4 affix -ya-.",
+      "example": "दीव्यति, नृत्यति"
+    },
+    {
+      "id": "3.1.25",
+      "text": "सत्यापपाशरूपवीणातूलश्लोकसेनालोमत्वचवर्मवर्णचूर्णचुरादिभ्यो णिच्",
+      "topic": "विकरण",
+      "gloss_hi": "चुरादि (10) गण में णिच्।",
+      "gloss_en": "Gaṇa 10 affix -aya-.",
+      "example": "चोरयति"
+    },
+    {
+      "id": "3.2.1",
+      "text": "कर्मण्यण्",
+      "topic": "कृदन्त",
+      "gloss_hi": "उपपद कर्म में अण्।",
+      "gloss_en": "Agent suffix -a with object.",
+      "example": "कुम्भकारः"
+    },
+    {
+      "id": "3.3.94",
+      "text": "स्त्रियां क्तिन्",
+      "topic": "कृदन्त",
+      "gloss_hi": "स्त्रीलिङ्ग भाववाचक क्तिन्।",
+      "gloss_en": "Feminine action noun -ti.",
+      "example": "मतिः, कृतिः"
+    },
+    {
+      "id": "6.1.1",
+      "text": "एकाचो द्वे प्रथमस्य",
+      "topic": "द्वित्व",
+      "gloss_hi": "लिट्/सन् आदि में द्वित्व विधान।",
+      "gloss_en": "Reduplication of first syllable.",
+      "example": "बभूव, पपाठ"
+    },
+    {
+      "id": "8.2.1",
+      "text": "पूर्वत्रासिद्धम्",
+      "topic": "सन्धि",
+      "gloss_hi": "सपादसप्ताध्यायी की अपेक्षा त्रिपादी असिद्ध।",
+      "gloss_en": "Last 3 pādas are suspended for earlier rules.",
+      "example": "त्रिपादी क्रमः"
+    },
+    {
+      "id": "8.4.1",
+      "text": "रषाभ्यां नो णः समानपदे",
+      "topic": "णत्व",
+      "gloss_hi": "र्/ष् के बाद न् को ण् (एक पद में)।",
+      "gloss_en": "Retroflexion of n to ṇ after r/ṣ.",
+      "example": "रामेण"
+    },
+    {
+      "id": "8.4.68",
+      "text": "अ अ",
+      "topic": "अवसान",
+      "gloss_hi": "अष्टाध्यायी का अन्तिम सूत्र (अकार की संवृत्तता)।",
+      "gloss_en": "Final sūtra of Aṣṭādhyāyī restoring close 'a'.",
+      "example": "अष्टाध्यायी समाप्त"
+    }
+  ]
+}

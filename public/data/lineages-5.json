@@ -1,0 +1,259 @@
+{
+  "license": "original-shriradhakrishna-agplv3",
+  "trees": [
+    {
+      "id": "lin-vyakarana",
+      "title_sa": "व्याकरण-त्रिमूनि-कौमुदी-परम्परा",
+      "title_hi": "व्याकरण परम्परा",
+      "title_en": "Vyākaraṇa Trimuni → Kaumudī Lineage",
+      "description": "Evolution of Pāṇinian grammatical tradition from sūtra to Kaumudī.",
+      "root": {
+        "id": "panini",
+        "label": "पाणिनिः",
+        "period": "c. 5th BCE",
+        "work": "अष्टाध्यायी",
+        "children": [
+          {
+            "id": "katyayana",
+            "label": "कात्यायनः",
+            "period": "c. 3rd BCE",
+            "work": "वार्त्तिकपाठः",
+            "children": [
+              {
+                "id": "patanjali",
+                "label": "पतञ्जलिः",
+                "period": "c. 2nd BCE",
+                "work": "महाभाष्यम्",
+                "children": [
+                  {
+                    "id": "bhartrhari",
+                    "label": "भर्तृहरिः",
+                    "work": "वाक्यपदीयम्"
+                  },
+                  {
+                    "id": "vamanajay",
+                    "label": "वामन-जयादित्यौ",
+                    "work": "काशिकावृत्तिः"
+                  },
+                  {
+                    "id": "bhattoji",
+                    "label": "भट्टोजि दीक्षितः",
+                    "work": "सिद्धान्तकौमुदी",
+                    "children": [
+                      {
+                        "id": "varadaraja",
+                        "label": "वरदराजः",
+                        "work": "लघुसिद्धान्तकौमुदी"
+                      },
+                      {
+                        "id": "nagesha",
+                        "label": "नागेशभट्टः",
+                        "work": "परमलघुमञ्जूषा / परिभाषेन्दुशेखरः"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "lin-vedanta",
+      "title_sa": "वेदान्त-भाष्य-परम्परा",
+      "title_hi": "वेदान्त भाष्य वंशावली",
+      "title_en": "Vedānta Bhāṣya Lineages",
+      "description": "Major Prasthānatrayī schools branching from Badarāyaṇa.",
+      "root": {
+        "id": "badarayana",
+        "label": "बादरायणः (व्यासः)",
+        "work": "ब्रह्मसूत्रम्",
+        "children": [
+          {
+            "id": "shankara",
+            "label": "आदि शङ्कराचार्यः",
+            "work": "अद्वैत (शारीरकभाष्यम्)"
+          },
+          {
+            "id": "ramanuja",
+            "label": "रामानुजाचार्यः",
+            "work": "विशिष्टाद्वैत (श्रीभाष्यम्)"
+          },
+          {
+            "id": "madhva",
+            "label": "मध्वाचार्यः",
+            "work": "द्वैतवेदान्तः"
+          },
+          {
+            "id": "nimbarka",
+            "label": "निम्बार्काचार्यः",
+            "work": "द्वैताद्वैतम्"
+          },
+          {
+            "id": "vallabha",
+            "label": "वल्लभाचार्यः",
+            "work": "शुद्धाद्वैतम्"
+          },
+          {
+            "id": "caitanya",
+            "label": "श्रीचैतन्य-परम्परा",
+            "work": "अचिन्त्यभेदाभेदः"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lin-nyaya",
+      "title_sa": "न्याय-नव्यन्याय-परम्परा",
+      "title_hi": "न्याय एवं नव्यन्याय वृक्ष",
+      "title_en": "Nyāya → Navya-Nyāya Tree",
+      "description": "Classical Nyāya through Mithilā & Navadvīpa Navya-Nyāya.",
+      "root": {
+        "id": "gautama",
+        "label": "अक्षपाद गौतमः",
+        "work": "न्यायसूत्रम्",
+        "children": [
+          {
+            "id": "vatsyayana",
+            "label": "वात्स्यायनः",
+            "work": "न्यायभाष्यम्",
+            "children": [
+              {
+                "id": "uddyotakara",
+                "label": "उद्योतकरः",
+                "work": "न्यायवार्त्तिकम्",
+                "children": [
+                  {
+                    "id": "vacaspati",
+                    "label": "वाचस्पतिमिश्रः",
+                    "work": "तात्पर्यटीका"
+                  },
+                  {
+                    "id": "gangesha",
+                    "label": "गङ्गेश उपाध्यायः",
+                    "work": "तत्त्वचिन्तामणिः (नव्यन्याय)",
+                    "children": [
+                      {
+                        "id": "raghunatha",
+                        "label": "रघुनाथ शिरोमणिः",
+                        "work": "दीधितिः",
+                        "children": [
+                          {
+                            "id": "jagadisha",
+                            "label": "जगदीश तर्कालङ्कारः",
+                            "work": "जागदीशी"
+                          },
+                          {
+                            "id": "gadadhara",
+                            "label": "गदाधर भट्टाचार्यः",
+                            "work": "गादाधरी"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "lin-kavya",
+      "title_sa": "काव्यशास्त्र-षट्सम्प्रदाय-वृक्षः",
+      "title_hi": "काव्यशास्त्र ६ सम्प्रदाय",
+      "title_en": "Six Schools of Kāvyaśāstra",
+      "description": "Foundational schools of Sanskrit literary aesthetics.",
+      "root": {
+        "id": "bharata",
+        "label": "भरतमुनिः",
+        "work": "नाट्यशास्त्रम् (रस)",
+        "children": [
+          {
+            "id": "bhamaha",
+            "label": "भामहः / दण्डी",
+            "work": "अलंकार सम्प्रदाय"
+          },
+          {
+            "id": "vamana",
+            "label": "वामनः",
+            "work": "रीति सम्प्रदाय"
+          },
+          {
+            "id": "ananda",
+            "label": "आनन्दवर्धनः",
+            "work": "ध्वनि सम्प्रदाय",
+            "children": [
+              {
+                "id": "abhinava",
+                "label": "अभिनवगुप्तः",
+                "work": "लोचन टीका"
+              },
+              {
+                "id": "mammata",
+                "label": "मम्मटः",
+                "work": "काव्यप्रकाशः"
+              }
+            ]
+          },
+          {
+            "id": "kuntaka",
+            "label": "कुन्तकः",
+            "work": "वक्रोक्तिजीवितम्"
+          },
+          {
+            "id": "kshemendra",
+            "label": "क्षेमेन्द्रः",
+            "work": "औचित्यविचारचर्चा"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lin-pramana",
+      "title_sa": "षड्दर्शन-प्रमाण-तालिका",
+      "title_hi": "दर्शन प्रमाण संरचना",
+      "title_en": "Darśana Pramāṇa Matrix",
+      "description": "Valid means of knowledge accepted across Indian schools.",
+      "root": {
+        "id": "pramana_root",
+        "label": "प्रमाण-सङ्ग्रहः",
+        "work": "प्रमाकरणम्",
+        "children": [
+          {
+            "id": "p1",
+            "label": "प्रत्यक्षमात्र (१)",
+            "work": "चार्वाकः"
+          },
+          {
+            "id": "p2",
+            "label": "प्रत्यक्ष + अनुमान (२)",
+            "work": "बौद्ध / वैशेषिक"
+          },
+          {
+            "id": "p3",
+            "label": "+ शब्द (३)",
+            "work": "सांख्य / योग / जैन"
+          },
+          {
+            "id": "p4",
+            "label": "+ उपमान (४)",
+            "work": "न्यायदर्शनम्"
+          },
+          {
+            "id": "p5",
+            "label": "+ अर्थापत्ति (५)",
+            "work": "प्राभाकर मीमांसा"
+          },
+          {
+            "id": "p6",
+            "label": "+ अनुपलब्धि (६)",
+            "work": "भाट्ट / अद्वैतवेदान्त"
+          }
+        ]
+      }
+    }
+  ]
+}

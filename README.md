@@ -1,123 +1,80 @@
-# Shriradhakrishna Pratispardha | श्रीराधाकृष्ण प्रतिस्पर्धा
+<div align="center">
+  <img src="./public/assets/shriradhakrishna-pratispardha-logo.svg" alt="Shriradhakrishna Pratispardha Logo" width="96" height="96" />
 
-**100% Offline-First, Trilingual All-India Competitive Examination Preparation & Scholarly Aspirants Hub (PWA)**
+  <h1>Shriradhakrishna Pratispardha | श्रीराधाकृष्ण प्रतिस्पर्धा | श्रीराधाकृष्ण-प्रतिस्पर्धा</h1>
 
-- **Live Application:** <https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-pratispardha/>
-- **Source Code:** <https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-pratispardha>
-- **License:** [GNU AGPLv3 (or later)](./LICENSE) — see [`NOTICE.md`](./NOTICE.md) and [`CLA.md`](https://github.com/Shriradhakrishnasharnam-Informatics/.github/blob/main/CLA.md)
+  <p><strong>जय श्रीराधाकृष्णः · शुद्धं, सुलभं, सर्वोपयोगि</strong></p>
+  <p>
+    A 100% free, ad-free, privacy-first, offline-first <strong>Complete Sanskrit Learning, Śāstra–Kāvya Library, Reference, Authoring &amp; Competitive Examination Platform</strong>.<br />
+    Curated by Founder <strong>Professor Dr. B. R. Shriradhakrishnasharnam</strong> under the <strong>Shriradhakrishna Software Ecosystem</strong>.
+  </p>
 
----
-
-## Overview
-
-**Shriradhakrishna Pratispardha** is an open-source, 100% offline-first Progressive Web App (PWA) designed for Indian competitive examination aspirants. It runs completely client-side with zero ads, zero trackers, zero login walls, and full local persistence in IndexedDB (`SRK_Pratispardha_DB`).
-
-Every UI label, tab, exam/subject filter, timer, tooltip, date, weekday, toast, **and every single built-in question, all 4 answer options, and every detailed explanation** supports **three languages** via a 1-tap top-bar switcher:
-- **हिन्दी (`hi`)** — Standard UPSC / UPPSC / BPSC exam-grade Hindi terminology
-- **English (`en`)**
-- **संस्कृतम् (`sa`)** — Classical Sanskrit in grammatically accurate Devanagari
-
----
-
-## Key Features
-
-1. **Full Trilingual Question & Explanation Engine (`hi` / `en` / `sa`) + Bilingual Exam Mode**
-   - All **60 built-in starter questions**, their options, topics, exams, subjects, and detailed explanations use native trilingual `{ "en", "hi", "sa" }` objects.
-   - Switching languages updates the **live active question, options, and explanation instantaneously** without losing quiz progress, marked items, or timer state.
-   - **Real-Exam Bilingual Split View (`Bilingual Mode / द्विभाषी मोड`):** Read side-by-side (`hi + en`, `sa + en`, or `sa + hi`) just like official UPSC, State PSC, UGC-NET, and Assistant Professor exam booklets.
-
-2. **Curated Aspirants’ Resources Hub (`संसाधन केन्द्रम्`)**
-   - **Official Government & Current Affairs Hub (PIB India):** Direct high-trust access to [PIB All Press Releases](https://www.pib.gov.in/allRel.aspx?reg=3&lang=1) and [PIB Official E-Booklets](https://www.pib.gov.in/ViewAllEbooklet.aspx?reg=3&lang=1), complete with bookmarking and an offline **Quick Study Notes / PIB Bookmark Drawer** saved directly to IndexedDB.
-   - **100% Self-Hosted Classical Sanskrit Library (`संस्कृतसाहित्यम्`):** Complete offline catalog of **64 canonical works across 8 divisions** — इतिहासौ महाकाव्यानि च, खण्डकाव्यानि, कथा-चम्पू-गद्य-प्रभृतीनि, नाटकानि, सङ्ग्रहाः, पुराणानि, लक्षणग्रन्थाः, and साधनानि — featuring:
-     * **1-Minute Rotating Subhashitam Banner (`सुभाषितम्`):** 32 bundled public-domain classical Sanskrit Subhashitams with accurate Hindi meanings (`हिन्दी अर्थ`), smooth fade transitions, and Previous / Pause / Next controls.
-     * **Local JSON Book Uploads & Built-In Offline Devanagari Reader:** Tap any book card to upload your own `.json` file into IndexedDB (`sanskritBooks`), or use the bulk **Import Sanskrit Sahitya JSON** button. Uploaded texts open directly inside the built-in offline reader with font-size (`A−` / `A+`), line-spacing, Light / Dark / Grayscale modes, section jump, and verse search.
-   - **Official Exam Portals & Syllabi:** Direct links to UPSC, NTA UGC-NET, BPSC, UPPSC, SSC, NCERT Free Textbooks, and SWAYAM.
-   - **Expandable Aspirants’ Vault (`My Saved Resources`):** Bookmark built-in resources or tap **`+ Add Custom Study Resource`** to store personal PDFs, syllabus URLs, and study links offline with `.json` Export/Import.
-
-3. **Universal Multi-Exam & Multi-Subject Mock Engine**
-   - **Exams:** UPSC, State PSC (UPPSC/BPSC/MPPSC/RPSC/UKPSC), Assistant Professor / UGC-NET / SET (Sanskrit, Hindi, English, Science, Social Science, Psychology, Mathematics, Paper 1), SSC, Railways (RRB), Banking (IBPS/SBI/RBI), Teaching & Other (CTET/STET/TRE/IIT-JEE), plus **any custom subject** via JSON import.
-   - **Practice Mode & Exam Simulation Mode:** Countdown timer, configurable negative marking (`0`, `-0.25`, `-0.33`, `-0.50`), grayscale-safe Question Palette (`Not Visited`, `Answered`, `Marked for Review`, `Answered & Marked`), and section jump.
-   - **Aaj Ka Abhyas (Daily 10-Q Drill)** with consecutive-day streak tracking, **Mistake Bank & Bookmarks**, and **Shareable `1080×640` Scorecard PNG**.
-
-4. **Shriradhakrishna Form-Setu (100% Offline Photo & Signature Resizer)**
-   Client-side HTML5 `<canvas>` image processing with binary-search JPEG compression and 1-tap presets for UPSC/EPFO, State PSC (BPSC/UPPSC), SSC/RRB/NTA/UGC-NET, IBPS/SBI Banking (Photo, Signature, Left Thumb, Handwritten Declaration), and Custom dimensions/KB.
-
-5. **Exam Countdown Radar, Syllabus Checklist & Formula Notes Vault**
-   Live days-remaining cards, persistent trilingual topic checkboxes, and a searchable offline mnemonics/formulas vault.
-
-6. **Shriradhakrishna Sarvam Embedded Sync & Full Backup**
-   - Strictly relative paths (`./`) for GitHub Pages subpath compatibility and versioned Service Worker (`shriradhakrishna-pratispardha-v3.0.0`).
-   - Supports `postMessage` language/theme sync when embedded inside **Shriradhakrishna Sarvam** (`#miniapp-stage`).
-   - 1-tap **Export / Import Full JSON Backup** covering all IndexedDB stores (`questions`, `packs`, `history`, `bookmarks`, `mistakes`, `notes`, `countdowns`, `syllabus`, `savedResources`, `customResources`, `sanskritBooks`, `meta`).
+  <p>
+    <a href="https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-pratispardha/"><strong>Launch Live PWA</strong></a> ·
+    <a href="https://shriradhakrishnasharnam-informatics.github.io/">Ecosystem Portal</a> ·
+    <a href="https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-sarvam/">Shriradhakrishna Sarvam</a> ·
+    <a href="https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-panchangam/">Shriradhakrishna Panchangam</a> ·
+    <a href="https://github.com/shriradhakrishnasharnam/sanskrit-sahitya">sanskrit-sahitya Corpus</a>
+  </p>
+</div>
 
 ---
 
-## Native Trilingual Question Pack JSON Schema
+## Core Modules (100% Offline-First, Tablet-First PWA)
 
-```json
-{
-  "packName": "Sample Trilingual Multi-Subject Pack",
-  "questions": [
-    {
-      "id": "custom-sa-101",
-      "exam": { "en": "Assistant Professor / UGC-NET / SET", "hi": "असिस्टेंट प्रोफ़ेसर / UGC-NET / SET", "sa": "सहायकाचार्यः / UGC-NET / SET" },
-      "subject": { "en": "Sanskrit", "hi": "संस्कृतम्", "sa": "संस्कृतम्" },
-      "topic": { "en": "Maheshvara Sutras", "hi": "माहेश्वर सूत्र", "sa": "माहेश्वरसूत्रविमर्शः" },
-      "difficulty": "easy",
-      "question": {
-        "en": "How many Maheshvara Sutras are there in total in Paninian Sanskrit grammar?",
-        "hi": "पाणिनीय संस्कृत व्याकरण में कुल कितने माहेश्वर सूत्र हैं?",
-        "sa": "पाणिनीय-संस्कृतव्याकरणे माहेश्वरसूत्रेषु कुलम् कति सूत्राणि सन्ति?"
-      },
-      "options": {
-        "en": ["Twelve (12)", "Fourteen (14)", "Sixteen (16)", "Eighteen (18)"],
-        "hi": ["बारह (12)", "चौदह (14)", "सोलह (16)", "अठारह (18)"],
-        "sa": ["द्वादश (१२)", "चतुर्दश (१४)", "षोडश (१६)", "अष्टादश (१८)"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "en": "There are 14 Maheshvara Sutras (from अइउण् to हल्).",
-        "hi": "भगवान शिव के डमरूनाद से उद्भूत कुल 14 माहेश्वर सूत्र हैं।",
-        "sa": "भगवतः शिवस्य डमरूनादात् उद्भूतानि चतुर्दश (१४) माहेश्वरसूत्राणि सन्ति।"
-      }
-    }
-  ]
-}
-```
-Legacy single-language packs using `answerIndex` continue to work seamlessly for backward compatibility.
+- **Home Sanctuary (`मुख्यपृष्ठम्`):** Daily Pañcāṅgam strip, 30-day Sādhanā sprint tracker, Daily Competitive Śāstra Question, Daily Svādhyāya & Kaṇṭhapāṭha Memorizer (54 gems).
+- **Sanskrit Praveśa (`प्रवेश-पाठ्यक्रमः`):** 11 progressive Sopāna tiers × 5 interactive lessons (55 lessons) with worked examples, workbook checkmarks & readiness quizzes.
+- **Śāstra & Kāvya Library (`पुस्तकालयः`):** Multi-tier reader (Mūla, Padaccheda, Anvaya, Hindi/English Bhāvārtha, Pratīka commentaries), live meter detection, 6 Monographs, 6 Guided Courses, plus adaptive `sanskrit-sahitya` catalog & local `.txt`/`.json` importer.
+- **CBT Exam Arena (`परीक्षा-क्षेत्रम्`):** National-exam presets (UGC NET Code 73/25, Assistant Professor, BPSC TRE / TGT-PGT / STET, UPSC CSE Optional, 100-Q mock), custom builder, auto-saved sessions, bilingual toggle, negative marking, grayscale-safe palette shapes & keyboard shortcuts (`1–4`, `N`/`P`, `M`).
+- **Mastery Drills (`अभ्यास-शिविरम्`):** 567 unique citation-linked questions across Split-Screen Comprehension, Match-List, Assertion-Reason, Paṅkti/Quote ID, Chronology, Ṭīkā Compare & Vākya-śuddhi.
+- **Reference & Labs (`प्रयोगशाला`):** 108 Dhātus × 10 Lakāras + 9 Kṛdantas, Chandas Laghu–Guru Analyzer, Sandhi Lab, Aṣṭādhyāyī Sūtra Koṣa, Śabda-rūpa paradigms, Koṣa lexicon, `लेखनी` Authoring & Print Press, `प्रस्तुति-पटलम्` Lecture Slides, Pañcāṅgam reference & Chronology.
+- **Dialogues & Thesis (`सम्भाषण-शोधः`):** 15 graded Sanskrit dialogues & 96 PhD/Vidyāvāridhi writing frames with 1-tap insert into `लेखनी`.
+- **Study Atlas (`स्वाध्याय-एटलस`):** 52 Topic Guides, 10 A4 Print-Ready Cheat Sheets & 5 Interactive Lineage Trees.
+- **Personal Vault (`व्यक्तिगत-कोशः`):** IndexedDB (`shriradhakrishna_pratispardha_vault`), SM-2 spaced repetition, `त्रुटि-पुस्तिका` Mistake Notebook, SVG domain analytics & Cutoff Estimator.
+- **Ācārya Assistant (`आचार्यः`):** Deterministic offline citation-verified lookup (never fabricates quotes) with an optional, disabled-by-default BYOK slot.
 
----
+## 5 Themes & Accessibility (POCO Pad 5G Ready)
 
-## Local Development
+- **अग्नि-स्वर्ण** (Agni Saffron-Gold), **ताडपत्र** (Manuscript Parchment), **नील-आकाश** (Royal Indigo-Cyan), **वन-हरित** (Emerald-Forest), and **उच्च-विपर्यास श्याम-श्वेत** (High-Contrast Grayscale).
+- Full trilingual UI (`हिन्दी` | `संस्कृतम्` | `English`), 5-script transliteration (`देवनागरी` | `IAST` | `ISO-15919` | `SLP1` | `ITRANS`), and built-in phonetic Sanskrit typing (`ITRANS` / `HK` / `IAST-Phonetic`).
+
+## Local Development, Tests & Clean-Room Verification
 
 ```bash
-git clone https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-pratispardha.git
-cd shriradhakrishna-pratispardha
-python3 -m http.server 8000
+npm install
+npm run typecheck
+npm test
+npm run build
+python3 scripts/validate_packs.py
+python3 scripts/check_clean_attribution.py
 ```
 
----
+## Generating Additional Original Q&A Packs on Android / Termux
 
-## Legal, Licensing & Contributions
+```bash
+pkg install python git
+git clone https://github.com/shriradhakrishnasharnam/sanskrit-sahitya.git
+git clone https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-pratispardha.git
+python3 shriradhakrishna-pratispardha/scripts/generate_original_qa.py \
+  --corpus ./sanskrit-sahitya \
+  --out ./shriradhakrishna-pratispardha/public/data/generated-qa.json \
+  --count 250
+python3 shriradhakrishna-pratispardha/scripts/validate_packs.py
+```
 
-- **License:** [GNU Affero General Public License v3.0 (GNU AGPLv3)](./LICENSE) (or later)
-- **Trademark & Commercial Dual-Licensing Notice:** [`NOTICE.md`](./NOTICE.md) (and [`NOTICE`](./NOTICE))
-- **Contributor License Agreement:** [`CLA.md`](https://github.com/Shriradhakrishnasharnam-Informatics/.github/blob/main/CLA.md)
+## Licensing & Legal Notice
 
----
-
-### Attribution
-
-- A Shriradhakrishnasharnam Informatics Initiative
-- श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम
-- श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः
-- Source Code (GNU AGPLv3): <https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-pratispardha>
+- Licensed under **GNU AGPL-3.0-or-later** — see [`LICENSE`](./LICENSE) and [`NOTICE.md`](./NOTICE.md).
+- Contributor License Agreement: [`Shriradhakrishnasharnam-Informatics/.github`](https://github.com/Shriradhakrishnasharnam-Informatics/.github/blob/main/CLA.md).
+- Every JSON pack under `public/data/` declares an explicit license (`public-domain`, `CC0-1.0`, `CC-BY-4.0`, or `original-shriradhakrishna-agplv3`).
 
 ---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/shriradhakrishnasharnam-informatics/.github/main/assets/shriradhakrishnasharnam-informatics-logo.svg" width="72" alt="Shriradhakrishnasharnam Informatics" />
-  <p><strong>An Initiative of Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem</strong><br/>
-  <span>श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम • श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः</span><br/>
-  <strong>Jai Shriradhakrishna • जय श्रीराधाकृष्णः</strong></p>
+  <img src="./public/assets/shriradhakrishnasharnam-informatics-logo.svg" alt="Shriradhakrishnasharnam Informatics" width="44" height="44" />
+  <p>
+    <strong>An Initiative of Shriradhakrishnasharnam Informatics</strong><br />
+    © 2026 Shriradhakrishnasharnam Informatics · Founder: B. R. Shriradhakrishnasharnam<br />
+    <em>Shriradhakrishna Software Ecosystem · GNU AGPL-3.0-or-later</em>
+  </p>
 </div>

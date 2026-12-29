@@ -1,0 +1,325 @@
+{
+  "license": "original-shriradhakrishna-agplv3",
+  "meters": [
+    {
+      "name": "अनुष्टुप्",
+      "english": "Anuṣṭubh",
+      "akshar_per_pada": 8,
+      "pattern": "....LG..",
+      "gana": "श्लोके षष्ठं गुरु",
+      "yati": "पञ्चमे",
+      "lakshan": "श्लोके षष्ठं गुरु ज्ञेयं सर्वत्र लघु पञ्चमम्।",
+      "example": "धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः।"
+    },
+    {
+      "name": "इन्द्रवज्रा",
+      "english": "Indravajrā",
+      "akshar_per_pada": 11,
+      "pattern": "GGLGGLGLGLG",
+      "gana": "त-त-ज-ग-ग",
+      "yati": "पादान्ते",
+      "lakshan": "स्यादिन्द्रवज्रा यदि तौ जगौ गः।",
+      "example": "अर्थो हि कन्या परकीय एव।"
+    },
+    {
+      "name": "उपेन्द्रवज्रा",
+      "english": "Upendravajrā",
+      "akshar_per_pada": 11,
+      "pattern": "LGLGGLGLGLG",
+      "gana": "ज-त-ज-ग-ग",
+      "yati": "पादान्ते",
+      "lakshan": "उपेन्द्रवज्रा जतजास्ततो गौ।",
+      "example": "त्वमेव माता च पिता त्वमेव।"
+    },
+    {
+      "name": "उपजातिः",
+      "english": "Upajāti",
+      "akshar_per_pada": 11,
+      "pattern": ".GLGGLGLGLG",
+      "gana": "इन्द्र+उपेन्द्र",
+      "yati": "पादान्ते",
+      "lakshan": "अनन्तरोदीरितलक्ष्मभाजौ पादौ यदीयावुपजातयस्ताः।",
+      "example": "अस्त्युत्तरस्यां दिशि देवतात्मा।"
+    },
+    {
+      "name": "शालिनी",
+      "english": "Śālinī",
+      "akshar_per_pada": 11,
+      "pattern": "GGGGGLGGLGG",
+      "gana": "म-त-त-ग-ग",
+      "yati": "4-7",
+      "lakshan": "मात्तौ गौ चेच्छालिनी वेदलोकैः।",
+      "example": "मा निषाद प्रतिष्ठां त्वमगमः शाश्वतीः।"
+    },
+    {
+      "name": "रथोद्धता",
+      "english": "Rathoddhatā",
+      "akshar_per_pada": 11,
+      "pattern": "GLGLLLGLGLG",
+      "gana": "र-न-र-ल-ग",
+      "yati": "पादान्ते",
+      "lakshan": "रान्नरौ लगलगै रथोद्धता।",
+      "example": "कौस्तुभप्रभमुपेन्द्रमीश्वरम्।"
+    },
+    {
+      "name": "स्वागता",
+      "english": "Svāgatā",
+      "akshar_per_pada": 11,
+      "pattern": "GLGLLLGLLGG",
+      "gana": "र-न-भ-ग-ग",
+      "yati": "पादान्ते",
+      "lakshan": "स्वागतेति रनभाद् गुरुयुग्मम्।",
+      "example": "स्वागतं तव सखे सुहृदेऽस्तु।"
+    },
+    {
+      "name": "दोद्धकम्",
+      "english": "Dodhakam",
+      "akshar_per_pada": 11,
+      "pattern": "GLLGLLGLLGG",
+      "gana": "भ-भ-भ-ग-ग",
+      "yati": "पादान्ते",
+      "lakshan": "दोद्धकमिच्छति भत्रितयाद्गौ।",
+      "example": "भावय भक्तिभरेण भवानीम्।"
+    },
+    {
+      "name": "वंशस्थम्",
+      "english": "Vaṃśastham",
+      "akshar_per_pada": 12,
+      "pattern": "LGLGGLGLGLGL",
+      "gana": "ज-त-ज-र",
+      "yati": "पादान्ते",
+      "lakshan": "जतौ तु वंशस्थमुदीरितं जरौ।",
+      "example": "कियत्पयोधिः कमनीयकल्लोलः।"
+    },
+    {
+      "name": "भुजङ्गप्रयातम्",
+      "english": "Bhujaṅgaprayātam",
+      "akshar_per_pada": 12,
+      "pattern": "LGGLGGLGGLGG",
+      "gana": "य-य-य-य",
+      "yati": "6-6",
+      "lakshan": "भुजङ्गप्रयातं चतुर्भिर्यकारैः।",
+      "example": "नमामीशमीशाननिर्वाणरूपम्।"
+    },
+    {
+      "name": "द्रुतविलम्बितम्",
+      "english": "Drutavilambitam",
+      "akshar_per_pada": 12,
+      "pattern": "LLLGLLGLLGLG",
+      "gana": "न-भ-भ-र",
+      "yati": "पादान्ते",
+      "lakshan": "द्रुतविलम्बितमाह नभौ भरौ।",
+      "example": "नवपलाशपलाशवनं पुरः।"
+    },
+    {
+      "name": "तोटकम्",
+      "english": "Toṭakam",
+      "akshar_per_pada": 12,
+      "pattern": "LLGLLGLLGLLG",
+      "gana": "स-स-स-स",
+      "yati": "पादान्ते",
+      "lakshan": "वद तोटकमब्धिसकारयुतम्।",
+      "example": "विदित्वाखिलशास्त्रसुधाजलधिम्।"
+    },
+    {
+      "name": "इन्द्रवंशा",
+      "english": "Indravaṃśā",
+      "akshar_per_pada": 12,
+      "pattern": "GGLGGLGLGLGL",
+      "gana": "त-त-ज-र",
+      "yati": "पादान्ते",
+      "lakshan": "स्यादिन्द्रवंशा ततजै रसंयुतैः।",
+      "example": "दैत्येन्द्रदर्पदलनैकतत्परः।"
+    },
+    {
+      "name": "प्रहर्षिणी",
+      "english": "Praharṣiṇī",
+      "akshar_per_pada": 13,
+      "pattern": "GGGLLLLGLGLGG",
+      "gana": "म-न-ज-र-ग",
+      "yati": "3-10",
+      "lakshan": "त्र्याशाभिर्मनजरगाः प्रहर्षिणीयम्।",
+      "example": "अज्ञानतिमिरान्धस्य ज्ञानाञ्जनशलाकया।"
+    },
+    {
+      "name": "मञ्जुभाषिणी",
+      "english": "Mañjubhāṣiṇī",
+      "akshar_per_pada": 13,
+      "pattern": "LLGLGLGLLGLGG",
+      "gana": "स-ज-स-ज-ग",
+      "yati": "पादान्ते",
+      "lakshan": "सजसा जगौ च यदि मञ्जुभाषिणी।",
+      "example": "कनकावदातवरवेषभूषणम्।"
+    },
+    {
+      "name": "वसन्ततिलका",
+      "english": "Vasantatilakā",
+      "akshar_per_pada": 14,
+      "pattern": "GGLGLLLGLLGLGG",
+      "gana": "त-भ-ज-ज-ग-ग",
+      "yati": "8-6",
+      "lakshan": "उक्ता वसन्ततिलका तभजा जगौ गः।",
+      "example": "साहित्यसङ्गीतकलाविहीनः।"
+    },
+    {
+      "name": "मालिनी",
+      "english": "Mālinī",
+      "akshar_per_pada": 15,
+      "pattern": "LLLLLLGGLGGLGGG",
+      "gana": "न-न-म-य-य",
+      "yati": "8-7",
+      "lakshan": "ननमयययुतेयं मालिनी भोगिलोकैः।",
+      "example": "सरसिजमनुविद्धं शैवलेनापि रम्यम्।"
+    },
+    {
+      "name": "शिखरिणी",
+      "english": "Śikhariṇī",
+      "akshar_per_pada": 17,
+      "pattern": "LGGGGGLGLLLGLGLLG",
+      "gana": "य-म-न-स-भ-ल-ग",
+      "yati": "6-11",
+      "lakshan": "रसै रुद्रैश्छिन्ना यमनसभलागः शिखरिणी।",
+      "example": "अनाघ्रातं पुष्पं किसलयमलूनं कररुहैः।"
+    },
+    {
+      "name": "मन्दाक्रान्ता",
+      "english": "Mandākrāntā",
+      "akshar_per_pada": 17,
+      "pattern": "GGGGLLLLLGGLGGLGG",
+      "gana": "म-भ-न-त-त-ग-ग",
+      "yati": "4-6-7",
+      "lakshan": "मन्दाक्रान्ता जलधिषडगैर्म्भौ नतौ ताद्गुरू चेत्।",
+      "example": "कश्चित्कान्ताविरहगुरुणा स्वाधिकारात्प्रमत्तः।"
+    },
+    {
+      "name": "हरिणी",
+      "english": "Hariṇī",
+      "akshar_per_pada": 17,
+      "pattern": "LLLLLGGLGGLGLGLLG",
+      "gana": "न-स-म-र-स-ल-ग",
+      "yati": "6-4-7",
+      "lakshan": "नसमरसला गः षड्वेदैर्हयैर्हरिणी मता।",
+      "example": "सुखमृदुगिरः सन्तः सन्तु सदा।"
+    },
+    {
+      "name": "पृथ्वी",
+      "english": "Pṛthvī",
+      "akshar_per_pada": 17,
+      "pattern": "LGLLLGLLGLLGLGLLG",
+      "gana": "ज-स-ज-स-य-ल-ग",
+      "yati": "8-9",
+      "lakshan": "जसौ जसयला वसुग्रहयतिश्च पृथ्वी गुरुः।",
+      "example": "लभेत सिकतासु तैलमपि यत्नतः पीडयन्।"
+    },
+    {
+      "name": "शार्दूलविक्रीडितम्",
+      "english": "Śārdūlavikrīḍitam",
+      "akshar_per_pada": 19,
+      "pattern": "GGGLLGLGLLLGGLGGLGG",
+      "gana": "म-स-ज-स-त-त-ग",
+      "yati": "12-7",
+      "lakshan": "सूर्याश्वैर्यदि मः सजौ सततगाः शार्दूलविक्रीडितम्।",
+      "example": "यास्यत्यद्य शकुन्तलेति हृदयं संस्पृष्टमुत्कण्ठया।"
+    },
+    {
+      "name": "स्रग्धरा",
+      "english": "Sragdharā",
+      "akshar_per_pada": 21,
+      "pattern": "GGGGLGGLGLLLGLLGGGLGG",
+      "gana": "म-र-भ-न-य-य-य",
+      "yati": "7-7-7",
+      "lakshan": "म्रभ्नैर्यानां त्रयेण त्रिमुनियतियुता स्रग्धरा कीर्तितेयम्।",
+      "example": "या सृष्टिः स्रष्टुराद्या वहति विधिहुतं या हविः।"
+    },
+    {
+      "name": "पुष्पिताग्रा",
+      "english": "Puṣpitāgrā",
+      "akshar_per_pada": 12,
+      "pattern": "LLLLLLGLGLGG",
+      "gana": "न-न-र-य",
+      "yati": "अर्धसमवृत्त",
+      "lakshan": "अयुजि नयुगरेफतो यकारः।",
+      "example": "तव सुचरितमङ्गुलीय नूनम्।"
+    },
+    {
+      "name": "वियोगिनी",
+      "english": "Viyoginī",
+      "akshar_per_pada": 10,
+      "pattern": "LLGLLGLGLG",
+      "gana": "स-स-ज-ग",
+      "yati": "अर्धसमवृत्त",
+      "lakshan": "विषमे ससजा गुरुः समे।",
+      "example": "अयि जीवितनाथ जीवसि।"
+    },
+    {
+      "name": "आर्या",
+      "english": "Āryā",
+      "akshar_per_pada": 12,
+      "pattern": "मात्रावृत्त",
+      "gana": "12-18-12-15",
+      "yati": "अर्धपादे",
+      "lakshan": "यस्याः पादे प्रथमे द्वादश मात्रास्तथा तृतीयेऽपि।",
+      "example": "परितोषान्निदुषां न साधु मन्ये प्रयोगविज्ञानम्।"
+    },
+    {
+      "name": "गायत्री",
+      "english": "Gāyatrī (Vedic)",
+      "akshar_per_pada": 8,
+      "pattern": "........",
+      "gana": "त्रिपादष्टका",
+      "yati": "पादान्ते",
+      "lakshan": "24 अक्षराणां वैदिकं छन्दः।",
+      "example": "तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि।"
+    },
+    {
+      "name": "उष्णिक्",
+      "english": "Uṣṇik (Vedic)",
+      "akshar_per_pada": 7,
+      "pattern": ".......",
+      "gana": "28 अक्षराणि",
+      "yati": "पादान्ते",
+      "lakshan": "अष्टाविंशत्यक्षरं वैदिकं छन्दः।",
+      "example": "ऋग्वेद-वैदिक-उदाहरणम्"
+    },
+    {
+      "name": "बृहती",
+      "english": "Bṛhatī (Vedic)",
+      "akshar_per_pada": 9,
+      "pattern": ".........",
+      "gana": "36 अक्षराणि",
+      "yati": "पादान्ते",
+      "lakshan": "षट्त्रिंशदक्षरं वैदिकं छन्दः।",
+      "example": "ऋग्वेद-बृहती-उदाहरणम्"
+    },
+    {
+      "name": "पङ्क्तिः",
+      "english": "Paṅkti (Vedic)",
+      "akshar_per_pada": 8,
+      "pattern": "........",
+      "gana": "40 अक्षराणि",
+      "yati": "पादान्ते",
+      "lakshan": "पञ्चपादष्टका पङ्क्तिः।",
+      "example": "वैदिक-पङ्क्ति-सन्दर्भः"
+    },
+    {
+      "name": "त्रिष्टुप्",
+      "english": "Triṣṭubh (Vedic)",
+      "akshar_per_pada": 11,
+      "pattern": "...........",
+      "gana": "44 अक्षराणि",
+      "yati": "4-5",
+      "lakshan": "चतुश्चत्वारिंशदक्षरं वैदिकं छन्दः।",
+      "example": "अग्निमीळे पुरोहितम् (गायत्री/त्रिष्टुप्)।"
+    },
+    {
+      "name": "जगती",
+      "english": "Jagatī (Vedic)",
+      "akshar_per_pada": 12,
+      "pattern": "............",
+      "gana": "48 अक्षराणि",
+      "yati": "4-5",
+      "lakshan": "अष्टचत्वारिंशदक्षरं वैदिकं छन्दः।",
+      "example": "वैदिक-जगती-सन्दर्भः"
+    }
+  ]
+}

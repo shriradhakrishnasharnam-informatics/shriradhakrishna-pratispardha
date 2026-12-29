@@ -1,0 +1,1545 @@
+{
+  "license": "original-shriradhakrishna-agplv3",
+  "tiers": [
+    {
+      "id": "tier-01",
+      "number": 1,
+      "title_sa": "सोपानम् 1 — अक्षर-लिपि-लघुकथा-प्रवेशिनी",
+      "title_hi": "सोपान 1 — अक्षर-लिपि एवं लघुकथा प्रवेशिनी",
+      "title_en": "Tier 1 — Script, Phonetics & Micro-Fables",
+      "subtitle_en": "Master Devanāgarī vowels, consonants, mātrās, conjuncts & phonetic typing.",
+      "subtitle_hi": "सोपान 1 — क्रमिक अभ्यास, कार्यपुस्तिका और दक्षता परीक्षा।",
+      "subtitle_sa": "सोपानम् 1 — क्रमिकः अभ्यासः, कार्यपुस्तिका दक्षतापरीक्षा च।",
+      "lessons": [
+        {
+          "id": "tier-01-l1",
+          "title_sa": "पाठः 1 — अक्षर अभ्यासः",
+          "title_hi": "पाठ 1 — अक्षर-लिपि एवं लघुकथा प्रवेशिनी अभ्यास 1",
+          "title_en": "Lesson 1 — Script, Phonetics & Micro-Fables Step 1",
+          "concept_sa": "सोपानम् 1 पाठः 1: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 1 के पाठ 1 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 1 of Tier 1: Master Devanāgarī vowels, consonants, mātrās, conjuncts & phonetic typing.",
+          "examples": [
+            {
+              "sa": "रामः विद्यालयं गच्छति।",
+              "decode": "Rāma goes to school.",
+              "note": "Tier 1 · Unit 1"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 1.1: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "कर्ता = रामः",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-01-l2",
+          "title_sa": "पाठः 2 — अक्षर अभ्यासः",
+          "title_hi": "पाठ 2 — अक्षर-लिपि एवं लघुकथा प्रवेशिनी अभ्यास 2",
+          "title_en": "Lesson 2 — Script, Phonetics & Micro-Fables Step 2",
+          "concept_sa": "सोपानम् 1 पाठः 2: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 1 के पाठ 2 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 2 of Tier 1: Master Devanāgarī vowels, consonants, mātrās, conjuncts & phonetic typing.",
+          "examples": [
+            {
+              "sa": "रामः विद्यालयं गच्छति।",
+              "decode": "Rāma goes to school.",
+              "note": "Tier 1 · Unit 2"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 1.2: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "कर्ता = रामः",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-01-l3",
+          "title_sa": "पाठः 3 — अक्षर अभ्यासः",
+          "title_hi": "पाठ 3 — अक्षर-लिपि एवं लघुकथा प्रवेशिनी अभ्यास 3",
+          "title_en": "Lesson 3 — Script, Phonetics & Micro-Fables Step 3",
+          "concept_sa": "सोपानम् 1 पाठः 3: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 1 के पाठ 3 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 3 of Tier 1: Master Devanāgarī vowels, consonants, mātrās, conjuncts & phonetic typing.",
+          "examples": [
+            {
+              "sa": "रामः विद्यालयं गच्छति।",
+              "decode": "Rāma goes to school.",
+              "note": "Tier 1 · Unit 3"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 1.3: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "कर्ता = रामः",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-01-l4",
+          "title_sa": "पाठः 4 — अक्षर अभ्यासः",
+          "title_hi": "पाठ 4 — अक्षर-लिपि एवं लघुकथा प्रवेशिनी अभ्यास 4",
+          "title_en": "Lesson 4 — Script, Phonetics & Micro-Fables Step 4",
+          "concept_sa": "सोपानम् 1 पाठः 4: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 1 के पाठ 4 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 4 of Tier 1: Master Devanāgarī vowels, consonants, mātrās, conjuncts & phonetic typing.",
+          "examples": [
+            {
+              "sa": "रामः विद्यालयं गच्छति।",
+              "decode": "Rāma goes to school.",
+              "note": "Tier 1 · Unit 4"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 1.4: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "कर्ता = रामः",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-01-l5",
+          "title_sa": "पाठः 5 — अक्षर अभ्यासः",
+          "title_hi": "पाठ 5 — अक्षर-लिपि एवं लघुकथा प्रवेशिनी अभ्यास 5",
+          "title_en": "Lesson 5 — Script, Phonetics & Micro-Fables Step 5",
+          "concept_sa": "सोपानम् 1 पाठः 5: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 1 के पाठ 5 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 5 of Tier 1: Master Devanāgarī vowels, consonants, mātrās, conjuncts & phonetic typing.",
+          "examples": [
+            {
+              "sa": "रामः विद्यालयं गच्छति।",
+              "decode": "Rāma goes to school.",
+              "note": "Tier 1 · Unit 5"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 1.5: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "कर्ता = रामः",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        }
+      ],
+      "readiness_quiz": [
+        {
+          "stem": "सोपानम् 1 दक्षता-परीक्षा: मुख्यः नियमः कः? (Script, Phonetics & Micro-Fables)",
+          "options": [
+            "ह्रस्व-दीर्घ स्वराः",
+            "असम्बद्धः नियमः",
+            "अन्य-प्रकरणम्",
+            "उपर्युक्तानि न"
+          ],
+          "correct_index": 0,
+          "explanation": "सोपानम् 1 (Script, Phonetics & Micro-Fables) मध्ये एषः मुख्यः नियमः प्रयुक्तः।"
+        }
+      ]
+    },
+    {
+      "id": "tier-02",
+      "number": 2,
+      "title_sa": "सोपानम् 2 — वाक्य-लकार-कथा-प्रवेशिका",
+      "title_hi": "सोपान 2 — वाक्य, लकार एवं कथा प्रवेशिका",
+      "title_en": "Tier 2 — Sentences, Dual & 4 Core Lakāras",
+      "subtitle_en": "Genders, dual number, लट्/लोट्/लङ्/लृट्, भवान्/भवती & 7-day temporal ladder.",
+      "subtitle_hi": "सोपान 2 — क्रमिक अभ्यास, कार्यपुस्तिका और दक्षता परीक्षा।",
+      "subtitle_sa": "सोपानम् 2 — क्रमिकः अभ्यासः, कार्यपुस्तिका दक्षतापरीक्षा च।",
+      "lessons": [
+        {
+          "id": "tier-02-l1",
+          "title_sa": "पाठः 1 — वाक्य अभ्यासः",
+          "title_hi": "पाठ 1 — वाक्य, लकार एवं कथा प्रवेशिका अभ्यास 1",
+          "title_en": "Lesson 1 — Sentences, Dual & 4 Core Lakāras Step 1",
+          "concept_sa": "सोपानम् 2 पाठः 1: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 2 के पाठ 1 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 1 of Tier 2: Genders, dual number, लट्/लोट्/लङ्/लृट्, भवान्/भवती & 7-day temporal ladder.",
+          "examples": [
+            {
+              "sa": "भवन्तः श्वः पठिष्यन्ति।",
+              "decode": "You all will study tomorrow.",
+              "note": "Tier 2 · Unit 1"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 2.1: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "लृट् लकारः",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-02-l2",
+          "title_sa": "पाठः 2 — वाक्य अभ्यासः",
+          "title_hi": "पाठ 2 — वाक्य, लकार एवं कथा प्रवेशिका अभ्यास 2",
+          "title_en": "Lesson 2 — Sentences, Dual & 4 Core Lakāras Step 2",
+          "concept_sa": "सोपानम् 2 पाठः 2: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 2 के पाठ 2 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 2 of Tier 2: Genders, dual number, लट्/लोट्/लङ्/लृट्, भवान्/भवती & 7-day temporal ladder.",
+          "examples": [
+            {
+              "sa": "भवन्तः श्वः पठिष्यन्ति।",
+              "decode": "You all will study tomorrow.",
+              "note": "Tier 2 · Unit 2"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 2.2: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "लृट् लकारः",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-02-l3",
+          "title_sa": "पाठः 3 — वाक्य अभ्यासः",
+          "title_hi": "पाठ 3 — वाक्य, लकार एवं कथा प्रवेशिका अभ्यास 3",
+          "title_en": "Lesson 3 — Sentences, Dual & 4 Core Lakāras Step 3",
+          "concept_sa": "सोपानम् 2 पाठः 3: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 2 के पाठ 3 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 3 of Tier 2: Genders, dual number, लट्/लोट्/लङ्/लृट्, भवान्/भवती & 7-day temporal ladder.",
+          "examples": [
+            {
+              "sa": "भवन्तः श्वः पठिष्यन्ति।",
+              "decode": "You all will study tomorrow.",
+              "note": "Tier 2 · Unit 3"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 2.3: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "लृट् लकारः",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-02-l4",
+          "title_sa": "पाठः 4 — वाक्य अभ्यासः",
+          "title_hi": "पाठ 4 — वाक्य, लकार एवं कथा प्रवेशिका अभ्यास 4",
+          "title_en": "Lesson 4 — Sentences, Dual & 4 Core Lakāras Step 4",
+          "concept_sa": "सोपानम् 2 पाठः 4: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 2 के पाठ 4 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 4 of Tier 2: Genders, dual number, लट्/लोट्/लङ्/लृट्, भवान्/भवती & 7-day temporal ladder.",
+          "examples": [
+            {
+              "sa": "भवन्तः श्वः पठिष्यन्ति।",
+              "decode": "You all will study tomorrow.",
+              "note": "Tier 2 · Unit 4"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 2.4: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "लृट् लकारः",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-02-l5",
+          "title_sa": "पाठः 5 — वाक्य अभ्यासः",
+          "title_hi": "पाठ 5 — वाक्य, लकार एवं कथा प्रवेशिका अभ्यास 5",
+          "title_en": "Lesson 5 — Sentences, Dual & 4 Core Lakāras Step 5",
+          "concept_sa": "सोपानम् 2 पाठः 5: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 2 के पाठ 5 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 5 of Tier 2: Genders, dual number, लट्/लोट्/लङ्/लृट्, भवान्/भवती & 7-day temporal ladder.",
+          "examples": [
+            {
+              "sa": "भवन्तः श्वः पठिष्यन्ति।",
+              "decode": "You all will study tomorrow.",
+              "note": "Tier 2 · Unit 5"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 2.5: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "लृट् लकारः",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        }
+      ],
+      "readiness_quiz": [
+        {
+          "stem": "सोपानम् 2 दक्षता-परीक्षा: मुख्यः नियमः कः? (Sentences, Dual & 4 Core Lakāras)",
+          "options": [
+            "द्विवचन-प्रयोगः",
+            "असम्बद्धः नियमः",
+            "अन्य-प्रकरणम्",
+            "उपर्युक्तानि न"
+          ],
+          "correct_index": 0,
+          "explanation": "सोपानम् 2 (Sentences, Dual & 4 Core Lakāras) मध्ये एषः मुख्यः नियमः प्रयुक्तः।"
+        }
+      ]
+    },
+    {
+      "id": "tier-03",
+      "number": 3,
+      "title_sa": "सोपानम् 3 — सुबन्त-विभक्ति-सर्वनाम-मञ्जरी",
+      "title_hi": "सोपान 3 — सुबन्त, विभक्ति एवं सर्वनाम मञ्जरी",
+      "title_en": "Tier 3 — Noun Cases, Pronouns & Numerals",
+      "subtitle_en": "All 8 Vibhaktis across vowel stems, pronouns, clock time & concord.",
+      "subtitle_hi": "सोपान 3 — क्रमिक अभ्यास, कार्यपुस्तिका और दक्षता परीक्षा।",
+      "subtitle_sa": "सोपानम् 3 — क्रमिकः अभ्यासः, कार्यपुस्तिका दक्षतापरीक्षा च।",
+      "lessons": [
+        {
+          "id": "tier-03-l1",
+          "title_sa": "पाठः 1 — सुबन्त अभ्यासः",
+          "title_hi": "पाठ 1 — सुबन्त, विभक्ति एवं सर्वनाम मञ्जरी अभ्यास 1",
+          "title_en": "Lesson 1 — Noun Cases, Pronouns & Numerals Step 1",
+          "concept_sa": "सोपानम् 3 पाठः 1: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 3 के पाठ 1 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 1 of Tier 3: All 8 Vibhaktis across vowel stems, pronouns, clock time & concord.",
+          "examples": [
+            {
+              "sa": "गुरवे नमः।",
+              "decode": "Salutations to the teacher.",
+              "note": "Tier 3 · Unit 1"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 3.1: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "2.3.16 (चतुर्थी)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-03-l2",
+          "title_sa": "पाठः 2 — सुबन्त अभ्यासः",
+          "title_hi": "पाठ 2 — सुबन्त, विभक्ति एवं सर्वनाम मञ्जरी अभ्यास 2",
+          "title_en": "Lesson 2 — Noun Cases, Pronouns & Numerals Step 2",
+          "concept_sa": "सोपानम् 3 पाठः 2: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 3 के पाठ 2 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 2 of Tier 3: All 8 Vibhaktis across vowel stems, pronouns, clock time & concord.",
+          "examples": [
+            {
+              "sa": "गुरवे नमः।",
+              "decode": "Salutations to the teacher.",
+              "note": "Tier 3 · Unit 2"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 3.2: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "2.3.16 (चतुर्थी)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-03-l3",
+          "title_sa": "पाठः 3 — सुबन्त अभ्यासः",
+          "title_hi": "पाठ 3 — सुबन्त, विभक्ति एवं सर्वनाम मञ्जरी अभ्यास 3",
+          "title_en": "Lesson 3 — Noun Cases, Pronouns & Numerals Step 3",
+          "concept_sa": "सोपानम् 3 पाठः 3: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 3 के पाठ 3 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 3 of Tier 3: All 8 Vibhaktis across vowel stems, pronouns, clock time & concord.",
+          "examples": [
+            {
+              "sa": "गुरवे नमः।",
+              "decode": "Salutations to the teacher.",
+              "note": "Tier 3 · Unit 3"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 3.3: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "2.3.16 (चतुर्थी)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-03-l4",
+          "title_sa": "पाठः 4 — सुबन्त अभ्यासः",
+          "title_hi": "पाठ 4 — सुबन्त, विभक्ति एवं सर्वनाम मञ्जरी अभ्यास 4",
+          "title_en": "Lesson 4 — Noun Cases, Pronouns & Numerals Step 4",
+          "concept_sa": "सोपानम् 3 पाठः 4: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 3 के पाठ 4 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 4 of Tier 3: All 8 Vibhaktis across vowel stems, pronouns, clock time & concord.",
+          "examples": [
+            {
+              "sa": "गुरवे नमः।",
+              "decode": "Salutations to the teacher.",
+              "note": "Tier 3 · Unit 4"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 3.4: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "2.3.16 (चतुर्थी)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-03-l5",
+          "title_sa": "पाठः 5 — सुबन्त अभ्यासः",
+          "title_hi": "पाठ 5 — सुबन्त, विभक्ति एवं सर्वनाम मञ्जरी अभ्यास 5",
+          "title_en": "Lesson 5 — Noun Cases, Pronouns & Numerals Step 5",
+          "concept_sa": "सोपानम् 3 पाठः 5: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 3 के पाठ 5 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 5 of Tier 3: All 8 Vibhaktis across vowel stems, pronouns, clock time & concord.",
+          "examples": [
+            {
+              "sa": "गुरवे नमः।",
+              "decode": "Salutations to the teacher.",
+              "note": "Tier 3 · Unit 5"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 3.5: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "2.3.16 (चतुर्थी)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        }
+      ],
+      "readiness_quiz": [
+        {
+          "stem": "सोपानम् 3 दक्षता-परीक्षा: मुख्यः नियमः कः? (Noun Cases, Pronouns & Numerals)",
+          "options": [
+            "चतुर्थी सम्प्रदाने",
+            "असम्बद्धः नियमः",
+            "अन्य-प्रकरणम्",
+            "उपर्युक्तानि न"
+          ],
+          "correct_index": 0,
+          "explanation": "सोपानम् 3 (Noun Cases, Pronouns & Numerals) मध्ये एषः मुख्यः नियमः प्रयुक्तः।"
+        }
+      ]
+    },
+    {
+      "id": "tier-04",
+      "number": 4,
+      "title_sa": "सोपानम् 4 — सन्धि-प्रयोगशाला",
+      "title_hi": "सोपान 4 — सन्धि प्रयोगशाला (सन्धानं विच्छेदश्च)",
+      "title_en": "Tier 4 — Sandhi Joining & Splitting Lab",
+      "subtitle_en": "Ac, Hal & Visarga sandhi rules citing Pāṇinian sūtras.",
+      "subtitle_hi": "सोपान 4 — क्रमिक अभ्यास, कार्यपुस्तिका और दक्षता परीक्षा।",
+      "subtitle_sa": "सोपानम् 4 — क्रमिकः अभ्यासः, कार्यपुस्तिका दक्षतापरीक्षा च।",
+      "lessons": [
+        {
+          "id": "tier-04-l1",
+          "title_sa": "पाठः 1 — सन्धि अभ्यासः",
+          "title_hi": "पाठ 1 — सन्धि प्रयोगशाला (सन्धानं विच्छेदश्च) अभ्यास 1",
+          "title_en": "Lesson 1 — Sandhi Joining & Splitting Lab Step 1",
+          "concept_sa": "सोपानम् 4 पाठः 1: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 4 के पाठ 1 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 1 of Tier 4: Ac, Hal & Visarga sandhi rules citing Pāṇinian sūtras.",
+          "examples": [
+            {
+              "sa": "विद्या + आलयः = विद्यालयः।",
+              "decode": "Vidyā + ālaya = school (6.1.101).",
+              "note": "Tier 4 · Unit 1"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 4.1: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "6.1.101 (दीर्घ)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-04-l2",
+          "title_sa": "पाठः 2 — सन्धि अभ्यासः",
+          "title_hi": "पाठ 2 — सन्धि प्रयोगशाला (सन्धानं विच्छेदश्च) अभ्यास 2",
+          "title_en": "Lesson 2 — Sandhi Joining & Splitting Lab Step 2",
+          "concept_sa": "सोपानम् 4 पाठः 2: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 4 के पाठ 2 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 2 of Tier 4: Ac, Hal & Visarga sandhi rules citing Pāṇinian sūtras.",
+          "examples": [
+            {
+              "sa": "विद्या + आलयः = विद्यालयः।",
+              "decode": "Vidyā + ālaya = school (6.1.101).",
+              "note": "Tier 4 · Unit 2"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 4.2: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "6.1.101 (दीर्घ)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-04-l3",
+          "title_sa": "पाठः 3 — सन्धि अभ्यासः",
+          "title_hi": "पाठ 3 — सन्धि प्रयोगशाला (सन्धानं विच्छेदश्च) अभ्यास 3",
+          "title_en": "Lesson 3 — Sandhi Joining & Splitting Lab Step 3",
+          "concept_sa": "सोपानम् 4 पाठः 3: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 4 के पाठ 3 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 3 of Tier 4: Ac, Hal & Visarga sandhi rules citing Pāṇinian sūtras.",
+          "examples": [
+            {
+              "sa": "विद्या + आलयः = विद्यालयः।",
+              "decode": "Vidyā + ālaya = school (6.1.101).",
+              "note": "Tier 4 · Unit 3"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 4.3: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "6.1.101 (दीर्घ)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-04-l4",
+          "title_sa": "पाठः 4 — सन्धि अभ्यासः",
+          "title_hi": "पाठ 4 — सन्धि प्रयोगशाला (सन्धानं विच्छेदश्च) अभ्यास 4",
+          "title_en": "Lesson 4 — Sandhi Joining & Splitting Lab Step 4",
+          "concept_sa": "सोपानम् 4 पाठः 4: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 4 के पाठ 4 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 4 of Tier 4: Ac, Hal & Visarga sandhi rules citing Pāṇinian sūtras.",
+          "examples": [
+            {
+              "sa": "विद्या + आलयः = विद्यालयः।",
+              "decode": "Vidyā + ālaya = school (6.1.101).",
+              "note": "Tier 4 · Unit 4"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 4.4: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "6.1.101 (दीर्घ)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-04-l5",
+          "title_sa": "पाठः 5 — सन्धि अभ्यासः",
+          "title_hi": "पाठ 5 — सन्धि प्रयोगशाला (सन्धानं विच्छेदश्च) अभ्यास 5",
+          "title_en": "Lesson 5 — Sandhi Joining & Splitting Lab Step 5",
+          "concept_sa": "सोपानम् 4 पाठः 5: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 4 के पाठ 5 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 5 of Tier 4: Ac, Hal & Visarga sandhi rules citing Pāṇinian sūtras.",
+          "examples": [
+            {
+              "sa": "विद्या + आलयः = विद्यालयः।",
+              "decode": "Vidyā + ālaya = school (6.1.101).",
+              "note": "Tier 4 · Unit 5"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 4.5: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "6.1.101 (दीर्घ)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        }
+      ],
+      "readiness_quiz": [
+        {
+          "stem": "सोपानम् 4 दक्षता-परीक्षा: मुख्यः नियमः कः? (Sandhi Joining & Splitting Lab)",
+          "options": [
+            "अकः सवर्णे दीर्घः",
+            "असम्बद्धः नियमः",
+            "अन्य-प्रकरणम्",
+            "उपर्युक्तानि न"
+          ],
+          "correct_index": 0,
+          "explanation": "सोपानम् 4 (Sandhi Joining & Splitting Lab) मध्ये एषः मुख्यः नियमः प्रयुक्तः।"
+        }
+      ]
+    },
+    {
+      "id": "tier-05",
+      "number": 5,
+      "title_sa": "सोपानम् 5 — दशगण-दशलकार-वाच्य-प्रयोगः",
+      "title_hi": "सोपान 5 — दशगण, दशलकार एवं वाच्य प्रयोग",
+      "title_en": "Tier 5 — 10 Gaṇas, 10 Lakāras & Voices",
+      "subtitle_en": "Parasmai/Ātmane/Ubhayapada, यक् passive, 16 dvikarmakas, णिजन्त & सन्नन्त.",
+      "subtitle_hi": "सोपान 5 — क्रमिक अभ्यास, कार्यपुस्तिका और दक्षता परीक्षा।",
+      "subtitle_sa": "सोपानम् 5 — क्रमिकः अभ्यासः, कार्यपुस्तिका दक्षतापरीक्षा च।",
+      "lessons": [
+        {
+          "id": "tier-05-l1",
+          "title_sa": "पाठः 1 — दशगण अभ्यासः",
+          "title_hi": "पाठ 1 — दशगण, दशलकार एवं वाच्य प्रयोग अभ्यास 1",
+          "title_en": "Lesson 1 — 10 Gaṇas, 10 Lakāras & Voices Step 1",
+          "concept_sa": "सोपानम् 5 पाठः 1: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 5 के पाठ 1 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 1 of Tier 5: Parasmai/Ātmane/Ubhayapada, यक् passive, 16 dvikarmakas, णिजन्त & सन्नन्त.",
+          "examples": [
+            {
+              "sa": "ग्रन्थः छात्रेण पठ्यते।",
+              "decode": "The book is read by the student (3.1.67).",
+              "note": "Tier 5 · Unit 1"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 5.1: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "3.1.67 (यक्)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-05-l2",
+          "title_sa": "पाठः 2 — दशगण अभ्यासः",
+          "title_hi": "पाठ 2 — दशगण, दशलकार एवं वाच्य प्रयोग अभ्यास 2",
+          "title_en": "Lesson 2 — 10 Gaṇas, 10 Lakāras & Voices Step 2",
+          "concept_sa": "सोपानम् 5 पाठः 2: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 5 के पाठ 2 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 2 of Tier 5: Parasmai/Ātmane/Ubhayapada, यक् passive, 16 dvikarmakas, णिजन्त & सन्नन्त.",
+          "examples": [
+            {
+              "sa": "ग्रन्थः छात्रेण पठ्यते।",
+              "decode": "The book is read by the student (3.1.67).",
+              "note": "Tier 5 · Unit 2"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 5.2: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "3.1.67 (यक्)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-05-l3",
+          "title_sa": "पाठः 3 — दशगण अभ्यासः",
+          "title_hi": "पाठ 3 — दशगण, दशलकार एवं वाच्य प्रयोग अभ्यास 3",
+          "title_en": "Lesson 3 — 10 Gaṇas, 10 Lakāras & Voices Step 3",
+          "concept_sa": "सोपानम् 5 पाठः 3: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 5 के पाठ 3 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 3 of Tier 5: Parasmai/Ātmane/Ubhayapada, यक् passive, 16 dvikarmakas, णिजन्त & सन्नन्त.",
+          "examples": [
+            {
+              "sa": "ग्रन्थः छात्रेण पठ्यते।",
+              "decode": "The book is read by the student (3.1.67).",
+              "note": "Tier 5 · Unit 3"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 5.3: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "3.1.67 (यक्)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-05-l4",
+          "title_sa": "पाठः 4 — दशगण अभ्यासः",
+          "title_hi": "पाठ 4 — दशगण, दशलकार एवं वाच्य प्रयोग अभ्यास 4",
+          "title_en": "Lesson 4 — 10 Gaṇas, 10 Lakāras & Voices Step 4",
+          "concept_sa": "सोपानम् 5 पाठः 4: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 5 के पाठ 4 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 4 of Tier 5: Parasmai/Ātmane/Ubhayapada, यक् passive, 16 dvikarmakas, णिजन्त & सन्नन्त.",
+          "examples": [
+            {
+              "sa": "ग्रन्थः छात्रेण पठ्यते।",
+              "decode": "The book is read by the student (3.1.67).",
+              "note": "Tier 5 · Unit 4"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 5.4: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "3.1.67 (यक्)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-05-l5",
+          "title_sa": "पाठः 5 — दशगण अभ्यासः",
+          "title_hi": "पाठ 5 — दशगण, दशलकार एवं वाच्य प्रयोग अभ्यास 5",
+          "title_en": "Lesson 5 — 10 Gaṇas, 10 Lakāras & Voices Step 5",
+          "concept_sa": "सोपानम् 5 पाठः 5: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 5 के पाठ 5 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 5 of Tier 5: Parasmai/Ātmane/Ubhayapada, यक् passive, 16 dvikarmakas, णिजन्त & सन्नन्त.",
+          "examples": [
+            {
+              "sa": "ग्रन्थः छात्रेण पठ्यते।",
+              "decode": "The book is read by the student (3.1.67).",
+              "note": "Tier 5 · Unit 5"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 5.5: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "3.1.67 (यक्)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        }
+      ],
+      "readiness_quiz": [
+        {
+          "stem": "सोपानम् 5 दक्षता-परीक्षा: मुख्यः नियमः कः? (10 Gaṇas, 10 Lakāras & Voices)",
+          "options": [
+            "सार्वधातुके यक्",
+            "असम्बद्धः नियमः",
+            "अन्य-प्रकरणम्",
+            "उपर्युक्तानि न"
+          ],
+          "correct_index": 0,
+          "explanation": "सोपानम् 5 (10 Gaṇas, 10 Lakāras & Voices) मध्ये एषः मुख्यः नियमः प्रयुक्तः।"
+        }
+      ]
+    },
+    {
+      "id": "tier-06",
+      "number": 6,
+      "title_sa": "सोपानम् 6 — कृदन्त-तद्धित-स्त्रीप्रत्यय-हलन्त-कोशः",
+      "title_hi": "सोपान 6 — कृदन्त, तद्धित, स्त्रीप्रत्यय एवं हलन्त",
+      "title_en": "Tier 6 — Participles, Taddhita & Feminines",
+      "subtitle_en": "क्त्वा/ल्यप्, क्त/क्तवतु, शतृ/शानच्, -त्व/-ता, टाप्/ङीप्/ङीष् & halanta stems.",
+      "subtitle_hi": "सोपान 6 — क्रमिक अभ्यास, कार्यपुस्तिका और दक्षता परीक्षा।",
+      "subtitle_sa": "सोपानम् 6 — क्रमिकः अभ्यासः, कार्यपुस्तिका दक्षतापरीक्षा च।",
+      "lessons": [
+        {
+          "id": "tier-06-l1",
+          "title_sa": "पाठः 1 — कृदन्त अभ्यासः",
+          "title_hi": "पाठ 1 — कृदन्त, तद्धित, स्त्रीप्रत्यय एवं हलन्त अभ्यास 1",
+          "title_en": "Lesson 1 — Participles, Taddhita & Feminines Step 1",
+          "concept_sa": "सोपानम् 6 पाठः 1: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 6 के पाठ 1 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 1 of Tier 6: क्त्वा/ल्यप्, क्त/क्तवतु, शतृ/शानच्, -त्व/-ता, टाप्/ङीप्/ङीष् & halanta stems.",
+          "examples": [
+            {
+              "sa": "पठित्वा गृहं गच्छति।",
+              "decode": "Having studied, he goes home (3.4.21).",
+              "note": "Tier 6 · Unit 1"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 6.1: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "3.4.21 (क्त्वा)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-06-l2",
+          "title_sa": "पाठः 2 — कृदन्त अभ्यासः",
+          "title_hi": "पाठ 2 — कृदन्त, तद्धित, स्त्रीप्रत्यय एवं हलन्त अभ्यास 2",
+          "title_en": "Lesson 2 — Participles, Taddhita & Feminines Step 2",
+          "concept_sa": "सोपानम् 6 पाठः 2: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 6 के पाठ 2 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 2 of Tier 6: क्त्वा/ल्यप्, क्त/क्तवतु, शतृ/शानच्, -त्व/-ता, टाप्/ङीप्/ङीष् & halanta stems.",
+          "examples": [
+            {
+              "sa": "पठित्वा गृहं गच्छति।",
+              "decode": "Having studied, he goes home (3.4.21).",
+              "note": "Tier 6 · Unit 2"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 6.2: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "3.4.21 (क्त्वा)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-06-l3",
+          "title_sa": "पाठः 3 — कृदन्त अभ्यासः",
+          "title_hi": "पाठ 3 — कृदन्त, तद्धित, स्त्रीप्रत्यय एवं हलन्त अभ्यास 3",
+          "title_en": "Lesson 3 — Participles, Taddhita & Feminines Step 3",
+          "concept_sa": "सोपानम् 6 पाठः 3: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 6 के पाठ 3 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 3 of Tier 6: क्त्वा/ल्यप्, क्त/क्तवतु, शतृ/शानच्, -त्व/-ता, टाप्/ङीप्/ङीष् & halanta stems.",
+          "examples": [
+            {
+              "sa": "पठित्वा गृहं गच्छति।",
+              "decode": "Having studied, he goes home (3.4.21).",
+              "note": "Tier 6 · Unit 3"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 6.3: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "3.4.21 (क्त्वा)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-06-l4",
+          "title_sa": "पाठः 4 — कृदन्त अभ्यासः",
+          "title_hi": "पाठ 4 — कृदन्त, तद्धित, स्त्रीप्रत्यय एवं हलन्त अभ्यास 4",
+          "title_en": "Lesson 4 — Participles, Taddhita & Feminines Step 4",
+          "concept_sa": "सोपानम् 6 पाठः 4: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 6 के पाठ 4 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 4 of Tier 6: क्त्वा/ल्यप्, क्त/क्तवतु, शतृ/शानच्, -त्व/-ता, टाप्/ङीप्/ङीष् & halanta stems.",
+          "examples": [
+            {
+              "sa": "पठित्वा गृहं गच्छति।",
+              "decode": "Having studied, he goes home (3.4.21).",
+              "note": "Tier 6 · Unit 4"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 6.4: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "3.4.21 (क्त्वा)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-06-l5",
+          "title_sa": "पाठः 5 — कृदन्त अभ्यासः",
+          "title_hi": "पाठ 5 — कृदन्त, तद्धित, स्त्रीप्रत्यय एवं हलन्त अभ्यास 5",
+          "title_en": "Lesson 5 — Participles, Taddhita & Feminines Step 5",
+          "concept_sa": "सोपानम् 6 पाठः 5: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 6 के पाठ 5 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 5 of Tier 6: क्त्वा/ल्यप्, क्त/क्तवतु, शतृ/शानच्, -त्व/-ता, टाप्/ङीप्/ङीष् & halanta stems.",
+          "examples": [
+            {
+              "sa": "पठित्वा गृहं गच्छति।",
+              "decode": "Having studied, he goes home (3.4.21).",
+              "note": "Tier 6 · Unit 5"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 6.5: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "3.4.21 (क्त्वा)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        }
+      ],
+      "readiness_quiz": [
+        {
+          "stem": "सोपानम् 6 दक्षता-परीक्षा: मुख्यः नियमः कः? (Participles, Taddhita & Feminines)",
+          "options": [
+            "समानकर्तृकयोः पूर्वकाले",
+            "असम्बद्धः नियमः",
+            "अन्य-प्रकरणम्",
+            "उपर्युक्तानि न"
+          ],
+          "correct_index": 0,
+          "explanation": "सोपानम् 6 (Participles, Taddhita & Feminines) मध्ये एषः मुख्यः नियमः प्रयुक्तः।"
+        }
+      ]
+    },
+    {
+      "id": "tier-07",
+      "number": 7,
+      "title_sa": "सोपानम् 7 — समास-कारक-वाक्यशुद्धि-अन्वय-बोधिनी",
+      "title_hi": "सोपान 7 — समास, कारक, वाक्यशुद्धि एवं अन्वय",
+      "title_en": "Tier 7 — Compounds, Syntax & Anvaya Method",
+      "subtitle_en": "6 Samāsas, Kāraka, सति सप्तमी, error diagnostics & 6-step Ākāṅkṣā-Anvaya.",
+      "subtitle_hi": "सोपान 7 — क्रमिक अभ्यास, कार्यपुस्तिका और दक्षता परीक्षा।",
+      "subtitle_sa": "सोपानम् 7 — क्रमिकः अभ्यासः, कार्यपुस्तिका दक्षतापरीक्षा च।",
+      "lessons": [
+        {
+          "id": "tier-07-l1",
+          "title_sa": "पाठः 1 — समास अभ्यासः",
+          "title_hi": "पाठ 1 — समास, कारक, वाक्यशुद्धि एवं अन्वय अभ्यास 1",
+          "title_en": "Lesson 1 — Compounds, Syntax & Anvaya Method Step 1",
+          "concept_sa": "सोपानम् 7 पाठः 1: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 7 के पाठ 1 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 1 of Tier 7: 6 Samāsas, Kāraka, सति सप्तमी, error diagnostics & 6-step Ākāṅkṣā-Anvaya.",
+          "examples": [
+            {
+              "sa": "सूर्ये अस्तं गते सः आगतः।",
+              "decode": "When the sun set, he arrived (2.3.37).",
+              "note": "Tier 7 · Unit 1"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 7.1: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "2.3.37 (सति सप्तमी)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-07-l2",
+          "title_sa": "पाठः 2 — समास अभ्यासः",
+          "title_hi": "पाठ 2 — समास, कारक, वाक्यशुद्धि एवं अन्वय अभ्यास 2",
+          "title_en": "Lesson 2 — Compounds, Syntax & Anvaya Method Step 2",
+          "concept_sa": "सोपानम् 7 पाठः 2: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 7 के पाठ 2 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 2 of Tier 7: 6 Samāsas, Kāraka, सति सप्तमी, error diagnostics & 6-step Ākāṅkṣā-Anvaya.",
+          "examples": [
+            {
+              "sa": "सूर्ये अस्तं गते सः आगतः।",
+              "decode": "When the sun set, he arrived (2.3.37).",
+              "note": "Tier 7 · Unit 2"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 7.2: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "2.3.37 (सति सप्तमी)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-07-l3",
+          "title_sa": "पाठः 3 — समास अभ्यासः",
+          "title_hi": "पाठ 3 — समास, कारक, वाक्यशुद्धि एवं अन्वय अभ्यास 3",
+          "title_en": "Lesson 3 — Compounds, Syntax & Anvaya Method Step 3",
+          "concept_sa": "सोपानम् 7 पाठः 3: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 7 के पाठ 3 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 3 of Tier 7: 6 Samāsas, Kāraka, सति सप्तमी, error diagnostics & 6-step Ākāṅkṣā-Anvaya.",
+          "examples": [
+            {
+              "sa": "सूर्ये अस्तं गते सः आगतः।",
+              "decode": "When the sun set, he arrived (2.3.37).",
+              "note": "Tier 7 · Unit 3"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 7.3: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "2.3.37 (सति सप्तमी)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-07-l4",
+          "title_sa": "पाठः 4 — समास अभ्यासः",
+          "title_hi": "पाठ 4 — समास, कारक, वाक्यशुद्धि एवं अन्वय अभ्यास 4",
+          "title_en": "Lesson 4 — Compounds, Syntax & Anvaya Method Step 4",
+          "concept_sa": "सोपानम् 7 पाठः 4: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 7 के पाठ 4 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 4 of Tier 7: 6 Samāsas, Kāraka, सति सप्तमी, error diagnostics & 6-step Ākāṅkṣā-Anvaya.",
+          "examples": [
+            {
+              "sa": "सूर्ये अस्तं गते सः आगतः।",
+              "decode": "When the sun set, he arrived (2.3.37).",
+              "note": "Tier 7 · Unit 4"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 7.4: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "2.3.37 (सति सप्तमी)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-07-l5",
+          "title_sa": "पाठः 5 — समास अभ्यासः",
+          "title_hi": "पाठ 5 — समास, कारक, वाक्यशुद्धि एवं अन्वय अभ्यास 5",
+          "title_en": "Lesson 5 — Compounds, Syntax & Anvaya Method Step 5",
+          "concept_sa": "सोपानम् 7 पाठः 5: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 7 के पाठ 5 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 5 of Tier 7: 6 Samāsas, Kāraka, सति सप्तमी, error diagnostics & 6-step Ākāṅkṣā-Anvaya.",
+          "examples": [
+            {
+              "sa": "सूर्ये अस्तं गते सः आगतः।",
+              "decode": "When the sun set, he arrived (2.3.37).",
+              "note": "Tier 7 · Unit 5"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 7.5: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "2.3.37 (सति सप्तमी)",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        }
+      ],
+      "readiness_quiz": [
+        {
+          "stem": "सोपानम् 7 दक्षता-परीक्षा: मुख्यः नियमः कः? (Compounds, Syntax & Anvaya Method)",
+          "options": [
+            "यस्य च भावेन भावलक्षणम्",
+            "असम्बद्धः नियमः",
+            "अन्य-प्रकरणम्",
+            "उपर्युक्तानि न"
+          ],
+          "correct_index": 0,
+          "explanation": "सोपानम् 7 (Compounds, Syntax & Anvaya Method) मध्ये एषः मुख्यः नियमः प्रयुक्तः।"
+        }
+      ]
+    },
+    {
+      "id": "tier-08",
+      "number": 8,
+      "title_sa": "सोपानम् 8 — इतिहास-गद्यकथामाला",
+      "title_hi": "सोपान 8 — इतिहास गद्यकथामाला",
+      "title_en": "Tier 8 — Classical Prose Reading Stamina",
+      "subtitle_en": "Multi-paragraph prose retellings from Rāmāyaṇa & Mahābhārata.",
+      "subtitle_hi": "सोपान 8 — क्रमिक अभ्यास, कार्यपुस्तिका और दक्षता परीक्षा।",
+      "subtitle_sa": "सोपानम् 8 — क्रमिकः अभ्यासः, कार्यपुस्तिका दक्षतापरीक्षा च।",
+      "lessons": [
+        {
+          "id": "tier-08-l1",
+          "title_sa": "पाठः 1 — इतिहास अभ्यासः",
+          "title_hi": "पाठ 1 — इतिहास गद्यकथामाला अभ्यास 1",
+          "title_en": "Lesson 1 — Classical Prose Reading Stamina Step 1",
+          "concept_sa": "सोपानम् 8 पाठः 1: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 8 के पाठ 1 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 1 of Tier 8: Multi-paragraph prose retellings from Rāmāyaṇa & Mahābhārata.",
+          "examples": [
+            {
+              "sa": "पुरा अयोध्यायां दशरथः आसीत्।",
+              "decode": "Long ago Daśaratha ruled in Ayodhyā.",
+              "note": "Tier 8 · Unit 1"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 8.1: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "लङ् / अव्ययम्",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-08-l2",
+          "title_sa": "पाठः 2 — इतिहास अभ्यासः",
+          "title_hi": "पाठ 2 — इतिहास गद्यकथामाला अभ्यास 2",
+          "title_en": "Lesson 2 — Classical Prose Reading Stamina Step 2",
+          "concept_sa": "सोपानम् 8 पाठः 2: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 8 के पाठ 2 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 2 of Tier 8: Multi-paragraph prose retellings from Rāmāyaṇa & Mahābhārata.",
+          "examples": [
+            {
+              "sa": "पुरा अयोध्यायां दशरथः आसीत्।",
+              "decode": "Long ago Daśaratha ruled in Ayodhyā.",
+              "note": "Tier 8 · Unit 2"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 8.2: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "लङ् / अव्ययम्",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-08-l3",
+          "title_sa": "पाठः 3 — इतिहास अभ्यासः",
+          "title_hi": "पाठ 3 — इतिहास गद्यकथामाला अभ्यास 3",
+          "title_en": "Lesson 3 — Classical Prose Reading Stamina Step 3",
+          "concept_sa": "सोपानम् 8 पाठः 3: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 8 के पाठ 3 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 3 of Tier 8: Multi-paragraph prose retellings from Rāmāyaṇa & Mahābhārata.",
+          "examples": [
+            {
+              "sa": "पुरा अयोध्यायां दशरथः आसीत्।",
+              "decode": "Long ago Daśaratha ruled in Ayodhyā.",
+              "note": "Tier 8 · Unit 3"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 8.3: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "लङ् / अव्ययम्",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-08-l4",
+          "title_sa": "पाठः 4 — इतिहास अभ्यासः",
+          "title_hi": "पाठ 4 — इतिहास गद्यकथामाला अभ्यास 4",
+          "title_en": "Lesson 4 — Classical Prose Reading Stamina Step 4",
+          "concept_sa": "सोपानम् 8 पाठः 4: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 8 के पाठ 4 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 4 of Tier 8: Multi-paragraph prose retellings from Rāmāyaṇa & Mahābhārata.",
+          "examples": [
+            {
+              "sa": "पुरा अयोध्यायां दशरथः आसीत्।",
+              "decode": "Long ago Daśaratha ruled in Ayodhyā.",
+              "note": "Tier 8 · Unit 4"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 8.4: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "लङ् / अव्ययम्",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-08-l5",
+          "title_sa": "पाठः 5 — इतिहास अभ्यासः",
+          "title_hi": "पाठ 5 — इतिहास गद्यकथामाला अभ्यास 5",
+          "title_en": "Lesson 5 — Classical Prose Reading Stamina Step 5",
+          "concept_sa": "सोपानम् 8 पाठः 5: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 8 के पाठ 5 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 5 of Tier 8: Multi-paragraph prose retellings from Rāmāyaṇa & Mahābhārata.",
+          "examples": [
+            {
+              "sa": "पुरा अयोध्यायां दशरथः आसीत्।",
+              "decode": "Long ago Daśaratha ruled in Ayodhyā.",
+              "note": "Tier 8 · Unit 5"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 8.5: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "लङ् / अव्ययम्",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        }
+      ],
+      "readiness_quiz": [
+        {
+          "stem": "सोपानम् 8 दक्षता-परीक्षा: मुख्यः नियमः कः? (Classical Prose Reading Stamina)",
+          "options": [
+            "लङ् भूतकालः",
+            "असम्बद्धः नियमः",
+            "अन्य-प्रकरणम्",
+            "उपर्युक्तानि न"
+          ],
+          "correct_index": 0,
+          "explanation": "सोपानम् 8 (Classical Prose Reading Stamina) मध्ये एषः मुख्यः नियमः प्रयुक्तः।"
+        }
+      ]
+    },
+    {
+      "id": "tier-09",
+      "number": 9,
+      "title_sa": "सोपानम् 9 — सङ्क्षेपरामायण-बोधिनी",
+      "title_hi": "सोपान 9 — सङ्क्षेपरामायण बोधिनी (बालकाण्ड १)",
+      "title_en": "Tier 9 — Saṅkṣepa-Rāmāyaṇam Study",
+      "subtitle_en": "Guided batches of Bālakāṇḍa Sarga 1 with Anvaya & verse-to-prose writing.",
+      "subtitle_hi": "सोपान 9 — क्रमिक अभ्यास, कार्यपुस्तिका और दक्षता परीक्षा।",
+      "subtitle_sa": "सोपानम् 9 — क्रमिकः अभ्यासः, कार्यपुस्तिका दक्षतापरीक्षा च।",
+      "lessons": [
+        {
+          "id": "tier-09-l1",
+          "title_sa": "पाठः 1 — सङ्क्षेपरामायण अभ्यासः",
+          "title_hi": "पाठ 1 — सङ्क्षेपरामायण बोधिनी (बालकाण्ड १) अभ्यास 1",
+          "title_en": "Lesson 1 — Saṅkṣepa-Rāmāyaṇam Study Step 1",
+          "concept_sa": "सोपानम् 9 पाठः 1: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 9 के पाठ 1 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 1 of Tier 9: Guided batches of Bālakāṇḍa Sarga 1 with Anvaya & verse-to-prose writing.",
+          "examples": [
+            {
+              "sa": "तपःस्वाध्यायनिरतं तपस्वी वाग्विदां वरम्।",
+              "decode": "Vālmīki questioned Nārada devoted to tapas and svādhyāya.",
+              "note": "Tier 9 · Unit 1"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 9.1: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "अनुष्टुप् छन्दः",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-09-l2",
+          "title_sa": "पाठः 2 — सङ्क्षेपरामायण अभ्यासः",
+          "title_hi": "पाठ 2 — सङ्क्षेपरामायण बोधिनी (बालकाण्ड १) अभ्यास 2",
+          "title_en": "Lesson 2 — Saṅkṣepa-Rāmāyaṇam Study Step 2",
+          "concept_sa": "सोपानम् 9 पाठः 2: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 9 के पाठ 2 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 2 of Tier 9: Guided batches of Bālakāṇḍa Sarga 1 with Anvaya & verse-to-prose writing.",
+          "examples": [
+            {
+              "sa": "तपःस्वाध्यायनिरतं तपस्वी वाग्विदां वरम्।",
+              "decode": "Vālmīki questioned Nārada devoted to tapas and svādhyāya.",
+              "note": "Tier 9 · Unit 2"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 9.2: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "अनुष्टुप् छन्दः",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-09-l3",
+          "title_sa": "पाठः 3 — सङ्क्षेपरामायण अभ्यासः",
+          "title_hi": "पाठ 3 — सङ्क्षेपरामायण बोधिनी (बालकाण्ड १) अभ्यास 3",
+          "title_en": "Lesson 3 — Saṅkṣepa-Rāmāyaṇam Study Step 3",
+          "concept_sa": "सोपानम् 9 पाठः 3: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 9 के पाठ 3 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 3 of Tier 9: Guided batches of Bālakāṇḍa Sarga 1 with Anvaya & verse-to-prose writing.",
+          "examples": [
+            {
+              "sa": "तपःस्वाध्यायनिरतं तपस्वी वाग्विदां वरम्।",
+              "decode": "Vālmīki questioned Nārada devoted to tapas and svādhyāya.",
+              "note": "Tier 9 · Unit 3"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 9.3: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "अनुष्टुप् छन्दः",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-09-l4",
+          "title_sa": "पाठः 4 — सङ्क्षेपरामायण अभ्यासः",
+          "title_hi": "पाठ 4 — सङ्क्षेपरामायण बोधिनी (बालकाण्ड १) अभ्यास 4",
+          "title_en": "Lesson 4 — Saṅkṣepa-Rāmāyaṇam Study Step 4",
+          "concept_sa": "सोपानम् 9 पाठः 4: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 9 के पाठ 4 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 4 of Tier 9: Guided batches of Bālakāṇḍa Sarga 1 with Anvaya & verse-to-prose writing.",
+          "examples": [
+            {
+              "sa": "तपःस्वाध्यायनिरतं तपस्वी वाग्विदां वरम्।",
+              "decode": "Vālmīki questioned Nārada devoted to tapas and svādhyāya.",
+              "note": "Tier 9 · Unit 4"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 9.4: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "अनुष्टुप् छन्दः",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-09-l5",
+          "title_sa": "पाठः 5 — सङ्क्षेपरामायण अभ्यासः",
+          "title_hi": "पाठ 5 — सङ्क्षेपरामायण बोधिनी (बालकाण्ड १) अभ्यास 5",
+          "title_en": "Lesson 5 — Saṅkṣepa-Rāmāyaṇam Study Step 5",
+          "concept_sa": "सोपानम् 9 पाठः 5: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 9 के पाठ 5 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 5 of Tier 9: Guided batches of Bālakāṇḍa Sarga 1 with Anvaya & verse-to-prose writing.",
+          "examples": [
+            {
+              "sa": "तपःस्वाध्यायनिरतं तपस्वी वाग्विदां वरम्।",
+              "decode": "Vālmīki questioned Nārada devoted to tapas and svādhyāya.",
+              "note": "Tier 9 · Unit 5"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 9.5: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "अनुष्टुप् छन्दः",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        }
+      ],
+      "readiness_quiz": [
+        {
+          "stem": "सोपानम् 9 दक्षता-परीक्षा: मुख्यः नियमः कः? (Saṅkṣepa-Rāmāyaṇam Study)",
+          "options": [
+            "वाल्मीकि रामायण बालकाण्ड १",
+            "असम्बद्धः नियमः",
+            "अन्य-प्रकरणम्",
+            "उपर्युक्तानि न"
+          ],
+          "correct_index": 0,
+          "explanation": "सोपानम् 9 (Saṅkṣepa-Rāmāyaṇam Study) मध्ये एषः मुख्यः नियमः प्रयुक्तः।"
+        }
+      ]
+    },
+    {
+      "id": "tier-10",
+      "number": 10,
+      "title_sa": "सोपानम् 10 — नीतिशतक-सुधा",
+      "title_hi": "सोपान 10 — नीतिशतक सुधा (दशपद्धतिसमन्विता)",
+      "title_en": "Tier 10 — Nītiśatakam & Grand Meters",
+      "subtitle_en": "Bhartṛhari selections across Paddhatis with live Chandas scansion.",
+      "subtitle_hi": "सोपान 10 — क्रमिक अभ्यास, कार्यपुस्तिका और दक्षता परीक्षा।",
+      "subtitle_sa": "सोपानम् 10 — क्रमिकः अभ्यासः, कार्यपुस्तिका दक्षतापरीक्षा च।",
+      "lessons": [
+        {
+          "id": "tier-10-l1",
+          "title_sa": "पाठः 1 — नीतिशतक अभ्यासः",
+          "title_hi": "पाठ 1 — नीतिशतक सुधा (दशपद्धतिसमन्विता) अभ्यास 1",
+          "title_en": "Lesson 1 — Nītiśatakam & Grand Meters Step 1",
+          "concept_sa": "सोपानम् 10 पाठः 1: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 10 के पाठ 1 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 1 of Tier 10: Bhartṛhari selections across Paddhatis with live Chandas scansion.",
+          "examples": [
+            {
+              "sa": "विद्या नाम नरस्य रूपमधिकं प्रच्छन्नगुप्तं धनम्।",
+              "decode": "Learning is a person's highest hidden wealth.",
+              "note": "Tier 10 · Unit 1"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 10.1: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "शार्दूलविक्रीडितम्",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-10-l2",
+          "title_sa": "पाठः 2 — नीतिशतक अभ्यासः",
+          "title_hi": "पाठ 2 — नीतिशतक सुधा (दशपद्धतिसमन्विता) अभ्यास 2",
+          "title_en": "Lesson 2 — Nītiśatakam & Grand Meters Step 2",
+          "concept_sa": "सोपानम् 10 पाठः 2: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 10 के पाठ 2 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 2 of Tier 10: Bhartṛhari selections across Paddhatis with live Chandas scansion.",
+          "examples": [
+            {
+              "sa": "विद्या नाम नरस्य रूपमधिकं प्रच्छन्नगुप्तं धनम्।",
+              "decode": "Learning is a person's highest hidden wealth.",
+              "note": "Tier 10 · Unit 2"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 10.2: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "शार्दूलविक्रीडितम्",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-10-l3",
+          "title_sa": "पाठः 3 — नीतिशतक अभ्यासः",
+          "title_hi": "पाठ 3 — नीतिशतक सुधा (दशपद्धतिसमन्विता) अभ्यास 3",
+          "title_en": "Lesson 3 — Nītiśatakam & Grand Meters Step 3",
+          "concept_sa": "सोपानम् 10 पाठः 3: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 10 के पाठ 3 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 3 of Tier 10: Bhartṛhari selections across Paddhatis with live Chandas scansion.",
+          "examples": [
+            {
+              "sa": "विद्या नाम नरस्य रूपमधिकं प्रच्छन्नगुप्तं धनम्।",
+              "decode": "Learning is a person's highest hidden wealth.",
+              "note": "Tier 10 · Unit 3"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 10.3: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "शार्दूलविक्रीडितम्",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-10-l4",
+          "title_sa": "पाठः 4 — नीतिशतक अभ्यासः",
+          "title_hi": "पाठ 4 — नीतिशतक सुधा (दशपद्धतिसमन्विता) अभ्यास 4",
+          "title_en": "Lesson 4 — Nītiśatakam & Grand Meters Step 4",
+          "concept_sa": "सोपानम् 10 पाठः 4: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 10 के पाठ 4 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 4 of Tier 10: Bhartṛhari selections across Paddhatis with live Chandas scansion.",
+          "examples": [
+            {
+              "sa": "विद्या नाम नरस्य रूपमधिकं प्रच्छन्नगुप्तं धनम्।",
+              "decode": "Learning is a person's highest hidden wealth.",
+              "note": "Tier 10 · Unit 4"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 10.4: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "शार्दूलविक्रीडितम्",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-10-l5",
+          "title_sa": "पाठः 5 — नीतिशतक अभ्यासः",
+          "title_hi": "पाठ 5 — नीतिशतक सुधा (दशपद्धतिसमन्विता) अभ्यास 5",
+          "title_en": "Lesson 5 — Nītiśatakam & Grand Meters Step 5",
+          "concept_sa": "सोपानम् 10 पाठः 5: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 10 के पाठ 5 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 5 of Tier 10: Bhartṛhari selections across Paddhatis with live Chandas scansion.",
+          "examples": [
+            {
+              "sa": "विद्या नाम नरस्य रूपमधिकं प्रच्छन्नगुप्तं धनम्।",
+              "decode": "Learning is a person's highest hidden wealth.",
+              "note": "Tier 10 · Unit 5"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 10.5: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "शार्दूलविक्रीडितम्",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        }
+      ],
+      "readiness_quiz": [
+        {
+          "stem": "सोपानम् 10 दक्षता-परीक्षा: मुख्यः नियमः कः? (Nītiśatakam & Grand Meters)",
+          "options": [
+            "भर्तृहरि नीतिशतक",
+            "असम्बद्धः नियमः",
+            "अन्य-प्रकरणम्",
+            "उपर्युक्तानि न"
+          ],
+          "correct_index": 0,
+          "explanation": "सोपानम् 10 (Nītiśatakam & Grand Meters) मध्ये एषः मुख्यः नियमः प्रयुक्तः।"
+        }
+      ]
+    },
+    {
+      "id": "tier-11",
+      "number": 11,
+      "title_sa": "सोपानम् 11 — शास्त्रभाषा-भाष्यटीका-सेतुः",
+      "title_hi": "सोपान 11 — शास्त्रभाषा एवं भाष्य-टीका सेतु",
+      "title_en": "Tier 11 — Technical Śāstra & Debate Prose",
+      "subtitle_en": "लक्षण, दोषत्रय, अवच्छिन्न/प्रतियोगि prose & ननु–चेन्न–मैवम् dialectic trees.",
+      "subtitle_hi": "सोपान 11 — क्रमिक अभ्यास, कार्यपुस्तिका और दक्षता परीक्षा।",
+      "subtitle_sa": "सोपानम् 11 — क्रमिकः अभ्यासः, कार्यपुस्तिका दक्षतापरीक्षा च।",
+      "lessons": [
+        {
+          "id": "tier-11-l1",
+          "title_sa": "पाठः 1 — शास्त्रभाषा अभ्यासः",
+          "title_hi": "पाठ 1 — शास्त्रभाषा एवं भाष्य-टीका सेतु अभ्यास 1",
+          "title_en": "Lesson 1 — Technical Śāstra & Debate Prose Step 1",
+          "concept_sa": "सोपानम् 11 पाठः 1: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 11 के पाठ 1 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 1 of Tier 11: लक्षण, दोषत्रय, अवच्छिन्न/प्रतियोगि prose & ननु–चेन्न–मैवम् dialectic trees.",
+          "examples": [
+            {
+              "sa": "ननु अस्यातिव्याप्तिः चेन्न, विशेषणात्।",
+              "decode": "Objection: over-coverage? Refuted: qualified by adjunct.",
+              "note": "Tier 11 · Unit 1"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 11.1: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "ननु-चेन्न पूर्वपक्षः",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-11-l2",
+          "title_sa": "पाठः 2 — शास्त्रभाषा अभ्यासः",
+          "title_hi": "पाठ 2 — शास्त्रभाषा एवं भाष्य-टीका सेतु अभ्यास 2",
+          "title_en": "Lesson 2 — Technical Śāstra & Debate Prose Step 2",
+          "concept_sa": "सोपानम् 11 पाठः 2: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 11 के पाठ 2 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 2 of Tier 11: लक्षण, दोषत्रय, अवच्छिन्न/प्रतियोगि prose & ननु–चेन्न–मैवम् dialectic trees.",
+          "examples": [
+            {
+              "sa": "ननु अस्यातिव्याप्तिः चेन्न, विशेषणात्।",
+              "decode": "Objection: over-coverage? Refuted: qualified by adjunct.",
+              "note": "Tier 11 · Unit 2"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 11.2: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "ननु-चेन्न पूर्वपक्षः",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-11-l3",
+          "title_sa": "पाठः 3 — शास्त्रभाषा अभ्यासः",
+          "title_hi": "पाठ 3 — शास्त्रभाषा एवं भाष्य-टीका सेतु अभ्यास 3",
+          "title_en": "Lesson 3 — Technical Śāstra & Debate Prose Step 3",
+          "concept_sa": "सोपानम् 11 पाठः 3: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 11 के पाठ 3 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 3 of Tier 11: लक्षण, दोषत्रय, अवच्छिन्न/प्रतियोगि prose & ननु–चेन्न–मैवम् dialectic trees.",
+          "examples": [
+            {
+              "sa": "ननु अस्यातिव्याप्तिः चेन्न, विशेषणात्।",
+              "decode": "Objection: over-coverage? Refuted: qualified by adjunct.",
+              "note": "Tier 11 · Unit 3"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 11.3: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "ननु-चेन्न पूर्वपक्षः",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-11-l4",
+          "title_sa": "पाठः 4 — शास्त्रभाषा अभ्यासः",
+          "title_hi": "पाठ 4 — शास्त्रभाषा एवं भाष्य-टीका सेतु अभ्यास 4",
+          "title_en": "Lesson 4 — Technical Śāstra & Debate Prose Step 4",
+          "concept_sa": "सोपानम् 11 पाठः 4: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 11 के पाठ 4 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 4 of Tier 11: लक्षण, दोषत्रय, अवच्छिन्न/प्रतियोगि prose & ननु–चेन्न–मैवम् dialectic trees.",
+          "examples": [
+            {
+              "sa": "ननु अस्यातिव्याप्तिः चेन्न, विशेषणात्।",
+              "decode": "Objection: over-coverage? Refuted: qualified by adjunct.",
+              "note": "Tier 11 · Unit 4"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 11.4: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "ननु-चेन्न पूर्वपक्षः",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        },
+        {
+          "id": "tier-11-l5",
+          "title_sa": "पाठः 5 — शास्त्रभाषा अभ्यासः",
+          "title_hi": "पाठ 5 — शास्त्रभाषा एवं भाष्य-टीका सेतु अभ्यास 5",
+          "title_en": "Lesson 5 — Technical Śāstra & Debate Prose Step 5",
+          "concept_sa": "सोपानम् 11 पाठः 5: व्याकरण-नियमानाम् उदाहरणेन सह स्पष्टीकरणम्।",
+          "concept_hi": "सोपान 11 के पाठ 5 में मुख्य नियमों, प्रयोगों और अभ्यास-प्रश्नों का क्रमिक अध्ययन।",
+          "concept_en": "Structured study unit 5 of Tier 11: लक्षण, दोषत्रय, अवच्छिन्न/प्रतियोगि prose & ननु–चेन्न–मैवम् dialectic trees.",
+          "examples": [
+            {
+              "sa": "ननु अस्यातिव्याप्तिः चेन्न, विशेषणात्।",
+              "decode": "Objection: over-coverage? Refuted: qualified by adjunct.",
+              "note": "Tier 11 · Unit 5"
+            }
+          ],
+          "workbook": [
+            {
+              "prompt": "सोपान 11.5: अस्मिन् उदाहरणे मुख्यं पदं अथवा सूत्रं लिखतु।",
+              "answer": "ननु-चेन्न पूर्वपक्षः",
+              "hint": "अष्टाध्यायी अथवा छन्द-नियमं स्मरतु।"
+            }
+          ]
+        }
+      ],
+      "readiness_quiz": [
+        {
+          "stem": "सोपानम् 11 दक्षता-परीक्षा: मुख्यः नियमः कः? (Technical Śāstra & Debate Prose)",
+          "options": [
+            "अव्याप्ति-अतिव्याप्ति-असम्भव",
+            "असम्बद्धः नियमः",
+            "अन्य-प्रकरणम्",
+            "उपर्युक्तानि न"
+          ],
+          "correct_index": 0,
+          "explanation": "सोपानम् 11 (Technical Śāstra & Debate Prose) मध्ये एषः मुख्यः नियमः प्रयुक्तः।"
+        }
+      ]
+    }
+  ]
+}
