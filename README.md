@@ -71,7 +71,11 @@ python3 shriradhakrishna-pratispardha/scripts/validate_packs.py
 ---
 
 <div align="center">
-  <img src="./public/assets/org/shriradhakrishnasharnam-informatics-logo.svg" alt="Shriradhakrishnasharnam Informatics" width="56" height="56" />
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shriradhakrishnasharnam-informatics/.github/main/assets/shriradhakrishnasharnam-informatics-logo-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shriradhakrishnasharnam-informatics/.github/main/assets/shriradhakrishnasharnam-informatics-logo-light.svg" />
+  <img alt="Shriradhakrishnasharnam Informatics" src="https://raw.githubusercontent.com/shriradhakrishnasharnam-informatics/.github/main/assets/shriradhakrishnasharnam-informatics-logo-light.svg" width="120" />
+</picture>
   <p>
     <strong>An Initiative of Shriradhakrishnasharnam Informatics</strong><br />
     © 2026 Shriradhakrishnasharnam Informatics · Founder: B. R. Shriradhakrishnasharnam<br />
