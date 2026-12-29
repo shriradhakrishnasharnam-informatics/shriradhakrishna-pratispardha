@@ -1,6 +1,6 @@
 /*
  * Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem
- * Copyright (C) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics
+ * Copyright (C) 2026 Shriradhakrishnasharnam Informatics
  *
  * SPDX-License-Identifier: AGPL-3.0-or-later
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
@@ -62,7 +62,7 @@ window.SRK_I18N = {
 
   strings: {
     en: {
-      appTitle: 'Shri Pratispardha',
+      appTitle: 'Shriradhakrishna Pratispardha',
       appSub: 'Offline-First Exam Preparation & Aspirant Utility',
       skipToMain: 'Skip to main content',
       offlineReady: 'Offline Ready',
@@ -300,7 +300,7 @@ window.SRK_I18N = {
       importBackupBtn: 'Import Full JSON Backup',
       backupExported: 'Full JSON backup downloaded.',
       backupImported: 'Backup restored successfully. Reloading workspace...',
-      backupInvalid: 'Invalid backup file. Please select a valid Shri Pratispardha backup JSON.',
+      backupInvalid: 'Invalid backup file. Please select a valid Shriradhakrishna Pratispardha backup JSON.',
       clearHistoryBtn: 'Reset Practice History',
       confirmClearHistory: 'Clear test history and mistake bank? Custom packs, notes, and countdowns will be kept.',
 
@@ -418,7 +418,7 @@ window.SRK_I18N = {
     },
 
     hi: {
-      appTitle: 'श्री प्रतिस्पर्धा',
+      appTitle: 'श्रीराधाकृष्ण प्रतिस्पर्धा',
       appSub: 'ऑफ़लाइन प्रतियोगी परीक्षा तैयारी एवं अभ्यर्थी उपयोगिता',
       skipToMain: 'मुख्य सामग्री पर जाएँ',
       offlineReady: 'ऑफ़लाइन तैयार',
@@ -656,7 +656,7 @@ window.SRK_I18N = {
       importBackupBtn: 'पूर्ण JSON बैकअप आयात करें',
       backupExported: 'पूर्ण JSON बैकअप डाउनलोड हो गया।',
       backupImported: 'बैकअप सफलतापूर्वक पुनर्स्थापित हुआ। पृष्ठ अद्यतन हो रहा है...',
-      backupInvalid: 'अमान्य बैकअप फ़ाइल। कृपया सही श्री प्रतिस्पर्धा बैकअप JSON चुनें।',
+      backupInvalid: 'अमान्य बैकअप फ़ाइल। कृपया सही श्रीराधाकृष्ण प्रतिस्पर्धा बैकअप JSON चुनें।',
       clearHistoryBtn: 'अभ्यास इतिहास रीसेट करें',
       confirmClearHistory: 'क्या टेस्ट इतिहास और त्रुटि बैंक साफ़ करें? कस्टम पैक, नोट्स और राडार सुरक्षित रहेंगे।',
 
@@ -774,7 +774,7 @@ window.SRK_I18N = {
     },
 
     sa: {
-      appTitle: 'श्री प्रतिस्पर्धा',
+      appTitle: 'श्रीराधाकृष्ण प्रतिस्पर्धा',
       appSub: 'संपर्कविहीनं प्रतियोगि-परीक्षा-सज्जता-उपकरणम्',
       skipToMain: 'मुख्यविषयं प्रति गच्छतु',
       offlineReady: 'संपर्कविहीनता सिद्धा',
@@ -1012,7 +1012,7 @@ window.SRK_I18N = {
       importBackupBtn: 'पूर्णं JSON संरक्षणम् आनयतु',
       backupExported: 'पूर्णं JSON संरक्षणम् अवातरितम्।',
       backupImported: 'संरक्षणं सफलतापूर्वकं प्रत्यानीतम्। पृष्ठम् अद्यतनीक्रियते...',
-      backupInvalid: 'अमान्या संरक्षण-संचिका। कृपया शुद्धा श्री प्रतिस्पर्धा JSON संचिका चिह्नुताम्।',
+      backupInvalid: 'अमान्या संरक्षण-संचिका। कृपया शुद्धा श्रीराधाकृष्ण प्रतिस्पर्धा JSON संचिका चिह्नुताम्।',
       clearHistoryBtn: 'अभ्यासेतिहासं पुनःस्थापयतु',
       confirmClearHistory: 'किम् परीक्षेतिहासं त्रुटिकोशं च मार्जयितुम् इच्छति? कोशाः टिप्पण्यश्च सुरक्षिताः भविष्यन्ति।',
 

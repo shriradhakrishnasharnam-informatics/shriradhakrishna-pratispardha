@@ -1,6 +1,6 @@
 # SHRIRADHAKRISHNASHARNAM INFORMATICS — LEGAL, TRADEMARK, AND LICENSING NOTICE
 
-**Copyright (c) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics. All rights reserved.**
+**Copyright (c) 2026 Shriradhakrishnasharnam Informatics. All rights reserved.**
 
 ---
 
@@ -22,10 +22,10 @@ Organizations or individuals wishing to use, embed, or distribute this software 
 
 Pursuant to **Section 7(e)** of the GNU Affero General Public License v3.0, this license grants rights solely to the source code and declines to grant any rights under trademark law for the trade names, trademarks, service marks, or visual brand assets of Shriradhakrishnasharnam Informatics.
 
-The following names, titles, and assets remain the exclusive property of **B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics**:
+The following names, titles, and assets remain the exclusive property of **Shriradhakrishnasharnam Informatics**:
 
 - **"Shriradhakrishnasharnam Informatics"** and its trilingual initiative taglines
-- All **"Shri"** ecosystem product names: **"Shri Panchangam"**, **"Shri Pratispardha"**, **"Shri Karyalaya"**, **"Shri Vittam"**, **"Shri Aarogyam"**, **"Shri Anveshaka"**, **"Shri Sarvam"**, and all future "Shri" ecosystem product names
+- All **"Shri"** ecosystem product names: **"Shriradhakrishna Panchangam"**, **"Shriradhakrishna Pratispardha"**, **"Shriradhakrishna Karyalaya"**, **"Shriradhakrishna Vittam"**, **"Shriradhakrishna Aarogyam"**, **"Shriradhakrishna Anveshaka"**, **"Shriradhakrishna Sarvam"**, and all future "Shri" ecosystem product names
 - The Devanagari **"श्री"** emblem, saffron-vermilion rounded badge favicon (`favicon.svg`), and associated iconography
 
 Third-party forks, modified builds, or independent network deployments must remove these brand assets and use distinct naming so as not to imply official affiliation, sponsorship, or endorsement by Shriradhakrishnasharnam Informatics.

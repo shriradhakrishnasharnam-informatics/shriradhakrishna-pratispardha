@@ -1,20 +1,16 @@
-<p align="center">
-  <img src="assets/icons/shriradhakrishnasharnam-informatics-logo.svg" width="180" alt="Shriradhakrishnasharnam Informatics" />
-</p>
-
-# Shri Pratispardha | श्री प्रतिस्पर्धा
+# Shriradhakrishna Pratispardha | श्रीराधाकृष्ण प्रतिस्पर्धा
 
 **100% Offline-First, Trilingual All-India Competitive Examination Preparation & Scholarly Aspirants Hub (PWA)**
 
-- **Live Application:** <https://shriradhakrishnasharnam-informatics.github.io/shri-pratispardha/>
-- **Source Code:** <https://github.com/Shriradhakrishnasharnam-Informatics/shri-pratispardha>
+- **Live Application:** <https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-pratispardha/>
+- **Source Code:** <https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-pratispardha>
 - **License:** [GNU AGPLv3 (or later)](./LICENSE) — see [`NOTICE.md`](./NOTICE.md) and [`CLA.md`](https://github.com/Shriradhakrishnasharnam-Informatics/.github/blob/main/CLA.md)
 
 ---
 
 ## Overview
 
-**Shri Pratispardha** is an open-source, 100% offline-first Progressive Web App (PWA) designed for Indian competitive examination aspirants. It runs completely client-side with zero ads, zero trackers, zero login walls, and full local persistence in IndexedDB (`SRK_Pratispardha_DB`).
+**Shriradhakrishna Pratispardha** is an open-source, 100% offline-first Progressive Web App (PWA) designed for Indian competitive examination aspirants. It runs completely client-side with zero ads, zero trackers, zero login walls, and full local persistence in IndexedDB (`SRK_Pratispardha_DB`).
 
 Every UI label, tab, exam/subject filter, timer, tooltip, date, weekday, toast, **and every single built-in question, all 4 answer options, and every detailed explanation** supports **three languages** via a 1-tap top-bar switcher:
 - **हिन्दी (`hi`)** — Standard UPSC / UPPSC / BPSC exam-grade Hindi terminology
@@ -49,9 +45,9 @@ Every UI label, tab, exam/subject filter, timer, tooltip, date, weekday, toast, 
 5. **Exam Countdown Radar, Syllabus Checklist & Formula Notes Vault**
    Live days-remaining cards, persistent trilingual topic checkboxes, and a searchable offline mnemonics/formulas vault.
 
-6. **Shri Sarvam Embedded Sync & Full Backup**
-   - Strictly relative paths (`./`) for GitHub Pages subpath compatibility and versioned Service Worker (`shri-pratispardha-v3.0.0`).
-   - Supports `postMessage` language/theme sync when embedded inside **Shri Sarvam** (`#miniapp-stage`).
+6. **Shriradhakrishna Sarvam Embedded Sync & Full Backup**
+   - Strictly relative paths (`./`) for GitHub Pages subpath compatibility and versioned Service Worker (`shriradhakrishna-pratispardha-v3.0.0`).
+   - Supports `postMessage` language/theme sync when embedded inside **Shriradhakrishna Sarvam** (`#miniapp-stage`).
    - 1-tap **Export / Import Full JSON Backup** covering all IndexedDB stores (`questions`, `packs`, `history`, `bookmarks`, `mistakes`, `notes`, `countdowns`, `syllabus`, `savedResources`, `customResources`, `sanskritBooks`, `meta`).
 
 ---
@@ -95,8 +91,8 @@ Legacy single-language packs using `answerIndex` continue to work seamlessly for
 ## Local Development
 
 ```bash
-git clone https://github.com/Shriradhakrishnasharnam-Informatics/shri-pratispardha.git
-cd shri-pratispardha
+git clone https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-pratispardha.git
+cd shriradhakrishna-pratispardha
 python3 -m http.server 8000
 ```
 
@@ -115,4 +111,13 @@ python3 -m http.server 8000
 - A Shriradhakrishnasharnam Informatics Initiative
 - श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम
 - श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः
-- Source Code (GNU AGPLv3): <https://github.com/Shriradhakrishnasharnam-Informatics/shri-pratispardha>
+- Source Code (GNU AGPLv3): <https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-pratispardha>
+
+---
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/shriradhakrishnasharnam-informatics/.github/main/assets/shriradhakrishnasharnam-informatics-logo.svg" width="72" alt="Shriradhakrishnasharnam Informatics" />
+  <p><strong>An Initiative of Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem</strong><br/>
+  <span>श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम • श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः</span><br/>
+  <strong>Jai Shriradhakrishna • जय श्रीराधाकृष्णः</strong></p>
+</div>

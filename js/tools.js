@@ -1,6 +1,6 @@
 /*
  * Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem
- * Copyright (C) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics
+ * Copyright (C) 2026 Shriradhakrishnasharnam Informatics
  *
  * SPDX-License-Identifier: AGPL-3.0-or-later
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
@@ -426,13 +426,13 @@ window.SRK_TOOLS = (() => {
     });
 
     document.getElementById('downloadSampleBtn').addEventListener('click', () => {
-      downloadJson(window.SRK_SAMPLE_PACK, 'shri-pratispardha-sample-pack.json');
+      downloadJson(window.SRK_SAMPLE_PACK, 'shriradhakrishna-pratispardha-sample-pack.json');
     });
 
     // Full JSON Backup Export / Import
     document.getElementById('exportBackupBtn').addEventListener('click', async () => {
       const backup = await window.SRK_DB.exportFullBackup();
-      downloadJson(backup, `shri-pratispardha-backup-${window.SRK_DB.todayKey()}.json`);
+      downloadJson(backup, `shriradhakrishna-pratispardha-backup-${window.SRK_DB.todayKey()}.json`);
       window.SRK_APP.toast(t('backupExported'), 'ok');
     });
 

@@ -1,6 +1,6 @@
 /*
  * Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem
- * Copyright (C) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics
+ * Copyright (C) 2026 Shriradhakrishnasharnam Informatics
  *
  * SPDX-License-Identifier: AGPL-3.0-or-later
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
@@ -321,7 +321,7 @@ window.SRK_DB = (() => {
 
   async function exportFullBackup() {
     return {
-      app: 'Shri Pratispardha',
+      app: 'Shriradhakrishna Pratispardha',
       dbName: DB_NAME,
       schemaVersion: 3,
       exportedAt: new Date().toISOString(),

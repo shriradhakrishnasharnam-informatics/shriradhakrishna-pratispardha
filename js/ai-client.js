@@ -1,6 +1,6 @@
 /*
  * Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem
- * Copyright (C) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics
+ * Copyright (C) 2026 Shriradhakrishnasharnam Informatics
  *
  * SPDX-License-Identifier: AGPL-3.0-or-later
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
@@ -114,7 +114,7 @@ window.SRK_AI = (() => {
       guide: {
         en: [
           'Visit https://platform.openai.com/api-keys and sign in to your OpenAI developer account.',
-          'Click "+ Create new secret key", give it a name (e.g. "Shri Pratispardha"), and copy it.',
+          'Click "+ Create new secret key", give it a name (e.g. "Shriradhakrishna Pratispardha"), and copy it.',
           'Paste the "sk-..." key below. It stays strictly inside your local browser storage.',
           'Recommended economical model: gpt-4o-mini. Click "Save" then "Test Connection".'
         ],
@@ -427,7 +427,7 @@ window.SRK_AI = (() => {
     if (creds.apiKey) headers.Authorization = `Bearer ${creds.apiKey}`;
     if (base.includes('openrouter.ai')) {
       headers['HTTP-Referer'] = window.location.href;
-      headers['X-Title'] = 'Shri Pratispardha';
+      headers['X-Title'] = 'Shriradhakrishna Pratispardha';
     }
     const res = await fetchWithTimeout(`${base}/chat/completions`, {
       method: 'POST',

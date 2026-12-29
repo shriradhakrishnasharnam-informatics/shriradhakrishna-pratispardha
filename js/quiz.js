@@ -1,6 +1,6 @@
 /*
  * Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem
- * Copyright (C) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics
+ * Copyright (C) 2026 Shriradhakrishnasharnam Informatics
  *
  * SPDX-License-Identifier: AGPL-3.0-or-later
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
@@ -737,7 +737,7 @@ window.SRK_QUIZ = (() => {
     ctx.textAlign = 'left';
     ctx.fillStyle = '#FFFFFF';
     ctx.font = 'bold 40px "Noto Serif Devanagari", Georgia, serif';
-    ctx.fillText('Shri Pratispardha | श्री प्रतिस्पर्धा', 162, 92);
+    ctx.fillText('Shriradhakrishna Pratispardha | श्रीराधाकृष्ण प्रतिस्पर्धा', 162, 92);
 
     ctx.font = '21px "Noto Sans Devanagari", system-ui, sans-serif';
     ctx.fillStyle = '#FFF0D1';
@@ -803,11 +803,11 @@ window.SRK_QUIZ = (() => {
 
     ctx.fillStyle = '#880E4F';
     ctx.font = 'bold 24px "Noto Serif Devanagari", Georgia, serif';
-    ctx.fillText('Shri Pratispardha • Shriradhakrishnasharnam Informatics', W / 2, 558);
+    ctx.fillText('Shriradhakrishna Pratispardha • Shriradhakrishnasharnam Informatics', W / 2, 558);
 
     ctx.fillStyle = '#4A3F38';
     ctx.font = '19px ui-monospace, Menlo, monospace';
-    ctx.fillText('https://shriradhakrishnasharnam-informatics.github.io/shri-pratispardha/', W / 2, 592);
+    ctx.fillText('https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-pratispardha/', W / 2, 592);
 
     canvas.toBlob((blob) => {
       if (!blob) return;
@@ -831,7 +831,7 @@ window.SRK_QUIZ = (() => {
     if (!lastScorecardBlob) return;
     const a = document.createElement('a');
     a.href = lastScorecardUrl;
-    a.download = `shri-pratispardha-scorecard-${Date.now()}.png`;
+    a.download = `shriradhakrishna-pratispardha-scorecard-${Date.now()}.png`;
     document.body.appendChild(a);
     a.click();
     a.remove();
@@ -839,12 +839,12 @@ window.SRK_QUIZ = (() => {
 
   async function shareScorecard() {
     if (!lastScorecardBlob) return;
-    const file = new File([lastScorecardBlob], 'shri-pratispardha-scorecard.png', { type: 'image/png' });
+    const file = new File([lastScorecardBlob], 'shriradhakrishna-pratispardha-scorecard.png', { type: 'image/png' });
     if (navigator.canShare && navigator.canShare({ files: [file] })) {
       try {
         await navigator.share({
-          title: 'Shri Pratispardha Scorecard',
-          text: `Shri Pratispardha • Shriradhakrishnasharnam Informatics — https://shriradhakrishnasharnam-informatics.github.io/shri-pratispardha/`,
+          title: 'Shriradhakrishna Pratispardha Scorecard',
+          text: `Shriradhakrishna Pratispardha • Shriradhakrishnasharnam Informatics — https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-pratispardha/`,
           files: [file]
         });
         return;

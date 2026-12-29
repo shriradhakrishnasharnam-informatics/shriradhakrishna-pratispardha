@@ -1,6 +1,6 @@
 /*
  * Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem
- * Copyright (C) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics
+ * Copyright (C) 2026 Shriradhakrishnasharnam Informatics
  *
  * SPDX-License-Identifier: AGPL-3.0-or-later
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
@@ -307,7 +307,7 @@ window.SRK_APP = (() => {
       document.documentElement.classList.add('embedded-stage');
     }
 
-    // Listen for language & theme sync from parent Shri Sarvam (#miniapp-stage)
+    // Listen for language & theme sync from parent Shriradhakrishna Sarvam (#miniapp-stage)
     window.addEventListener('message', (event) => {
       const msg = event.data;
       if (!msg || typeof msg !== 'object') return;
@@ -350,7 +350,7 @@ window.SRK_APP = (() => {
 
   document.addEventListener('DOMContentLoaded', () => {
     boot().catch((err) => {
-      console.error('Shri Pratispardha boot error:', err);
+      console.error('Shriradhakrishna Pratispardha boot error:', err);
       toast('Error initializing local database.', 'bad');
     });
   });

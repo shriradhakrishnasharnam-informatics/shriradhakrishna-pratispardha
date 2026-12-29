@@ -1,6 +1,6 @@
 /*
  * Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem
- * Copyright (C) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics
+ * Copyright (C) 2026 Shriradhakrishnasharnam Informatics
  *
  * SPDX-License-Identifier: AGPL-3.0-or-later
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
@@ -1492,7 +1492,7 @@ window.SRK_STARTER_SYLLABUS = [
 ];
 
 window.SRK_SAMPLE_PACK = {
-  packName: 'Sample Trilingual Multi-Subject Pack (Shri Pratispardha)',
+  packName: 'Sample Trilingual Multi-Subject Pack (Shriradhakrishna Pratispardha)',
   questions: [
     {
       id: 'sample-sa-101',

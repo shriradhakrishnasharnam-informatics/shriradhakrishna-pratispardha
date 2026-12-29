@@ -1,6 +1,6 @@
 /*
  * Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem
- * Copyright (C) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics
+ * Copyright (C) 2026 Shriradhakrishnasharnam Informatics
  *
  * SPDX-License-Identifier: AGPL-3.0-or-later
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
@@ -233,7 +233,7 @@ async function fetchTextSafe(url) {
   try {
     const res = await fetch(url, {
       signal: ctrl.signal,
-      headers: { 'User-Agent': 'ShriPratispardha-PIB-Digest/1.0 (+https://github.com/Shriradhakrishnasharnam-Informatics/shri-pratispardha)' }
+      headers: { 'User-Agent': 'ShriPratispardha-PIB-Digest/1.0 (+https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-pratispardha)' }
     });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     return await res.text();
