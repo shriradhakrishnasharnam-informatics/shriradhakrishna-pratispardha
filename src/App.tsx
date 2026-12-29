@@ -27,7 +27,7 @@ const ActiveRoute: React.FC = () => {
     return (
       <div className="card stack" style={{ alignItems: 'center', padding: '3rem 1.25rem', textAlign: 'center' }}>
         <img
-          src={`${import.meta.env.BASE_URL}assets/shriradhakrishna-pratispardha-logo.svg`}
+          src={`${import.meta.env.BASE_URL}assets/icons/shriradhakrishna-pratispardha-logo.svg`}
           alt="Shriradhakrishna Pratispardha"
           style={{ width: 64, height: 64, borderRadius: 16 }}
         />

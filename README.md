@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./public/assets/shriradhakrishna-pratispardha-logo.svg" alt="Shriradhakrishna Pratispardha Logo" width="96" height="96" />
+  <img src="./public/assets/icons/shriradhakrishna-pratispardha-logo.svg" alt="Shriradhakrishna Pratispardha Logo" width="144" height="144" />
 
   <h1>Shriradhakrishna Pratispardha | श्रीराधाकृष्ण प्रतिस्पर्धा | श्रीराधाकृष्ण-प्रतिस्पर्धा</h1>
 
@@ -71,7 +71,7 @@ python3 shriradhakrishna-pratispardha/scripts/validate_packs.py
 ---
 
 <div align="center">
-  <img src="./public/assets/shriradhakrishnasharnam-informatics-logo.svg" alt="Shriradhakrishnasharnam Informatics" width="44" height="44" />
+  <img src="./public/assets/org/shriradhakrishnasharnam-informatics-logo.svg" alt="Shriradhakrishnasharnam Informatics" width="56" height="56" />
   <p>
     <strong>An Initiative of Shriradhakrishnasharnam Informatics</strong><br />
     © 2026 Shriradhakrishnasharnam Informatics · Founder: B. R. Shriradhakrishnasharnam<br />

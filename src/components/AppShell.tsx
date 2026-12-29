@@ -76,7 +76,7 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
       <header className="topbar no-print">
         <button type="button" className="topbar-brand" onClick={() => navigate('home')}>
           <img
-            src={`${import.meta.env.BASE_URL}assets/shriradhakrishna-pratispardha-logo.svg`}
+            src={`${import.meta.env.BASE_URL}assets/icons/shriradhakrishna-pratispardha-icon.svg`}
             alt="Shriradhakrishna Pratispardha"
           />
           <span className="topbar-brand-title brand-compound">{t(prefs.lang, 'appName')}</span>
