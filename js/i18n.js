@@ -79,7 +79,7 @@ window.SRK_I18N = {
       navPractice: 'Mock & Practice',
       navDaily: 'Aaj Ka Abhyas',
       navRevision: 'Mistakes & Bookmarks',
-      navFormSetu: 'Shri Form-Setu',
+      navFormSetu: 'Shriradhakrishna Form-Setu',
       navRadar: 'Radar & Notes',
       navData: 'Packs & Backup',
 
@@ -87,7 +87,7 @@ window.SRK_I18N = {
       heroDesc: 'A fast, ad-free practice engine for UPSC, State PSC, Assistant Professor / UGC-NET / SET, SSC, Railways, Banking, and Teaching exams — paired with an offline Form-Setu photo/signature resizer, mistake bank, formula vault, and countdown radar.',
       startDailyBtn: 'Start Daily 10-Q Drill',
       openMockBtn: 'Open Mock Engine',
-      openFormSetuBtn: 'Open Shri Form-Setu',
+      openFormSetuBtn: 'Open Shriradhakrishna Form-Setu',
 
       metricQuestions: 'Total Questions',
       metricPracticed: 'Total Practiced',
@@ -103,7 +103,7 @@ window.SRK_I18N = {
       qaMockDesc: 'Filter by exam & subject, toggle negative marking, use the interactive Question Palette, and generate shareable PNG scorecards.',
       qaDailyTitle: 'Aaj Ka Abhyas (Daily 10)',
       qaDailyDesc: 'A deterministic 10-question daily set that builds your consecutive-day study streak automatically.',
-      qaFormTitle: 'Shri Form-Setu Resizer',
+      qaFormTitle: 'Shriradhakrishna Form-Setu Resizer',
       qaFormDesc: 'Resize exam photos, signatures, thumb impressions & declarations to exact pixel and KB limits right on your device.',
       qaPacksTitle: 'Import Custom Question Packs',
       qaPacksDesc: 'Load unlimited subject-wise JSON packs into IndexedDB with automatic deduplication and full backup export.',
@@ -203,7 +203,7 @@ window.SRK_I18N = {
       noBookmarksTitle: 'No bookmarks saved yet',
       noBookmarksDesc: 'Tap the Bookmark button on any question during practice to save it here.',
 
-      formSetuTitle: 'Shri Form-Setu — Offline Photo & Signature Resizer',
+      formSetuTitle: 'Shriradhakrishna Form-Setu — Offline Photo & Signature Resizer',
       formSetuDesc: 'Resize and compress photographs, signatures, left thumb impressions, and handwritten declarations to official Indian exam portal specs.',
       privacyGuarantee: '100% Offline — Your Photos Never Leave This Device',
       uploadHeading: 'Select or Drop Image',

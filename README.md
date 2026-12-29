@@ -39,7 +39,7 @@ Every UI label, tab, exam/subject filter, timer, tooltip, date, weekday, toast, 
    - **Practice Mode & Exam Simulation Mode:** Countdown timer, configurable negative marking (`0`, `-0.25`, `-0.33`, `-0.50`), grayscale-safe Question Palette (`Not Visited`, `Answered`, `Marked for Review`, `Answered & Marked`), and section jump.
    - **Aaj Ka Abhyas (Daily 10-Q Drill)** with consecutive-day streak tracking, **Mistake Bank & Bookmarks**, and **Shareable `1080×640` Scorecard PNG**.
 
-4. **Shri Form-Setu (100% Offline Photo & Signature Resizer)**
+4. **Shriradhakrishna Form-Setu (100% Offline Photo & Signature Resizer)**
    Client-side HTML5 `<canvas>` image processing with binary-search JPEG compression and 1-tap presets for UPSC/EPFO, State PSC (BPSC/UPPSC), SSC/RRB/NTA/UGC-NET, IBPS/SBI Banking (Photo, Signature, Left Thumb, Handwritten Declaration), and Custom dimensions/KB.
 
 5. **Exam Countdown Radar, Syllabus Checklist & Formula Notes Vault**

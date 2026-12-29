@@ -6,7 +6,7 @@
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
  */
 
-const CACHE_NAME = 'shriradhakrishna-pratispardha-v4.0.0';
+const CACHE_NAME = 'shriradhakrishna-pratispardha-v4.0.0-orglogo';
 const STATIC_ASSETS = [
   './',
   './index.html',
