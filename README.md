@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/icons/shriradhakrishnasharnam-informatics-logo.svg" width="180" alt="Shriradhakrishnasharnam Informatics" />
+</p>
+
 # Shri Pratispardha | श्री प्रतिस्पर्धा
 
 **100% Offline-First, Trilingual All-India Competitive Examination Preparation & Scholarly Aspirants Hub (PWA)**
