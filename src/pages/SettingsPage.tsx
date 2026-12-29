@@ -11,6 +11,7 @@ import type { ColorMode, ExamTrack, IconStyle, Lang, Question, ScriptType, Theme
 import { estimateVaultQuota, exportFullBackup, importFullBackup, vaultPut, type FullBackupPayload } from '../services/vault';
 import { parseJsonToBook, parseTxtToBook } from '../utils/bookParser';
 import { sanitizePlainText } from '../utils/sanitize';
+import { VangmayOfflinePanel } from '../components/VangmayOfflinePanel';
 import { t } from '../i18n';
 
 const THEMES: Array<{ id: ThemeId; name: string; desc: string }> = [
@@ -121,6 +122,7 @@ export const SettingsPage: React.FC = () => {
 
   return (
     <div className="stack">
+      <VangmayOfflinePanel />
       <div className="hero-banner">
         <h2>व्यवस्था एवं दत्तांशः · Settings, Corpus & About</h2>
         <p className="muted">Configure themes, Devanāgarī scale, offline corpus source, custom book/Q&A imports, backups & licenses.</p>

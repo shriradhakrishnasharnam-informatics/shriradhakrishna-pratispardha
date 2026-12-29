@@ -10,6 +10,7 @@ import { useApp } from '../app/AppContext';
 import { detectVerseMeterBadge } from '../utils/sanskrit/chandas';
 import { renderScript } from '../utils/sanskrit/transliterate';
 import { loadRemoteBook, loadRemoteCatalog, removeCachedBook, type CatalogBookMeta } from '../services/corpusLoader';
+import { VangmayOfflinePanel } from '../components/VangmayOfflinePanel';
 import type { BookEdition } from '../types/models';
 
 export const LibraryPage: React.FC = () => {
@@ -41,7 +42,7 @@ export const LibraryPage: React.FC = () => {
     try {
       const list = await loadRemoteCatalog(prefs.corpusSource);
       setRemoteCatalog(list);
-      toast(`Loaded ${list.length} books from sanskrit-sahitya catalog`);
+      toast(`Loaded ${list.length} books from shriradhakrishna-sanskrit-vangmay catalog`);
     } catch {
       toast('Could not reach remote corpus (using offline cache)');
     } finally {
@@ -70,14 +71,15 @@ export const LibraryPage: React.FC = () => {
 
   return (
     <div className="stack">
+      <VangmayOfflinePanel />
       <div className="row-between">
-        <h1>शास्त्र-काव्य-संग्रहः — Library, Courses & Monographs</h1>
+        <h1>शास्त्र-काव्य-संग्रहः — Library, Courses &amp; Monographs</h1>
         <div className="row">
           {([
             ['books', 'Books & Reader'],
             ['courses', 'Guided Courses (6)'],
             ['monographs', 'Monographs (6)'],
-            ['corpus', 'sanskrit-sahitya (97)'],
+            ['corpus', 'संस्कृत-वाङ्मय (97+)'],
           ] as const).map(([id, lbl]) => (
             <button key={id} type="button" className={`chip ${tab === id ? 'active' : ''}`} onClick={() => setTab(id)}>{lbl}</button>
           ))}

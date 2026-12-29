@@ -82,21 +82,21 @@ export default defineConfig({
           {
             urlPattern: ({ url }) =>
               url.origin === 'https://cdn.jsdelivr.net' &&
-              url.pathname.includes('sanskrit-sahitya'),
+              (url.pathname.includes('shriradhakrishna-sanskrit-vangmay') || url.pathname.includes('sanskrit-sahitya')),
             handler: 'StaleWhileRevalidate',
             options: {
-              cacheName: 'shriradhakrishna-pratispardha-corpus-v1',
-              expiration: { maxEntries: 120, maxAgeSeconds: 60 * 60 * 24 * 60 },
+              cacheName: 'shriradhakrishna-pratispardha-vangmay-v2',
+              expiration: { maxEntries: 180, maxAgeSeconds: 60 * 60 * 24 * 60 },
             },
           },
           {
             urlPattern: ({ url }) =>
               url.origin === 'https://raw.githubusercontent.com' &&
-              url.pathname.includes('sanskrit-sahitya'),
+              (url.pathname.includes('shriradhakrishna-sanskrit-vangmay') || url.pathname.includes('sanskrit-sahitya')),
             handler: 'StaleWhileRevalidate',
             options: {
-              cacheName: 'shriradhakrishna-pratispardha-corpus-raw-v1',
-              expiration: { maxEntries: 80, maxAgeSeconds: 60 * 60 * 24 * 60 },
+              cacheName: 'shriradhakrishna-pratispardha-vangmay-raw-v2',
+              expiration: { maxEntries: 120, maxAgeSeconds: 60 * 60 * 24 * 60 },
             },
           },
           {
