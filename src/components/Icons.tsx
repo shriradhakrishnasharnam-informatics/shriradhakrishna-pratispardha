@@ -69,9 +69,9 @@ export const Icon: React.FC<{ name: IconName; size?: number; style?: IconStyle }
  * Circular YouTube emblem matching the requested YouTube Music icon geometry
  * (#FF0033 solid circle, concentric white ring, centered white play triangle).
  */
-export const OfficialChannelIcon: React.FC<{ size?: number }> = ({ size = 22 }) => (
+export const OfficialChannelIcon: React.FC<{ size?: number }> = ({ size = 20 }) => (
   <svg
-    className="yt-polished-icon"
+    className="srk-social-icon yt-polished-icon"
     width={size}
     height={size}
     viewBox="0 0 48 48"
@@ -81,5 +81,40 @@ export const OfficialChannelIcon: React.FC<{ size?: number }> = ({ size = 22 }) 
     <circle cx="24" cy="24" r="24" fill="#FF0033" />
     <circle cx="24" cy="24" r="13.7" fill="none" stroke="#FFFFFF" strokeWidth="2.6" />
     <polygon points="20.2,17.6 31.3,24 20.2,30.4" fill="#FFFFFF" />
+  </svg>
+);
+
+export const LinkedInIcon: React.FC<{ size?: number }> = ({ size = 20 }) => (
+  <svg
+    className="srk-social-icon srk-social-li"
+    width={size}
+    height={size}
+    viewBox="0 0 24 24"
+    fill="none"
+    aria-hidden="true"
+  >
+    <rect width="24" height="24" rx="4.5" fill="#0A66C2" />
+    <path
+      d="M18.5 18.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"
+      fill="#FFFFFF"
+    />
+  </svg>
+);
+
+export const XIcon: React.FC<{ size?: number }> = ({ size = 20 }) => (
+  <svg
+    className="srk-social-icon srk-social-x"
+    width={size}
+    height={size}
+    viewBox="0 0 24 24"
+    fill="none"
+    aria-hidden="true"
+  >
+    <rect x="0.6" y="0.6" width="22.8" height="22.8" rx="5" fill="#0F1419" stroke="rgba(255,255,255,0.28)" strokeWidth="1.2" />
+    <path
+      transform="translate(4.56, 4.56) scale(0.62)"
+      d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+      fill="#FFFFFF"
+    />
   </svg>
 );

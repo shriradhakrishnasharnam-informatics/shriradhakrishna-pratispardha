@@ -9,7 +9,8 @@ import React, { useState } from 'react';
 import { useApp } from '../app/AppContext';
 import type { Lang, NavRoute, ScriptType } from '../types/models';
 import { t, type DictKey } from '../i18n';
-import { Icon, OfficialChannelIcon, type IconName } from './Icons';
+import { Icon, type IconName } from './Icons';
+import { ConnectSection } from './ConnectSection';
 import { CitationDrawer } from './CitationDrawer';
 import { QuickJumpPalette } from './QuickJumpPalette';
 import { AudioReciterBar } from './AudioReciterBar';
@@ -150,6 +151,8 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
         <main className="main-stage">
           <div className="page-wrap">{children}</div>
 
+          <ConnectSection />
+
           <footer className="app-footer no-print">
             <div className="footer-main-row">
               <div className="footer-org">
@@ -175,20 +178,6 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
                   {t(prefs.lang, 'sourceCode')}
                 </a>
               </div>
-            </div>
-            <div className="footer-youtube-row">
-              <a
-                className="footer-channel-link"
-                href="https://www.youtube.com/Shriradhakrishnasharnam"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="YouTube — youtube.com/Shriradhakrishnasharnam"
-              >
-                <OfficialChannelIcon size={22} />
-                <span className="footer-channel-name">{t(prefs.lang, 'officialChannel')}</span>
-                <span className="footer-channel-sep" aria-hidden="true">·</span>
-                <span className="footer-channel-url">youtube.com/Shriradhakrishnasharnam</span>
-              </a>
             </div>
           </footer>
         </main>

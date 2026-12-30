@@ -12,7 +12,7 @@ import { estimateVaultQuota, exportFullBackup, importFullBackup, vaultPut, type 
 import { parseJsonToBook, parseTxtToBook } from '../utils/bookParser';
 import { sanitizePlainText } from '../utils/sanitize';
 import { VangmayOfflinePanel } from '../components/VangmayOfflinePanel';
-import { OfficialChannelIcon } from '../components/Icons';
+import { ConnectSection } from '../components/ConnectSection';
 import { t } from '../i18n';
 
 const THEMES: Array<{ id: ThemeId; name: string; desc: string }> = [
@@ -286,6 +286,7 @@ export const SettingsPage: React.FC = () => {
 
       {/* Dual-Logo About & Licenses */}
       <div className="card stack">
+        <ConnectSection compact />
         <div className="row" style={{ gap: '0.9rem' }}>
           <img
             src={`${import.meta.env.BASE_URL}assets/shriradhakrishnasharnam-informatics-logo.svg`}
@@ -306,20 +307,6 @@ export const SettingsPage: React.FC = () => {
           <a className="btn btn-sm" href="https://shriradhakrishnasharnam-informatics.github.io/" target="_blank" rel="noreferrer">Ecosystem Portal</a>
           <a className="btn btn-sm" href="https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-sarvam/" target="_blank" rel="noreferrer">Shriradhakrishna Sarvam</a>
           <a className="btn btn-sm" href="https://github.com/shriradhakrishnasharnam/sanskrit-sahitya" target="_blank" rel="noreferrer">sanskrit-sahitya Corpus</a>
-        </div>
-        <div className="footer-youtube-row">
-          <a
-            className="footer-channel-link"
-            href="https://www.youtube.com/Shriradhakrishnasharnam"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="YouTube — youtube.com/Shriradhakrishnasharnam"
-          >
-            <OfficialChannelIcon size={22} />
-            <span className="footer-channel-name">{t(prefs.lang, 'officialChannel')}</span>
-            <span className="footer-channel-sep" aria-hidden="true">·</span>
-            <span className="footer-channel-url">youtube.com/Shriradhakrishnasharnam</span>
-          </a>
         </div>
       </div>
     </div>

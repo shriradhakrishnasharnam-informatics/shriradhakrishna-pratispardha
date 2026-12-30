@@ -16,7 +16,8 @@ export const hi: Dict = {
   ecosystemLine: 'श्रीराधाकृष्ण सॉफ्टवेयर पारिस्थितिकी',
   copyright: '© 2026 Shriradhakrishnasharnam Informatics · Founder: B. R. Shriradhakrishnasharnam',
   sourceCode: 'स्रोत कोड (GNU AGPL-3.0-or-later)',
-  officialChannel: 'YouTube',
+  connectHeading: 'जुड़ें',
+  officialChannel: 'आधिकारिक YouTube चैनल',
 
   navHome: 'मुख्यपृष्ठम्',
   navCurriculum: 'संस्कृतप्रवेशः',

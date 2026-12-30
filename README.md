@@ -77,11 +77,14 @@ python3 shriradhakrishna-pratispardha/scripts/validate_packs.py
   <img alt="Shriradhakrishnasharnam Informatics" src="https://raw.githubusercontent.com/shriradhakrishnasharnam-informatics/.github/main/assets/shriradhakrishnasharnam-informatics-logo-light.svg" width="120" />
 </picture>
   <p>
+    <strong>Connect</strong><br />
+    <a href="https://www.youtube.com/Shriradhakrishnasharnam">Official YouTube Channel</a> ·
+    <a href="https://www.linkedin.com/company/shriradhakrishnasharnam-informatics">LinkedIn</a> ·
+    <a href="https://x.com/Shriradhakrsna">X</a>
+  </p>
+  <p>
     <strong>An Initiative of Shriradhakrishnasharnam Informatics</strong><br />
     © 2026 Shriradhakrishnasharnam Informatics · Founder: B. R. Shriradhakrishnasharnam<br />
     <em>Shriradhakrishna Software Ecosystem · GNU AGPL-3.0-or-later</em>
-  </p>
-  <p>
-    <a href="https://www.youtube.com/Shriradhakrishnasharnam"><strong>YouTube</strong> · youtube.com/Shriradhakrishnasharnam</a>
   </p>
 </div>
