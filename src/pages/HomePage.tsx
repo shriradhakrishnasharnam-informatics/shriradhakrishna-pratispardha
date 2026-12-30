@@ -223,7 +223,11 @@ export const HomePage: React.FC = () => {
           </div>
           {dqPick !== null && (
             <div className="card-soft">
-              <strong>{dqPick === dailyQ.correct_index ? '✓ साधु! (Correct)' : '✗ पुनः पश्यतु (Review)'}</strong>
+              <strong>
+                {dqPick === dailyQ.correct_index
+                  ? (prefs.lang === 'hi' ? '✓ जय श्रीराधाकृष्ण! साधु (सही उत्तर)' : prefs.lang === 'sa' ? '✓ जय श्रीराधाकृष्णः! साधु (सम्यक् उत्तरम्)' : '✓ Jai Shriradhakrishna! साधु (Correct)')
+                  : (prefs.lang === 'hi' ? '✗ श्रीराधाकृष्ण — पुनः पश्यतु (गलत उत्तर)' : prefs.lang === 'sa' ? '✗ श्रीराधाकृष्णः — पुनः पश्यतु (असमीचीनम्)' : '✗ Shriradhakrishna — पुनः पश्यतु (Review)')}
+              </strong>
               <p className="ink-2" style={{ marginTop: '0.25rem' }}>{dailyQ.explanation}</p>
             </div>
           )}

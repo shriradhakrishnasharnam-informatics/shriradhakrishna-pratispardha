@@ -129,7 +129,11 @@ export const DrillsPage: React.FC = () => {
         </div>
         {answered && (
           <div className="card-soft stack-sm" style={{ borderLeft: `4px solid ${isOk ? 'var(--ok)' : 'var(--err)'}` }}>
-            <strong>{isOk ? '✓ साधु! Correct' : '✗ पुनश्चिन्तयतु — Added to त्रुटि-पुस्तिका'}</strong>
+            <strong>
+              {isOk
+                ? (prefs.lang === 'hi' ? '✓ जय श्रीराधाकृष्ण! साधु (सही उत्तर)' : prefs.lang === 'sa' ? '✓ जय श्रीराधाकृष्णः! साधु (सम्यक्)' : '✓ Jai Shriradhakrishna! साधु! Correct')
+                : (prefs.lang === 'hi' ? '✗ श्रीराधाकृष्ण — पुनश्चिन्तयतु (त्रुटि-पुस्तिका में जोड़ा गया)' : prefs.lang === 'sa' ? '✗ श्रीराधाकृष्णः — पुनश्चिन्तयतु (त्रुटि-पुस्तिकायां योजितम्)' : '✗ Shriradhakrishna — पुनश्चिन्तयतु (Added to त्रुटि-पुस्तिका)')}
+            </strong>
             <p style={{ fontSize: '0.88rem' }}>{q.explanation}</p>
             <span className="muted" style={{ fontSize: '0.8rem' }}>{q.citation.work_title} · {q.citation.locus}</span>
           </div>

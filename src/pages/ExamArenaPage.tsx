@@ -391,7 +391,7 @@ export const ExamArenaPage: React.FC = () => {
         <div className="card stack">
           <div className="row-between">
             <div>
-              <h2>{result.title} — Report</h2>
+              <h2>{result.title} — {prefs.lang === 'hi' ? 'श्रीराधाकृष्ण परिणाम' : prefs.lang === 'sa' ? 'श्रीराधाकृष्ण-परिणामः' : 'Shriradhakrishna · Report'}</h2>
               <p className="muted">Time used: {fmtClock(result.timeSec)} · Negative mark: {result.negMark}×</p>
             </div>
             <div className="row no-print">
@@ -438,7 +438,13 @@ export const ExamArenaPage: React.FC = () => {
                   <strong>Q{i + 1}. {q.type} · {q.domain}</strong>
                   <div className="row">
                     {q.key_flag && <span className="pyq-flag-pill">! Key Caveat</span>}
-                    <span className={`chip ${ok ? 'chip-secondary' : 'chip-soft'}`}>{ok ? '✓ Correct' : sel !== undefined ? '✗ Wrong' : 'Skipped'}</span>
+                    <span className={`chip ${ok ? 'chip-secondary' : 'chip-soft'}`}>
+                      {ok
+                        ? (prefs.lang === 'hi' ? '✓ जय श्रीराधाकृष्ण! सही' : prefs.lang === 'sa' ? '✓ जय श्रीराधाकृष्णः! सम्यक्' : '✓ Jai Shriradhakrishna! Correct')
+                        : sel !== undefined
+                          ? (prefs.lang === 'hi' ? '✗ श्रीराधाकृष्ण — गलत' : prefs.lang === 'sa' ? '✗ श्रीराधाकृष्णः — असमीचीनम्' : '✗ Shriradhakrishna — Wrong')
+                          : (prefs.lang === 'hi' ? 'श्रीराधाकृष्ण · अनुत्तरित' : prefs.lang === 'sa' ? 'श्रीराधाकृष्णः · अनुत्तरितम्' : 'Shriradhakrishna · Skipped')}
+                    </span>
                   </div>
                 </div>
                 <div className="serif-verse">{renderScript(q.stem, prefs.script, prefs.stripVedicAccents)}</div>

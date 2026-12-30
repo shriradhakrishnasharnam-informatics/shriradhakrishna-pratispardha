@@ -79,8 +79,8 @@ python3 shriradhakrishna-pratispardha/scripts/validate_packs.py
   <p>
     <strong>Connect</strong><br />
     <a href="https://www.youtube.com/Shriradhakrishnasharnam">Official YouTube Channel</a> ·
-    <a href="https://www.linkedin.com/company/shriradhakrishnasharnam-informatics">LinkedIn</a> ·
-    <a href="https://x.com/Shriradhakrsna">X</a>
+    <a href="https://www.linkedin.com/company/shriradhakrishnasharnam-informatics">Official LinkedIn</a> ·
+    <a href="https://x.com/Shriradhakrsna">Official X</a>
   </p>
   <p>
     <strong>An Initiative of Shriradhakrishnasharnam Informatics</strong><br />

@@ -130,10 +130,12 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const toastTimerRef = useRef<number | null>(null);
 
   const toast = useCallback((msg: string) => {
-    setToastMsg(msg);
+    const hasCore = /shriradhakrishna|श्रीराधाकृष्ण/i.test(msg);
+    const prefix = prefs.lang === 'hi' ? 'श्रीराधाकृष्ण · ' : prefs.lang === 'sa' ? 'श्रीराधाकृष्णः · ' : 'Shriradhakrishna · ';
+    setToastMsg(hasCore ? msg : `${prefix}${msg}`);
     if (toastTimerRef.current) window.clearTimeout(toastTimerRef.current);
-    toastTimerRef.current = window.setTimeout(() => setToastMsg(null), 2600);
-  }, []);
+    toastTimerRef.current = window.setTimeout(() => setToastMsg(null), 2800);
+  }, [prefs.lang]);
 
   const updatePrefs = useCallback((patch: Partial<UserPreferences>) => {
     setPrefs((prev) => {

@@ -18,6 +18,8 @@ export const sa: Dict = {
   sourceCode: 'मूलकूटः (GNU AGPL-3.0-or-later)',
   connectHeading: 'सम्पर्कः',
   officialChannel: 'आधिकारिकं YouTube-प्रसारणम्',
+  officialLinkedIn: 'आधिकारिकं LinkedIn',
+  officialX: 'आधिकारिकम् X',
 
   navHome: 'मुख्यपृष्ठम्',
   navCurriculum: 'संस्कृतप्रवेशः',

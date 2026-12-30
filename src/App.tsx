@@ -41,7 +41,7 @@ const ActiveRoute: React.FC = () => {
   if (error) {
     return (
       <div className="card stack" style={{ borderColor: 'var(--err)' }}>
-        <h2>Offline Pack Load Error</h2>
+        <h2>Shriradhakrishna — Offline Pack Load Error</h2>
         <p className="muted">{error}</p>
         <button type="button" className="btn btn-primary" style={{ alignSelf: 'flex-start' }} onClick={() => window.location.reload()}>
           Reload Sanctuary

@@ -110,11 +110,11 @@ export const XIcon: React.FC<{ size?: number }> = ({ size = 20 }) => (
     fill="none"
     aria-hidden="true"
   >
-    <rect x="0.6" y="0.6" width="22.8" height="22.8" rx="5" fill="#0F1419" stroke="rgba(255,255,255,0.28)" strokeWidth="1.2" />
+    <rect x="0.75" y="0.75" width="22.5" height="22.5" rx="5" fill="#0F1419" style={{ fill: '#0F1419' }} stroke="#525866" strokeWidth="1.2" />
     <path
-      transform="translate(4.56, 4.56) scale(0.62)"
-      d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+      d="M15.746 6.15h1.985l-4.336 4.956 5.101 6.744h-3.994l-3.128-4.09-3.58 4.09H5.808l4.638-5.301-4.492-6.399h4.096l2.828 3.739 3.268-3.739zm-.696 10.512h1.1L9.05 7.276H7.87l7.18 9.386z"
       fill="#FFFFFF"
+      style={{ fill: '#FFFFFF' }}
     />
   </svg>
 );

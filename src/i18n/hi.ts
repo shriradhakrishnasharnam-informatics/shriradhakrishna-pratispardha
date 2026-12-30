@@ -18,6 +18,8 @@ export const hi: Dict = {
   sourceCode: 'स्रोत कोड (GNU AGPL-3.0-or-later)',
   connectHeading: 'जुड़ें',
   officialChannel: 'आधिकारिक YouTube चैनल',
+  officialLinkedIn: 'आधिकारिक LinkedIn',
+  officialX: 'आधिकारिक X',
 
   navHome: 'मुख्यपृष्ठम्',
   navCurriculum: 'संस्कृतप्रवेशः',

@@ -222,7 +222,7 @@ export const PyqPage: React.FC = () => {
   if (loadErr) {
     return (
       <div className="card stack">
-        <h2>PYQ Compendium Unavailable</h2>
+        <h2>{prefs.lang === 'hi' ? 'श्रीराधाकृष्ण — PYQ महासंग्रह अनुपलब्ध' : prefs.lang === 'sa' ? 'श्रीराधाकृष्णः — PYQ महासङ्ग्रहः अनुपलब्धः' : 'Shriradhakrishna — PYQ Compendium Unavailable'}</h2>
         <p className="muted">{loadErr}</p>
       </div>
     );
@@ -387,7 +387,7 @@ export const PyqPage: React.FC = () => {
 
         {!paperLoading && paperErr && (
           <div className="card stack" style={{ borderColor: 'var(--err)' }}>
-            <h3>Could not load paper</h3>
+            <h3>{prefs.lang === 'hi' ? 'श्रीराधाकृष्ण — प्रश्नपत्र लोड नहीं हो सका' : prefs.lang === 'sa' ? 'श्रीराधाकृष्णः — प्रश्नपत्रं न लब्धम्' : 'Shriradhakrishna — Could not load paper'}</h3>
             <p className="muted">{paperErr}</p>
             <div className="row">
               {activePaperId && (
@@ -551,10 +551,22 @@ export const PyqPage: React.FC = () => {
 
                       {isRevealed && (
                         <div className="pyq-analysis-stack">
+                          {pick !== undefined && q.answer && (
+                            <div
+                              className="pyq-answer-line"
+                              style={pick === q.answer ? undefined : { background: 'var(--err-soft)', borderColor: 'var(--err)' }}
+                            >
+                              <strong>
+                                {pick === q.answer
+                                  ? (prefs.lang === 'hi' ? '✓ जय श्रीराधाकृष्ण! आपका उत्तर सही है।' : prefs.lang === 'sa' ? '✓ जय श्रीराधाकृष्णः! भवतः उत्तरं सम्यक् अस्ति।' : '✓ Jai Shriradhakrishna! Correct Answer!')
+                                  : (prefs.lang === 'hi' ? '✗ श्रीराधाकृष्ण — गलत उत्तर, कृपया सही विकल्प देखें।' : prefs.lang === 'sa' ? '✗ श्रीराधाकृष्णः — असमीचीनम् उत्तरम्, सम्यक् विकल्पं पश्यतु।' : '✗ Shriradhakrishna — Incorrect, please review the correct option.')}
+                              </strong>
+                            </div>
+                          )}
                           {(q.answer || q.answerNote) && (
                             <div className="pyq-answer-line">
                               <strong>
-                                {prefs.lang === 'hi' ? 'सही उत्तर:' : prefs.lang === 'sa' ? 'सम्यक् उत्तरम्:' : 'Correct Answer:'}
+                                {prefs.lang === 'hi' ? 'जय श्रीराधाकृष्ण · सही उत्तर:' : prefs.lang === 'sa' ? 'जय श्रीराधाकृष्णः · सम्यक् उत्तरम्:' : 'Shriradhakrishna · Correct Answer:'}
                               </strong>{' '}
                               <span className="mono">{q.answer ? `(${q.answer})${q.keyFlag ? '*' : ''}` : q.answerNote}</span>
                               {q.answer && q.options.find((o) => o.label === q.answer) && (

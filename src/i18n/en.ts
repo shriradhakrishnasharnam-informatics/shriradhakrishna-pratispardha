@@ -16,6 +16,8 @@ export const en = {
   sourceCode: 'Source Code (GNU AGPL-3.0-or-later)',
   connectHeading: 'Connect',
   officialChannel: 'Official YouTube Channel',
+  officialLinkedIn: 'Official LinkedIn',
+  officialX: 'Official X',
 
   navHome: 'Home Sanctuary',
   navCurriculum: 'Sanskrit Praveśa',

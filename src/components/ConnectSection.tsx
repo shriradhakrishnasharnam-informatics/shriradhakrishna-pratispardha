@@ -48,7 +48,7 @@ export const ConnectSection: React.FC<ConnectSectionProps> = ({ compact = false 
           title="https://www.linkedin.com/company/shriradhakrishnasharnam-informatics"
         >
           <LinkedInIcon size={20} />
-          <span>LinkedIn</span>
+          <span>{t(prefs.lang, 'officialLinkedIn')}</span>
         </a>
         <a
           className="srk-connect-pill"
@@ -58,7 +58,7 @@ export const ConnectSection: React.FC<ConnectSectionProps> = ({ compact = false 
           title="https://x.com/Shriradhakrsna"
         >
           <XIcon size={20} />
-          <span>X</span>
+          <span>{t(prefs.lang, 'officialX')}</span>
         </a>
       </div>
     </section>

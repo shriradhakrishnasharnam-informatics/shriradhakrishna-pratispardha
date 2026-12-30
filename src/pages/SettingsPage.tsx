@@ -65,10 +65,10 @@ export const SettingsPage: React.FC = () => {
       const parsed = JSON.parse(await file.text()) as FullBackupPayload;
       const n = await importFullBackup(parsed);
       await refreshVault();
-      setImportStatus(`Restored ${n} record(s) into Vault.`);
+      setImportStatus(`Shriradhakrishna · Restored ${n} record(s) into Vault.`);
       toast('Backup restored!');
     } catch (err) {
-      setImportStatus(`Import failed: ${err instanceof Error ? err.message : String(err)}`);
+      setImportStatus(`Shriradhakrishna — Import failed: ${err instanceof Error ? err.message : String(err)}`);
     }
     e.target.value = '';
   };
@@ -84,10 +84,10 @@ export const SettingsPage: React.FC = () => {
         : parseTxtToBook(raw, baseTitle);
       await vaultPut('books', book);
       await refreshVault();
-      setImportStatus(`Imported book "${book.title}" (${book.sections.reduce((s, x) => s + x.entries.length, 0)} entries).`);
+      setImportStatus(`Shriradhakrishna · Imported book "${book.title}" (${book.sections.reduce((s, x) => s + x.entries.length, 0)} entries).`);
       toast('Book added to Library offline!');
     } catch (err) {
-      setImportStatus(`Book import failed: ${err instanceof Error ? err.message : String(err)}`);
+      setImportStatus(`Shriradhakrishna — Book import failed: ${err instanceof Error ? err.message : String(err)}`);
     }
     e.target.value = '';
   };
