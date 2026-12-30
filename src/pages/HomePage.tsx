@@ -14,12 +14,13 @@ import { isCardDue } from '../utils/sm2';
 import type { NavRoute } from '../types/models';
 
 const HUB_CARDS: Array<{ route: NavRoute; param?: string; title_sa: string; title_hi: string; title_en: string; desc: string }> = [
+  { route: 'pyq', title_sa: 'विगतवर्ष-प्रश्नपत्र-महासङ्ग्रहः', title_hi: 'PYQ महासंग्रह (४१ पेपर)', title_en: '41 Solved PYQ Papers · 4,066+ Qs', desc: 'PhD, UPHESC, UPSC, EPFO, UGC NET 73, BPSC, STET, UPPSC, HPSC & RPSC — with Other Options & Mnemonics' },
   { route: 'curriculum', title_sa: 'संस्कृतप्रवेशः', title_hi: 'संस्कृतप्रवेश', title_en: '11-Tier Zero-to-Śāstra Course', desc: 'Interactive Lesson Lab, Locked-Until-Decoded & Workbooks' },
   { route: 'library', param: 'courses', title_sa: 'शास्त्रप्रवेशः', title_hi: 'शास्त्रप्रवेश', title_en: 'Guided Grantha Courses', desc: 'Tarkasaṅgraha, Sāṅkhyakārikā, Vedāntasāra & Kāvyaprakāśa' },
   { route: 'library', param: 'books', title_sa: 'शास्त्रग्रन्थाः', title_hi: 'शास्त्रग्रन्थ', title_en: 'Multi-Tier Śāstra Editions', desc: 'Mūla + Commentary + Pratīka cross-links & citations' },
   { route: 'library', param: 'books', title_sa: 'काव्यग्रन्थाः', title_hi: 'काव्यग्रन्थ', title_en: 'Classical Kāvya Reader', desc: 'Live Chandas meter badges, Anvaya & Chant Audio' },
   { route: 'library', param: 'monographs', title_sa: 'शोध-लेखमाला', title_hi: 'शोध-लेखमाला', title_en: 'Śāstra Research Monographs', desc: 'Footnoted essays across 12 classical domains' },
-  { route: 'exam', title_sa: 'प्रतिस्पर्धा एवं अभ्यासः', title_hi: 'प्रतिस्पर्धा व CBT', title_en: 'CBT Exam Arena & Drills', desc: '567+ Qs · NET 73/25, Asst. Prof, UPSC & Split Passages' },
+  { route: 'exam', title_sa: 'प्रतिस्पर्धा एवं अभ्यासः', title_hi: 'प्रतिस्पर्धा व CBT', title_en: 'CBT Exam Arena & Drills', desc: '567+ curated Qs + Launch any PYQ paper as a timed CBT mock' },
   { route: 'dialogues', title_sa: 'संवाद एवं शोधलेखनम्', title_hi: 'संवाद व शोधलेखन', title_en: '15 Dialogues & 96 Thesis Frames', desc: 'Situational Śāstrārtha turns & doctoral phrasebook' },
   { route: 'tools', title_sa: 'उपकरण-प्रयोगशाला', title_hi: 'उपकरण-प्रयोगशाला', title_en: '108 Dhātus, Labs & Lekhanī Press', desc: '10 Lakāras, Chandas, Sandhi, Aṣṭādhyāyī, Slides' },
 ];
@@ -61,7 +62,8 @@ export const HomePage: React.FC = () => {
           <p className="ink-2">{t(prefs.lang, 'appSubtitle')}</p>
         </div>
         <div className="row">
-          <button type="button" className="btn btn-primary" onClick={() => navigate('exam')}>{t(prefs.lang, 'navExam')} →</button>
+          <button type="button" className="btn btn-primary" onClick={() => navigate('pyq')}>{t(prefs.lang, 'navPyq')} (41 Papers) →</button>
+          <button type="button" className="btn" onClick={() => navigate('exam')}>{t(prefs.lang, 'navExam')}</button>
           <button type="button" className="btn" onClick={() => navigate('curriculum')}>{t(prefs.lang, 'navCurriculum')}</button>
           <button type="button" className="btn" onClick={() => navigate('tools', 'dhatu')}>108 Dhātus</button>
         </div>
@@ -104,10 +106,10 @@ export const HomePage: React.FC = () => {
           <div style={{ fontSize: '1.6rem', fontWeight: 700 }}>{dueCount}</div>
           <div className="muted" style={{ fontSize: '0.78rem' }}>Total SRS: {srsCards.length}</div>
         </div>
-        <div className="card card-interactive" onClick={() => navigate('exam')}>
-          <div className="muted" style={{ fontSize: '0.8rem' }}>Question Bank Ready Offline</div>
-          <div style={{ fontSize: '1.6rem', fontWeight: 700 }}>{allQuestions.length}</div>
-          <div className="muted" style={{ fontSize: '0.78rem' }}>12 Domains · 6 Exam Tracks</div>
+        <div className="card card-interactive" onClick={() => navigate('pyq')}>
+          <div className="muted" style={{ fontSize: '0.8rem' }}>Curated + PYQ Question Bank</div>
+          <div style={{ fontSize: '1.6rem', fontWeight: 700 }}>{(allQuestions.length + 4066).toLocaleString('en-IN')}+</div>
+          <div className="muted" style={{ fontSize: '0.78rem' }}>41 PYQ Papers · 3,280 Other-Opt · 1,420 Mnemonics</div>
         </div>
         <div className="card row-between">
           <div>

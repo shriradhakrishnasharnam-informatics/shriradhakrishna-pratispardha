@@ -436,14 +436,29 @@ export const ExamArenaPage: React.FC = () => {
               <div key={q.id} className="card-soft stack-sm" style={{ borderLeft: `4px solid ${ok ? 'var(--ok)' : sel !== undefined ? 'var(--err)' : 'var(--border)'}` }}>
                 <div className="row-between">
                   <strong>Q{i + 1}. {q.type} · {q.domain}</strong>
-                  <span className={`chip ${ok ? 'chip-secondary' : 'chip-soft'}`}>{ok ? '✓ Correct' : sel !== undefined ? '✗ Wrong' : 'Skipped'}</span>
+                  <div className="row">
+                    {q.key_flag && <span className="pyq-flag-pill">! Key Caveat</span>}
+                    <span className={`chip ${ok ? 'chip-secondary' : 'chip-soft'}`}>{ok ? '✓ Correct' : sel !== undefined ? '✗ Wrong' : 'Skipped'}</span>
+                  </div>
                 </div>
                 <div className="serif-verse">{renderScript(q.stem, prefs.script, prefs.stripVedicAccents)}</div>
                 <div style={{ fontSize: '0.88rem' }}>
                   <strong>Correct:</strong> {q.options[q.correct_index]}
                   {sel !== undefined && sel !== q.correct_index && <> · <span className="muted">Your choice: {q.options[sel]}</span></>}
                 </div>
-                <p className="ink-2" style={{ fontSize: '0.86rem' }}>{q.explanation}</p>
+                <p className="ink-2" style={{ fontSize: '0.86rem', whiteSpace: 'pre-wrap' }}>{q.explanation}</p>
+                {q.other_options && (
+                  <div className="pyq-callout pyq-callout-other">
+                    <div className="pyq-callout-title">Other Options Explained</div>
+                    <p style={{ whiteSpace: 'pre-wrap' }}>{q.other_options}</p>
+                  </div>
+                )}
+                {q.mnemonic && (
+                  <div className="pyq-callout pyq-callout-mnem">
+                    <div className="pyq-callout-title">Mnemonic &amp; Shortcut</div>
+                    <p style={{ whiteSpace: 'pre-wrap' }}>{q.mnemonic}</p>
+                  </div>
+                )}
                 <div>
                   <button type="button" className="btn btn-sm" onClick={() => openCitation(q.citation)}>
                     प्रमाणम्: {q.citation.work_title} {q.citation.locus}

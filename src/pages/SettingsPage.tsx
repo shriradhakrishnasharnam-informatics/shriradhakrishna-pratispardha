@@ -12,6 +12,7 @@ import { estimateVaultQuota, exportFullBackup, importFullBackup, vaultPut, type 
 import { parseJsonToBook, parseTxtToBook } from '../utils/bookParser';
 import { sanitizePlainText } from '../utils/sanitize';
 import { VangmayOfflinePanel } from '../components/VangmayOfflinePanel';
+import { OfficialChannelIcon } from '../components/Icons';
 import { t } from '../i18n';
 
 const THEMES: Array<{ id: ThemeId; name: string; desc: string }> = [
@@ -301,6 +302,18 @@ export const SettingsPage: React.FC = () => {
           Licensed under <strong>GNU AGPL-3.0-or-later</strong>. Zero ads, zero tracking, zero login walls, 100% clean-room original &amp; public-domain scholarship.
         </p>
         <div className="row">
+          <a
+            className="footer-channel-link"
+            href="https://www.youtube.com/Shriradhakrishnasharnam"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <OfficialChannelIcon size={20} />
+            <span>
+              <strong>{t(prefs.lang, 'officialChannel')}</strong>
+              <span className="footer-channel-url">youtube.com/Shriradhakrishnasharnam</span>
+            </span>
+          </a>
           <a className="btn btn-sm" href="https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-pratispardha" target="_blank" rel="noreferrer">GitHub Source</a>
           <a className="btn btn-sm" href="https://shriradhakrishnasharnam-informatics.github.io/" target="_blank" rel="noreferrer">Ecosystem Portal</a>
           <a className="btn btn-sm" href="https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-sarvam/" target="_blank" rel="noreferrer">Shriradhakrishna Sarvam</a>

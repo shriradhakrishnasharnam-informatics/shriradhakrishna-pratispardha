@@ -28,6 +28,7 @@ export type NavRoute =
   | 'home'
   | 'curriculum'
   | 'library'
+  | 'pyq'
   | 'exam'
   | 'drills'
   | 'tools'
@@ -64,6 +65,9 @@ export interface Question {
   options: string[];
   correct_index: number;
   explanation: string;
+  other_options?: string;
+  mnemonic?: string;
+  key_flag?: boolean;
   citation: Citation;
   tags?: string[];
   exam_trap_note?: string;

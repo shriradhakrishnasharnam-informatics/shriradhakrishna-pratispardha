@@ -9,7 +9,7 @@ import React, { useState } from 'react';
 import { useApp } from '../app/AppContext';
 import type { Lang, NavRoute, ScriptType } from '../types/models';
 import { t, type DictKey } from '../i18n';
-import { Icon, type IconName } from './Icons';
+import { Icon, OfficialChannelIcon, type IconName } from './Icons';
 import { CitationDrawer } from './CitationDrawer';
 import { QuickJumpPalette } from './QuickJumpPalette';
 import { AudioReciterBar } from './AudioReciterBar';
@@ -20,6 +20,7 @@ const NAV_ITEMS: Array<{ route: NavRoute; labelKey: DictKey; icon: IconName }> =
   { route: 'home', labelKey: 'navHome', icon: 'home' },
   { route: 'curriculum', labelKey: 'navCurriculum', icon: 'book' },
   { route: 'library', labelKey: 'navLibrary', icon: 'library' },
+  { route: 'pyq', labelKey: 'navPyq', icon: 'pyq' },
   { route: 'exam', labelKey: 'navExam', icon: 'exam' },
   { route: 'drills', labelKey: 'navDrills', icon: 'drills' },
   { route: 'tools', labelKey: 'navTools', icon: 'tools' },
@@ -32,8 +33,8 @@ const NAV_ITEMS: Array<{ route: NavRoute; labelKey: DictKey; icon: IconName }> =
 
 const PHONE_NAV: Array<{ route: NavRoute; short: string; icon: IconName }> = [
   { route: 'home', short: 'Home', icon: 'home' },
-  { route: 'curriculum', short: 'Learn', icon: 'book' },
   { route: 'library', short: 'Texts', icon: 'library' },
+  { route: 'pyq', short: 'PYQ', icon: 'pyq' },
   { route: 'exam', short: 'CBT', icon: 'exam' },
   { route: 'tools', short: 'Labs', icon: 'tools' },
 ];
@@ -160,7 +161,20 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
                 <div className="brand-compound">{t(prefs.lang, 'copyright')}</div>
               </div>
             </div>
-            <div className="row">
+            <div className="row" style={{ gap: '0.55rem 0.75rem' }}>
+              <a
+                className="footer-channel-link"
+                href="https://www.youtube.com/Shriradhakrishnasharnam"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <OfficialChannelIcon size={20} />
+                <span>
+                  <strong>{t(prefs.lang, 'officialChannel')}</strong>
+                  <span className="footer-channel-url">youtube.com/Shriradhakrishnasharnam</span>
+                </span>
+              </a>
+              <span className="hide-xs">·</span>
               <a href="https://shriradhakrishnasharnam-informatics.github.io/" target="_blank" rel="noreferrer">
                 {t(prefs.lang, 'ecosystemLine')}
               </a>

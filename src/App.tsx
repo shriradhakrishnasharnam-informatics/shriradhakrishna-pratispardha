@@ -11,6 +11,7 @@ import { AppShell } from './components/AppShell';
 import { HomePage } from './pages/HomePage';
 import { CurriculumPage } from './pages/CurriculumPage';
 import { LibraryPage } from './pages/LibraryPage';
+import { PyqPage } from './pages/PyqPage';
 import { ExamArenaPage } from './pages/ExamArenaPage';
 import { DrillsPage } from './pages/DrillsPage';
 import { ToolsPage } from './pages/ToolsPage';
@@ -32,7 +33,7 @@ const ActiveRoute: React.FC = () => {
           style={{ width: 64, height: 64, borderRadius: 16 }}
         />
         <h2 className="brand-compound">जय श्रीराधाकृष्णः</h2>
-        <p className="muted">Loading offline Sanskrit library, 108 Dhātus, 567+ competitive Qs &amp; Study Atlas…</p>
+        <p className="muted">Loading offline Sanskrit library, 108 Dhātus, 567+ curated Qs &amp; 41 PYQ papers (4,066+ Qs)…</p>
       </div>
     );
   }
@@ -53,6 +54,7 @@ const ActiveRoute: React.FC = () => {
     case 'home': return <HomePage />;
     case 'curriculum': return <CurriculumPage />;
     case 'library': return <LibraryPage />;
+    case 'pyq': return <PyqPage />;
     case 'exam': return <ExamArenaPage />;
     case 'drills': return <DrillsPage />;
     case 'tools': return <ToolsPage />;

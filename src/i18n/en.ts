@@ -14,10 +14,12 @@ export const en = {
   ecosystemLine: 'Shriradhakrishna Software Ecosystem',
   copyright: '© 2026 Shriradhakrishnasharnam Informatics · Founder: B. R. Shriradhakrishnasharnam',
   sourceCode: 'Source Code (GNU AGPL-3.0-or-later)',
+  officialChannel: 'Official YouTube Channel',
 
   navHome: 'Home Sanctuary',
   navCurriculum: 'Sanskrit Praveśa',
   navLibrary: 'Śāstra & Kāvya',
+  navPyq: 'PYQ Compendium',
   navExam: 'CBT Exam Arena',
   navDrills: 'Mastery Drills',
   navTools: 'Reference & Labs',
