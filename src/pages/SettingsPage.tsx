@@ -302,22 +302,24 @@ export const SettingsPage: React.FC = () => {
           Licensed under <strong>GNU AGPL-3.0-or-later</strong>. Zero ads, zero tracking, zero login walls, 100% clean-room original &amp; public-domain scholarship.
         </p>
         <div className="row">
+          <a className="btn btn-sm" href="https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-pratispardha" target="_blank" rel="noreferrer">GitHub Source</a>
+          <a className="btn btn-sm" href="https://shriradhakrishnasharnam-informatics.github.io/" target="_blank" rel="noreferrer">Ecosystem Portal</a>
+          <a className="btn btn-sm" href="https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-sarvam/" target="_blank" rel="noreferrer">Shriradhakrishna Sarvam</a>
+          <a className="btn btn-sm" href="https://github.com/shriradhakrishnasharnam/sanskrit-sahitya" target="_blank" rel="noreferrer">sanskrit-sahitya Corpus</a>
+        </div>
+        <div className="footer-youtube-row">
           <a
             className="footer-channel-link"
             href="https://www.youtube.com/Shriradhakrishnasharnam"
             target="_blank"
             rel="noopener noreferrer"
+            aria-label="YouTube — youtube.com/Shriradhakrishnasharnam"
           >
-            <OfficialChannelIcon size={20} />
-            <span>
-              <strong>{t(prefs.lang, 'officialChannel')}</strong>
-              <span className="footer-channel-url">youtube.com/Shriradhakrishnasharnam</span>
-            </span>
+            <OfficialChannelIcon size={22} />
+            <span className="footer-channel-name">{t(prefs.lang, 'officialChannel')}</span>
+            <span className="footer-channel-sep" aria-hidden="true">·</span>
+            <span className="footer-channel-url">youtube.com/Shriradhakrishnasharnam</span>
           </a>
-          <a className="btn btn-sm" href="https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-pratispardha" target="_blank" rel="noreferrer">GitHub Source</a>
-          <a className="btn btn-sm" href="https://shriradhakrishnasharnam-informatics.github.io/" target="_blank" rel="noreferrer">Ecosystem Portal</a>
-          <a className="btn btn-sm" href="https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-sarvam/" target="_blank" rel="noreferrer">Shriradhakrishna Sarvam</a>
-          <a className="btn btn-sm" href="https://github.com/shriradhakrishnasharnam/sanskrit-sahitya" target="_blank" rel="noreferrer">sanskrit-sahitya Corpus</a>
         </div>
       </div>
     </div>

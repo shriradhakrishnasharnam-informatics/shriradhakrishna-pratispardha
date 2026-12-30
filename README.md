@@ -79,7 +79,9 @@ python3 shriradhakrishna-pratispardha/scripts/validate_packs.py
   <p>
     <strong>An Initiative of Shriradhakrishnasharnam Informatics</strong><br />
     © 2026 Shriradhakrishnasharnam Informatics · Founder: B. R. Shriradhakrishnasharnam<br />
-    Official YouTube Channel: <a href="https://www.youtube.com/Shriradhakrishnasharnam">youtube.com/Shriradhakrishnasharnam</a><br />
     <em>Shriradhakrishna Software Ecosystem · GNU AGPL-3.0-or-later</em>
+  </p>
+  <p>
+    <a href="https://www.youtube.com/Shriradhakrishnasharnam"><strong>YouTube</strong> · youtube.com/Shriradhakrishnasharnam</a>
   </p>
 </div>

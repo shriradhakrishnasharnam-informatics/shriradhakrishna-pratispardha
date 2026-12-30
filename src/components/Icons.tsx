@@ -66,28 +66,20 @@ export const Icon: React.FC<{ name: IconName; size?: number; style?: IconStyle }
 };
 
 /**
- * Bespoke, luxury-minimalist Official YouTube Channel emblem:
- * rounded squircle frame with delicate royal-garnet-gold bevel, subtle
- * broadcast resonance arcs, and optically centered rounded play glyph.
+ * Circular YouTube emblem matching the requested YouTube Music icon geometry
+ * (#FF0033 solid circle, concentric white ring, centered white play triangle).
  */
-export const OfficialChannelIcon: React.FC<{ size?: number }> = ({ size = 20 }) => (
+export const OfficialChannelIcon: React.FC<{ size?: number }> = ({ size = 22 }) => (
   <svg
     className="yt-polished-icon"
     width={size}
     height={size}
-    viewBox="0 0 28 28"
+    viewBox="0 0 48 48"
     fill="none"
     aria-hidden="true"
   >
-    <defs>
-      <linearGradient id="srk-ch-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%" stopColor="#9B1C31" />
-        <stop offset="55%" stopColor="#B83227" />
-        <stop offset="100%" stopColor="#D97706" />
-      </linearGradient>
-    </defs>
-    <rect x="1.5" y="1.5" width="25" height="25" rx="7.5" fill="url(#srk-ch-grad)" stroke="#F4C95D" strokeOpacity="0.65" strokeWidth="1.2" />
-    <path d="M18.2 9.4a6.8 6.8 0 0 1 0 9.2" stroke="#FFF6DE" strokeOpacity="0.48" strokeWidth="1.35" strokeLinecap="round" />
-    <path d="M11 9.8a1.1 1.1 0 0 1 1.65-.95l6.25 4.2a1.1 1.1 0 0 1 0 1.9l-6.25 4.2A1.1 1.1 0 0 1 11 18.2V9.8z" fill="#FFFDF7" />
+    <circle cx="24" cy="24" r="24" fill="#FF0033" />
+    <circle cx="24" cy="24" r="13.7" fill="none" stroke="#FFFFFF" strokeWidth="2.6" />
+    <polygon points="20.2,17.6 31.3,24 20.2,30.4" fill="#FFFFFF" />
   </svg>
 );

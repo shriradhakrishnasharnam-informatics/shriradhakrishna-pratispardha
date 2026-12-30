@@ -151,40 +151,43 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
           <div className="page-wrap">{children}</div>
 
           <footer className="app-footer no-print">
-            <div className="footer-org">
-              <img
-                src={`${import.meta.env.BASE_URL}assets/shriradhakrishnasharnam-informatics-logo.svg`}
-                alt="Shriradhakrishnasharnam Informatics"
-              />
-              <div>
-                <div style={{ fontWeight: 700, color: 'var(--ink)' }}>{t(prefs.lang, 'initiativeLine')}</div>
-                <div className="brand-compound">{t(prefs.lang, 'copyright')}</div>
+            <div className="footer-main-row">
+              <div className="footer-org">
+                <img
+                  src={`${import.meta.env.BASE_URL}assets/shriradhakrishnasharnam-informatics-logo.svg`}
+                  alt="Shriradhakrishnasharnam Informatics"
+                />
+                <div>
+                  <div style={{ fontWeight: 700, color: 'var(--ink)' }}>{t(prefs.lang, 'initiativeLine')}</div>
+                  <div className="brand-compound">{t(prefs.lang, 'copyright')}</div>
+                </div>
+              </div>
+              <div className="footer-links-row">
+                <a href="https://shriradhakrishnasharnam-informatics.github.io/" target="_blank" rel="noreferrer">
+                  {t(prefs.lang, 'ecosystemLine')}
+                </a>
+                <span>·</span>
+                <a href="https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-sarvam/" target="_blank" rel="noreferrer">
+                  Shriradhakrishna Sarvam
+                </a>
+                <span>·</span>
+                <a href="https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-pratispardha" target="_blank" rel="noreferrer">
+                  {t(prefs.lang, 'sourceCode')}
+                </a>
               </div>
             </div>
-            <div className="row" style={{ gap: '0.55rem 0.75rem' }}>
+            <div className="footer-youtube-row">
               <a
                 className="footer-channel-link"
                 href="https://www.youtube.com/Shriradhakrishnasharnam"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="YouTube — youtube.com/Shriradhakrishnasharnam"
               >
-                <OfficialChannelIcon size={20} />
-                <span>
-                  <strong>{t(prefs.lang, 'officialChannel')}</strong>
-                  <span className="footer-channel-url">youtube.com/Shriradhakrishnasharnam</span>
-                </span>
-              </a>
-              <span className="hide-xs">·</span>
-              <a href="https://shriradhakrishnasharnam-informatics.github.io/" target="_blank" rel="noreferrer">
-                {t(prefs.lang, 'ecosystemLine')}
-              </a>
-              <span>·</span>
-              <a href="https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-sarvam/" target="_blank" rel="noreferrer">
-                Shriradhakrishna Sarvam
-              </a>
-              <span>·</span>
-              <a href="https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-pratispardha" target="_blank" rel="noreferrer">
-                {t(prefs.lang, 'sourceCode')}
+                <OfficialChannelIcon size={22} />
+                <span className="footer-channel-name">{t(prefs.lang, 'officialChannel')}</span>
+                <span className="footer-channel-sep" aria-hidden="true">·</span>
+                <span className="footer-channel-url">youtube.com/Shriradhakrishnasharnam</span>
               </a>
             </div>
           </footer>
