@@ -1,1 +1,1215 @@
-{"pack_id":"botany-study-guides","title":"Botany (CSIR-UGC NET Life Sciences & Asst. Prof.) — Unit Study Guides","subject":"botany","version":"1.0.0","license":"original-shriradhakrishna-agplv3","guides":[{"id":"bot-guide-u01","subject":"botany","unit_number":1,"unit_code":"Unit 1","title_en":"Plant Systematics, Taxonomy & Angiosperm Families","title_hi":"पादप वर्गिकी एवं आवृतबीजी कुल","summary":"ICN rules, Bentham-Hooker to APG IV, molecular barcodes (*rbcL*, *matK*, *ITS*), and 15 core angiosperm families.","key_concepts":[{"heading":"ICN Nomenclature & Systems","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for ICN Nomenclature & Systems."},{"heading":"Molecular & Chemotaxonomy","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Molecular & Chemotaxonomy."},{"heading":"Floral Formulas & Diagnostics","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Floral Formulas & Diagnostics."},{"heading":"Monocot & Dicot Families","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Monocot & Dicot Families."}],"core_formulas":[{"label":"Key Rule / Equation","expr":"Brassicaceae: $\\oplus K_{2+2}C_4A_{2+4}\\underline{G}_{(2)}$","note":"Core exam anchor."},{"label":"High-Yield Contrast","expr":"Solanaceae: swollen oblique placenta","note":"Frequently tested trap."}],"high_yield_pitfalls":["Tautonyms are prohibited in ICN (botany), permitted in ICZN (zoology).","Verify exceptions (e.g., Oomycetes, Gnetales, Fritillaria, C4 Kranz anatomy)."],"reference_books":["Simpson — Plant Systematics / Singh — Plant Systematics"]},{"id":"bot-guide-u02","subject":"botany","unit_number":2,"unit_code":"Unit 2","title_en":"Lower Plants (Algae, Fungi, Lichens, Bryophytes, Pteridophytes) & Gymnosperms","title_hi":"शैवाल, कवक, ब्रायोफाइट, टेरिडोफाइट एवं अनावृतबीजी","summary":"Fritsch algal classes, fungal classes, bryophyte evolution, pteridophyte stelar progression, and gymnosperms.","key_concepts":[{"heading":"Algae & Fritsch Classification","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Algae & Fritsch Classification."},{"heading":"Fungi, Lichens & Mycorrhiza","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Fungi, Lichens & Mycorrhiza."},{"heading":"Bryophytes & Evolution","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Bryophytes & Evolution."},{"heading":"Pteridophytes & Stelar Theory","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Pteridophytes & Stelar Theory."},{"heading":"Gymnosperms","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Gymnosperms."}],"core_formulas":[{"label":"Key Rule / Equation","expr":"Oomycetes cell wall = cellulose (NOT chitin)","note":"Core exam anchor."},{"label":"High-Yield Contrast","expr":"Cycas = coralloid roots + motile sperms","note":"Frequently tested trap."}],"high_yield_pitfalls":["Do not confuse Bryophyte elaters (diploid) with Equisetum elaters (haploid).","Verify exceptions (e.g., Oomycetes, Gnetales, Fritillaria, C4 Kranz anatomy)."],"reference_books":["Sharma — Textbook of Algae, Fungi, Bryophyta, Pteridophyta & Gymnosperms"]},{"id":"bot-guide-u03","subject":"botany","unit_number":3,"unit_code":"Unit 3","title_en":"Plant Anatomy, Morphogenesis & Embryology","title_hi":"पादप शारीरिकी, आकारिकी विकास एवं भ्रूणविज्ञान","summary":"SAM/RAM CLV3-WUS, ABCDE floral model, anomalous secondary growth, 10 embryo sac types, and endosperm/apomixis.","key_concepts":[{"heading":"SAM/RAM & ABCDE Floral Model","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for SAM/RAM & ABCDE Floral Model."},{"heading":"Anomalous Secondary Growth","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Anomalous Secondary Growth."},{"heading":"Micro/Megasporogenesis & Embryo Sacs","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Micro/Megasporogenesis & Embryo Sacs."},{"heading":"Fertilization, Endosperm & Apomixis","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Fertilization, Endosperm & Apomixis."}],"core_formulas":[{"label":"Key Rule / Equation","expr":"AB=Petal, BC=Stamen, C=Carpel","note":"Core exam anchor."},{"label":"High-Yield Contrast","expr":"Fritillaria endosperm = $5n$","note":"Frequently tested trap."}],"high_yield_pitfalls":["Oenothera produces a $2n$ endosperm instead of $3n$.","Verify exceptions (e.g., Oomycetes, Gnetales, Fritillaria, C4 Kranz anatomy)."],"reference_books":["Bhojwani, Bhatnagar & Dantu — The Embryology of Angiosperms / Fahn — Plant Anatomy"]},{"id":"bot-guide-u04","subject":"botany","unit_number":4,"unit_code":"Unit 4","title_en":"Plant Physiology & Stress Biology","title_hi":"पादप कार्यिकी एवं तनाव जीवविज्ञान","summary":"Water potential, mineral mobility, C3/C4/CAM photosynthesis, nitrogen fixation, phytohormones, and photomorphogenesis.","key_concepts":[{"heading":"Water Potential & Translocation","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Water Potential & Translocation."},{"heading":"Mineral Nutrition & Deficiency","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Mineral Nutrition & Deficiency."},{"heading":"Photosynthesis (C3, C4, CAM) & Respiration","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Photosynthesis (C3, C4, CAM) & Respiration."},{"heading":"Nitrogen Fixation","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Nitrogen Fixation."},{"heading":"Phytohormones & Photomorphogenesis","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Phytohormones & Photomorphogenesis."},{"heading":"Stress Physiology","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Stress Physiology."}],"core_formulas":[{"label":"Key Rule / Equation","expr":"$\\Psi_w = \\Psi_s + \\Psi_p$","note":"Core exam anchor."},{"label":"High-Yield Contrast","expr":"$\\Psi_s = -iCRT$","note":"Frequently tested trap."}],"high_yield_pitfalls":["Mobile nutrients (N, P, K, Mg) show deficiency first in OLDER leaves.","Verify exceptions (e.g., Oomycetes, Gnetales, Fritillaria, C4 Kranz anatomy)."],"reference_books":["Taiz, Zeiger, Møller & Murphy — Plant Physiology & Development"]},{"id":"bot-guide-u05","subject":"botany","unit_number":5,"unit_code":"Unit 5","title_en":"Plant Biochemistry & Secondary Metabolites","title_hi":"पादप जैवरसायन एवं द्वितीयक उपापचयज","summary":"Michaelis-Menten & Lineweaver-Burk kinetics, enzyme inhibition, glyoxylate cycle, terpenes, phenolics, and alkaloids.","key_concepts":[{"heading":"Enzyme Kinetics & Inhibition","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Enzyme Kinetics & Inhibition."},{"heading":"Bioenergetics & Lipid Metabolism","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Bioenergetics & Lipid Metabolism."},{"heading":"Terpenes, Phenolics & Alkaloids","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Terpenes, Phenolics & Alkaloids."}],"core_formulas":[{"label":"Key Rule / Equation","expr":"$v_0 = \\frac{V_{\\max}[S]}{K_m+[S]}$","note":"Core exam anchor."},{"label":"High-Yield Contrast","expr":"$K_m^{\\text{app}}=K_m(1+[I]/K_i)$","note":"Frequently tested trap."}],"high_yield_pitfalls":["Uncompetitive inhibitor gives parallel lines on Lineweaver-Burk plot.","Verify exceptions (e.g., Oomycetes, Gnetales, Fritillaria, C4 Kranz anatomy)."],"reference_books":["Nelson & Cox — Lehninger Principles of Biochemistry"]},{"id":"bot-guide-u06","subject":"botany","unit_number":6,"unit_code":"Unit 6","title_en":"Cell Biology & Molecular Biology of Plants","title_hi":"कोशिका एवं आण्विक पादप जीवविज्ञान","summary":"Plant RNA Pol I–V, organelle genomes, cell wall CesA, plasmodesmata, RdDM (CG/CHG/CHH), miRNA, and CRISPR-Cas9.","key_concepts":[{"heading":"Organelle Genomes & Endosymbiosis","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Organelle Genomes & Endosymbiosis."},{"heading":"Cell Wall, Cytoskeleton & Cell Cycle","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Cell Wall, Cytoskeleton & Cell Cycle."},{"heading":"Transcription, RNA Pol I–V & Splicing","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Transcription, RNA Pol I–V & Splicing."},{"heading":"Epigenetics, RdDM, miRNA & CRISPR","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Epigenetics, RdDM, miRNA & CRISPR."}],"core_formulas":[{"label":"Key Rule / Equation","expr":"Pol IV & V = land-plant RdDM","note":"Core exam anchor."},{"label":"High-Yield Contrast","expr":"Chargaff: $A=T, G=C$","note":"Frequently tested trap."}],"high_yield_pitfalls":["Plant mitochondrial genomes are much larger than animal mtDNA.","Verify exceptions (e.g., Oomycetes, Gnetales, Fritillaria, C4 Kranz anatomy)."],"reference_books":["Alberts / Buchanan, Gruissem & Jones — Biochemistry & Molecular Biology of Plants"]},{"id":"bot-guide-u07","subject":"botany","unit_number":7,"unit_code":"Unit 7","title_en":"Genetics, Cytogenetics & Plant Breeding","title_hi":"आनुवंशिकी, कोशिकानुवंशिकी एवं पादप प्रजनन","summary":"Epistasis ratios, 3-point linkage mapping, interference/CoC, cytoplasmic inheritance, polyploidy, and Hardy-Weinberg.","key_concepts":[{"heading":"Epistasis & Mendelian Ratios","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Epistasis & Mendelian Ratios."},{"heading":"Linkage & 3-Point Test Cross","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Linkage & 3-Point Test Cross."},{"heading":"Cytoplasmic Inheritance & CMS","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Cytoplasmic Inheritance & CMS."},{"heading":"Chromosomal Aberrations & Polyploidy","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Chromosomal Aberrations & Polyploidy."},{"heading":"Hardy-Weinberg & QTL/Breeding","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Hardy-Weinberg & QTL/Breeding."}],"core_formulas":[{"label":"Key Rule / Equation","expr":"$p^2 + 2pq + q^2 = 1$","note":"Core exam anchor."},{"label":"High-Yield Contrast","expr":"$I = 1 - \\text{Obs}/\\text{Exp}$","note":"Frequently tested trap."}],"high_yield_pitfalls":["Sum of every modified dihybrid epistasis ratio equals 16.","Verify exceptions (e.g., Oomycetes, Gnetales, Fritillaria, C4 Kranz anatomy)."],"reference_books":["Gardner, Simmons & Snustad / Strickberger — Genetics"]},{"id":"bot-guide-u08","subject":"botany","unit_number":8,"unit_code":"Unit 8","title_en":"Plant Biotechnology & Tissue Culture","title_hi":"पादप जैवप्रौद्योगिकी एवं ऊतक संवर्धन","summary":"MS medium, Skoog-Miller auxin:cytokinin ratios, *Agrobacterium* Ti *vir* genes, GM crops, and RFLP/RAPD/SSR/AFLP/SNP.","key_concepts":[{"heading":"MS Medium & Morphogenesis","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for MS Medium & Morphogenesis."},{"heading":"Protoplasts, Haploids & Somaclonal","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Protoplasts, Haploids & Somaclonal."},{"heading":"Agrobacterium Ti & Transgenics","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Agrobacterium Ti & Transgenics."},{"heading":"Molecular Markers & Bioinformatics","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Molecular Markers & Bioinformatics."}],"core_formulas":[{"label":"Key Rule / Equation","expr":"PCR: $N = N_0 2^n$","note":"Core exam anchor."},{"label":"High-Yield Contrast","expr":"GUS (destructive) vs GFP (live)","note":"Frequently tested trap."}],"high_yield_pitfalls":["RFLP, SSR, and SNP are co-dominant; RAPD and AFLP are dominant.","Verify exceptions (e.g., Oomycetes, Gnetales, Fritillaria, C4 Kranz anatomy)."],"reference_books":["Slater, Scott & Fowler — Plant Biotechnology / Razdan"]},{"id":"bot-guide-u09","subject":"botany","unit_number":9,"unit_code":"Unit 9","title_en":"Plant Pathology & Applied Microbiology","title_hi":"पादप रोगविज्ञान एवं अनुप्रयुक्त सूक्ष्मजीवविज्ञान","summary":"Disease triangle, PTI/ETI/SAR immunity, major crop pathogens, biocontrol, viroids, and phytoplasmas.","key_concepts":[{"heading":"Disease Triangle & Koch's Postulates","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Disease Triangle & Koch's Postulates."},{"heading":"PTI/ETI, R-Genes & SAR","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for PTI/ETI, R-Genes & SAR."},{"heading":"Major Crop Diseases & Causal Agents","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Major Crop Diseases & Causal Agents."},{"heading":"Biocontrol, Viroids & Prions","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Biocontrol, Viroids & Prions."}],"core_formulas":[{"label":"Key Rule / Equation","expr":"SAR = SA + NPR1 → PR genes","note":"Core exam anchor."},{"label":"High-Yield Contrast","expr":"Phytoplasma = wall-less (tetracycline)","note":"Frequently tested trap."}],"high_yield_pitfalls":["Late blight of potato (*Phytophthora*) is an oomycete, NOT a true fungus.","Verify exceptions (e.g., Oomycetes, Gnetales, Fritillaria, C4 Kranz anatomy)."],"reference_books":["Agrios — Plant Pathology / Mehrotra"]},{"id":"bot-guide-u10","subject":"botany","unit_number":10,"unit_code":"Unit 10","title_en":"Plant Ecology, Phytogeography, Evolution & Economic Botany","title_hi":"पारिस्थितिकी, पादप भूगोल एवं आर्थिक वनस्पतिविज्ञान","summary":"Lindeman 10% law, GPP/NPP, succession, r/K selection, India's 4 hotspots, IUCN categories, Vavilov centers, economic botany.","key_concepts":[{"heading":"Pyramids, Productivity & Energy Flow","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Pyramids, Productivity & Energy Flow."},{"heading":"Succession, r/K & Lotka-Volterra","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Succession, r/K & Lotka-Volterra."},{"heading":"Biodiversity Hotspots & IUCN","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Biodiversity Hotspots & IUCN."},{"heading":"Vavilov Centers & Economic Botany","content":"High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Vavilov Centers & Economic Botany."}],"core_formulas":[{"label":"Key Rule / Equation","expr":"$\\text{GPP} = \\text{NPP} + R$","note":"Core exam anchor."},{"label":"High-Yield Contrast","expr":"$E_n = E_1 \\cdot 0.1^{n-1}$","note":"Frequently tested trap."}],"high_yield_pitfalls":["Cotton fiber is seed-coat epidermis; jute fiber is secondary phloem bast.","Verify exceptions (e.g., Oomycetes, Gnetales, Fritillaria, C4 Kranz anatomy)."],"reference_books":["Odum — Fundamentals of Ecology / Verma & Agarwal"]}]}
+{
+  "pack_id": "botany-study-guides",
+  "title": "Botany (CSIR-UGC NET Life Sciences & Asst. Prof.) — Unit Study Guides",
+  "subject": "botany",
+  "version": "1.0.0",
+  "license": "original-shriradhakrishna-agplv3",
+  "guides": [
+    {
+      "id": "bot-guide-u01",
+      "subject": "botany",
+      "unit_number": 1,
+      "unit_code": "Unit 1",
+      "title_en": "Plant Systematics, Taxonomy & Angiosperm Families",
+      "title_hi": "पादप वर्गिकी एवं आवृतबीजी कुल",
+      "summary": "ICN rules, Bentham-Hooker to APG IV, molecular barcodes (*rbcL*, *matK*, *ITS*), and 15 core angiosperm families.",
+      "key_concepts": [
+        {
+          "heading": "ICN Nomenclature & Systems",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for ICN Nomenclature & Systems."
+        },
+        {
+          "heading": "Molecular & Chemotaxonomy",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Molecular & Chemotaxonomy."
+        },
+        {
+          "heading": "Floral Formulas & Diagnostics",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Floral Formulas & Diagnostics."
+        },
+        {
+          "heading": "Monocot & Dicot Families",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Monocot & Dicot Families."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Key Rule / Equation",
+          "expr": "Brassicaceae: $\\oplus K_{2+2}C_4A_{2+4}\\underline{G}_{(2)}$",
+          "note": "Core exam anchor."
+        },
+        {
+          "label": "High-Yield Contrast",
+          "expr": "Solanaceae: swollen oblique placenta",
+          "note": "Frequently tested trap."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Tautonyms are prohibited in ICN (botany), permitted in ICZN (zoology).",
+        "Verify exceptions (e.g., Oomycetes, Gnetales, Fritillaria, C4 Kranz anatomy)."
+      ],
+      "reference_books": [
+        "Simpson — Plant Systematics / Singh — Plant Systematics"
+      ],
+      "title_sa": "पादप-वर्गिकी आवृतबीजी-कुलानि च",
+      "summary_hi": "ICN rules, Bentham-Hooker to APG IV, molecular barcodes (*rbcL*, *matK*, *ITS*), and 15 core angiosperm families.",
+      "summary_sa": "ICN rules, Bentham-Hooker to APG IV, molecular barcodes (*rbcL*, *matK*, *ITS*), and 15 core angiosperm families.",
+      "key_concepts_hi": [
+        {
+          "heading": "ICN नामकरण एवं वर्गीकरण प्रणालियाँ",
+          "content": "ICN नामकरण एवं वर्गीकरण प्रणालियाँ — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "आण्विक एवं रसायन वर्गिकी",
+          "content": "आण्विक एवं रसायन वर्गिकी — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "पुष्प सूत्र एवं नैदानिक लक्षण",
+          "content": "पुष्प सूत्र एवं नैदानिक लक्षण — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "एकबीजपत्री एवं द्विबीजपत्री कुल",
+          "content": "एकबीजपत्री एवं द्विबीजपत्री कुल — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "ICN नामकरणं वर्गीकरण-प्रणालयश्च",
+          "content": "ICN नामकरणं वर्गीकरण-प्रणालयश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "आण्विक-रसायन-वर्गिकी",
+          "content": "आण्विक-रसायन-वर्गिकी — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "पुष्प-सूत्राणि नैदानिक-लक्षणानि च",
+          "content": "पुष्प-सूत्राणि नैदानिक-लक्षणानि च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "एकबीजपत्री-द्विबीजपत्री-कुलानि",
+          "content": "एकबीजपत्री-द्विबीजपत्री-कुलानि — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मुख्य नियम / समीकरण",
+          "expr": "Brassicaceae: $\\oplus K_{2+2}C_4A_{2+4}\\underline{G}_{(2)}$",
+          "note": "परीक्षा का मुख्य आधार।"
+        },
+        {
+          "label": "उच्च-महत्व तुलना",
+          "expr": "Solanaceae: swollen oblique placenta",
+          "note": "बार-बार पूछा जाने वाला त्रुटि-बिन्दु।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मुख्य-नियमः / समीकरणम्",
+          "expr": "Brassicaceae: $\\oplus K_{2+2}C_4A_{2+4}\\underline{G}_{(2)}$",
+          "note": "परीक्षायाः मुख्यः आधारः।"
+        },
+        {
+          "label": "प्रमुख-तुलना",
+          "expr": "Solanaceae: swollen oblique placenta",
+          "note": "बहुधा पृष्टः त्रुटि-बिन्दुः।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "टॉटोनिम ICN (वनस्पतिविज्ञान) में वर्जित और ICZN (प्राणिविज्ञान) में अनुमत हैं।",
+        "अपवाद सत्यापित करें (जैसे ऊमाइसिटीज़, नीटेल्स, फ्रिटिलेरिया, C4 क्रैंज़ शारीरिकी)।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "टॉटोनिमानि ICN (वनस्पतिशास्त्रे) वर्जितानि, ICZN (प्राणिशास्त्रे) अनुमतानि।",
+        "अपवादान् सत्यापयतु (यथा ऊमाइसिटीज़, नीटेल्स्, फ्रिटिलेरिया, C4 क्रैन्ज्-शारीरिकी)।"
+      ]
+    },
+    {
+      "id": "bot-guide-u02",
+      "subject": "botany",
+      "unit_number": 2,
+      "unit_code": "Unit 2",
+      "title_en": "Lower Plants (Algae, Fungi, Lichens, Bryophytes, Pteridophytes) & Gymnosperms",
+      "title_hi": "शैवाल, कवक, ब्रायोफाइट, टेरिडोफाइट एवं अनावृतबीजी",
+      "summary": "Fritsch algal classes, fungal classes, bryophyte evolution, pteridophyte stelar progression, and gymnosperms.",
+      "key_concepts": [
+        {
+          "heading": "Algae & Fritsch Classification",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Algae & Fritsch Classification."
+        },
+        {
+          "heading": "Fungi, Lichens & Mycorrhiza",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Fungi, Lichens & Mycorrhiza."
+        },
+        {
+          "heading": "Bryophytes & Evolution",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Bryophytes & Evolution."
+        },
+        {
+          "heading": "Pteridophytes & Stelar Theory",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Pteridophytes & Stelar Theory."
+        },
+        {
+          "heading": "Gymnosperms",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Gymnosperms."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Key Rule / Equation",
+          "expr": "Oomycetes cell wall = cellulose (NOT chitin)",
+          "note": "Core exam anchor."
+        },
+        {
+          "label": "High-Yield Contrast",
+          "expr": "Cycas = coralloid roots + motile sperms",
+          "note": "Frequently tested trap."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Do not confuse Bryophyte elaters (diploid) with Equisetum elaters (haploid).",
+        "Verify exceptions (e.g., Oomycetes, Gnetales, Fritillaria, C4 Kranz anatomy)."
+      ],
+      "reference_books": [
+        "Sharma — Textbook of Algae, Fungi, Bryophyta, Pteridophyta & Gymnosperms"
+      ],
+      "title_sa": "शैवाल-कवक-ब्रायोफाइट-टेरिडोफाइट-अनावृतबीजिनः",
+      "summary_hi": "Fritsch algal classes, fungal classes, bryophyte evolution, pteridophyte stelar progression, and gymnosperms.",
+      "summary_sa": "Fritsch algal classes, fungal classes, bryophyte evolution, pteridophyte stelar progression, and gymnosperms.",
+      "key_concepts_hi": [
+        {
+          "heading": "शैवाल एवं फ्रिट्श वर्गीकरण",
+          "content": "शैवाल एवं फ्रिट्श वर्गीकरण — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "कवक, लाइकेन एवं कवकजाल (माइकोराइजा)",
+          "content": "कवक, लाइकेन एवं कवकजाल (माइकोराइजा) — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "ब्रायोफाइट एवं उद्विकास",
+          "content": "ब्रायोफाइट एवं उद्विकास — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "टेरिडोफाइट एवं रंभ सिद्धान्त",
+          "content": "टेरिडोफाइट एवं रंभ सिद्धान्त — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "अनावृतबीजी पादप",
+          "content": "अनावृतबीजी पादप — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "शैवालाः फ्रिट्श-वर्गीकरणञ्च",
+          "content": "शैवालाः फ्रिट्श-वर्गीकरणञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "कवकाः शैवाकाः कवकमूलानि च",
+          "content": "कवकाः शैवाकाः कवकमूलानि च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "ब्रायोफाइटाः उद्‌विकासश्च",
+          "content": "ब्रायोफाइटाः उद्‌विकासश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "टेरिडोफाइटाः रम्भ-सिद्धान्तश्च",
+          "content": "टेरिडोफाइटाः रम्भ-सिद्धान्तश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "अनावृतबीजिनः",
+          "content": "अनावृतबीजिनः — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मुख्य नियम / समीकरण",
+          "expr": "Oomycetes cell wall = cellulose (NOT chitin)",
+          "note": "परीक्षा का मुख्य आधार।"
+        },
+        {
+          "label": "उच्च-महत्व तुलना",
+          "expr": "Cycas = coralloid roots + motile sperms",
+          "note": "बार-बार पूछा जाने वाला त्रुटि-बिन्दु।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मुख्य-नियमः / समीकरणम्",
+          "expr": "Oomycetes cell wall = cellulose (NOT chitin)",
+          "note": "परीक्षायाः मुख्यः आधारः।"
+        },
+        {
+          "label": "प्रमुख-तुलना",
+          "expr": "Cycas = coralloid roots + motile sperms",
+          "note": "बहुधा पृष्टः त्रुटि-बिन्दुः।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "ब्रायोफाइट इलेटर्स (द्विगुणित) और इक्विसेटम इलेटर्स (अगुणित) में भ्रमित न हों।",
+        "अपवाद सत्यापित करें (जैसे ऊमाइसिटीज़, नीटेल्स, फ्रिटिलेरिया, C4 क्रैंज़ शारीरिकी)।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "ब्रायोफाइट्-इलेटरैः (द्विगुणितैः) सह इक्विसेटम्-इलेटरेषु (अगुणितेषु) मा भ्रमतु।",
+        "अपवादान् सत्यापयतु (यथा ऊमाइसिटीज़, नीटेल्स्, फ्रिटिलेरिया, C4 क्रैन्ज्-शारीरिकी)।"
+      ]
+    },
+    {
+      "id": "bot-guide-u03",
+      "subject": "botany",
+      "unit_number": 3,
+      "unit_code": "Unit 3",
+      "title_en": "Plant Anatomy, Morphogenesis & Embryology",
+      "title_hi": "पादप शारीरिकी, आकारिकी विकास एवं भ्रूणविज्ञान",
+      "summary": "SAM/RAM CLV3-WUS, ABCDE floral model, anomalous secondary growth, 10 embryo sac types, and endosperm/apomixis.",
+      "key_concepts": [
+        {
+          "heading": "SAM/RAM & ABCDE Floral Model",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for SAM/RAM & ABCDE Floral Model."
+        },
+        {
+          "heading": "Anomalous Secondary Growth",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Anomalous Secondary Growth."
+        },
+        {
+          "heading": "Micro/Megasporogenesis & Embryo Sacs",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Micro/Megasporogenesis & Embryo Sacs."
+        },
+        {
+          "heading": "Fertilization, Endosperm & Apomixis",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Fertilization, Endosperm & Apomixis."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Key Rule / Equation",
+          "expr": "AB=Petal, BC=Stamen, C=Carpel",
+          "note": "Core exam anchor."
+        },
+        {
+          "label": "High-Yield Contrast",
+          "expr": "Fritillaria endosperm = $5n$",
+          "note": "Frequently tested trap."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Oenothera produces a $2n$ endosperm instead of $3n$.",
+        "Verify exceptions (e.g., Oomycetes, Gnetales, Fritillaria, C4 Kranz anatomy)."
+      ],
+      "reference_books": [
+        "Bhojwani, Bhatnagar & Dantu — The Embryology of Angiosperms / Fahn — Plant Anatomy"
+      ],
+      "title_sa": "पादप-शारीरिकी भ्रूणविज्ञानञ्च",
+      "summary_hi": "SAM/RAM CLV3-WUS, ABCDE floral model, anomalous secondary growth, 10 भ्रूणकोश types, and endosperm/apomixis.",
+      "summary_sa": "SAM/RAM CLV3-WUS, ABCDE floral model, anomalous secondary growth, 10 भ्रूणकोशः types, and endosperm/apomixis.",
+      "key_concepts_hi": [
+        {
+          "heading": "SAM/RAM एवं ABCDE पुष्पीय मॉडल",
+          "content": "SAM/RAM एवं ABCDE पुष्पीय मॉडल — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "असामान्य द्वितीयक वृद्धि",
+          "content": "असामान्य द्वितीयक वृद्धि — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "लघु/गुरुबीजाणुजनन एवं भ्रूणकोश",
+          "content": "लघु/गुरुबीजाणुजनन एवं भ्रूणकोश — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "निषेचन, भ्रूणपोष एवं असंगजनन",
+          "content": "निषेचन, भ्रूणपोष एवं असंगजनन — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "SAM/RAM तथा ABCDE पुष्प-प्रतिरूपम्",
+          "content": "SAM/RAM तथा ABCDE पुष्प-प्रतिरूपम् — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "असामान्य-द्वितीयक-वृद्धिः",
+          "content": "असामान्य-द्वितीयक-वृद्धिः — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "लघु-गुरु-बीजाणुजननं भ्रूणकोशाश्च",
+          "content": "लघु-गुरु-बीजाणुजननं भ्रूणकोशाश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "निषेचनं भ्रूणपोषः असङ्गजननञ्च",
+          "content": "निषेचनं भ्रूणपोषः असङ्गजननञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मुख्य नियम / समीकरण",
+          "expr": "AB=Petal, BC=Stamen, C=Carpel",
+          "note": "परीक्षा का मुख्य आधार।"
+        },
+        {
+          "label": "उच्च-महत्व तुलना",
+          "expr": "Fritillaria endosperm = $5n$",
+          "note": "बार-बार पूछा जाने वाला त्रुटि-बिन्दु।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मुख्य-नियमः / समीकरणम्",
+          "expr": "AB=Petal, BC=Stamen, C=Carpel",
+          "note": "परीक्षायाः मुख्यः आधारः।"
+        },
+        {
+          "label": "प्रमुख-तुलना",
+          "expr": "Fritillaria endosperm = $5n$",
+          "note": "बहुधा पृष्टः त्रुटि-बिन्दुः।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "ओनोथेरा $3n$ के स्थान पर $2n$ भ्रूणपोष उत्पन्न करता है।",
+        "अपवाद सत्यापित करें (जैसे ऊमाइसिटीज़, नीटेल्स, फ्रिटिलेरिया, C4 क्रैंज़ शारीरिकी)।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "ओनोथेरा $3n$ स्थाने $2n$ भ्रूणपोषम् उत्पादयति।",
+        "अपवादान् सत्यापयतु (यथा ऊमाइसिटीज़, नीटेल्स्, फ्रिटिलेरिया, C4 क्रैन्ज्-शारीरिकी)।"
+      ]
+    },
+    {
+      "id": "bot-guide-u04",
+      "subject": "botany",
+      "unit_number": 4,
+      "unit_code": "Unit 4",
+      "title_en": "Plant Physiology & Stress Biology",
+      "title_hi": "पादप कार्यिकी एवं तनाव जीवविज्ञान",
+      "summary": "Water potential, mineral mobility, C3/C4/CAM photosynthesis, nitrogen fixation, phytohormones, and photomorphogenesis.",
+      "key_concepts": [
+        {
+          "heading": "Water Potential & Translocation",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Water Potential & Translocation."
+        },
+        {
+          "heading": "Mineral Nutrition & Deficiency",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Mineral Nutrition & Deficiency."
+        },
+        {
+          "heading": "Photosynthesis (C3, C4, CAM) & Respiration",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Photosynthesis (C3, C4, CAM) & Respiration."
+        },
+        {
+          "heading": "Nitrogen Fixation",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Nitrogen Fixation."
+        },
+        {
+          "heading": "Phytohormones & Photomorphogenesis",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Phytohormones & Photomorphogenesis."
+        },
+        {
+          "heading": "Stress Physiology",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Stress Physiology."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Key Rule / Equation",
+          "expr": "$\\Psi_w = \\Psi_s + \\Psi_p$",
+          "note": "Core exam anchor."
+        },
+        {
+          "label": "High-Yield Contrast",
+          "expr": "$\\Psi_s = -iCRT$",
+          "note": "Frequently tested trap."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Mobile nutrients (N, P, K, Mg) show deficiency first in OLDER leaves.",
+        "Verify exceptions (e.g., Oomycetes, Gnetales, Fritillaria, C4 Kranz anatomy)."
+      ],
+      "reference_books": [
+        "Taiz, Zeiger, Møller & Murphy — Plant Physiology & Development"
+      ],
+      "title_sa": "पादप-कार्यिकी तनाव-जीवविज्ञानञ्च",
+      "summary_hi": "Water potential, mineral mobility, C3/C4/CAM photosynthesis, nitrogen fixation, phytohormones, and photomorphogenesis.",
+      "summary_sa": "Water potential, mineral mobility, C3/C4/CAM photosynthesis, nitrogen fixation, phytohormones, and photomorphogenesis.",
+      "key_concepts_hi": [
+        {
+          "heading": "जल विभव एवं स्थानांतरण",
+          "content": "जल विभव एवं स्थानांतरण — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "खनिज पोषण एवं हीनता लक्षण",
+          "content": "खनिज पोषण एवं हीनता लक्षण — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "प्रकाश संश्लेषण (C3, C4, CAM) एवं श्वसन",
+          "content": "प्रकाश संश्लेषण (C3, C4, CAM) एवं श्वसन — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "नाइट्रोजन स्थिरीकरण",
+          "content": "नाइट्रोजन स्थिरीकरण — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "पादप हार्मोन एवं प्रकाश-आकारिकी विकास",
+          "content": "पादप हार्मोन एवं प्रकाश-आकारिकी विकास — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "तनाव कार्यिकी",
+          "content": "तनाव कार्यिकी — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "जल-विभवः स्थानान्तरणञ्च",
+          "content": "जल-विभवः स्थानान्तरणञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "खनिज-पोषणं न्यूनता-लक्षणानि च",
+          "content": "खनिज-पोषणं न्यूनता-लक्षणानि च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "प्रकाश-संश्लेषणं श्वसनञ्च",
+          "content": "प्रकाश-संश्लेषणं श्वसनञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "नाइट्रोजन्-स्थिरीकरणम्",
+          "content": "नाइट्रोजन्-स्थिरीकरणम् — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "पादप-हार्मोनाः प्रकाश-विकासश्च",
+          "content": "पादप-हार्मोनाः प्रकाश-विकासश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "तनाव-कार्यिकी",
+          "content": "तनाव-कार्यिकी — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मुख्य नियम / समीकरण",
+          "expr": "$\\Psi_w = \\Psi_s + \\Psi_p$",
+          "note": "परीक्षा का मुख्य आधार।"
+        },
+        {
+          "label": "उच्च-महत्व तुलना",
+          "expr": "$\\Psi_s = -iCRT$",
+          "note": "बार-बार पूछा जाने वाला त्रुटि-बिन्दु।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मुख्य-नियमः / समीकरणम्",
+          "expr": "$\\Psi_w = \\Psi_s + \\Psi_p$",
+          "note": "परीक्षायाः मुख्यः आधारः।"
+        },
+        {
+          "label": "प्रमुख-तुलना",
+          "expr": "$\\Psi_s = -iCRT$",
+          "note": "बहुधा पृष्टः त्रुटि-बिन्दुः।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "गतिशील पोषक तत्व (N, P, K, Mg) पहले पुरानी पत्तियों में हीनता दिखाते हैं।",
+        "अपवाद सत्यापित करें (जैसे ऊमाइसिटीज़, नीटेल्स, फ्रिटिलेरिया, C4 क्रैंज़ शारीरिकी)।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "गतिशील-पोषकतत्त्वानि (N, P, K, Mg) प्रथमं जीर्णपत्रेषु न्यूनतां दर्शयन्ति।",
+        "अपवादान् सत्यापयतु (यथा ऊमाइसिटीज़, नीटेल्स्, फ्रिटिलेरिया, C4 क्रैन्ज्-शारीरिकी)।"
+      ]
+    },
+    {
+      "id": "bot-guide-u05",
+      "subject": "botany",
+      "unit_number": 5,
+      "unit_code": "Unit 5",
+      "title_en": "Plant Biochemistry & Secondary Metabolites",
+      "title_hi": "पादप जैवरसायन एवं द्वितीयक उपापचयज",
+      "summary": "Michaelis-Menten & Lineweaver-Burk kinetics, enzyme inhibition, glyoxylate cycle, terpenes, phenolics, and alkaloids.",
+      "key_concepts": [
+        {
+          "heading": "Enzyme Kinetics & Inhibition",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Enzyme Kinetics & Inhibition."
+        },
+        {
+          "heading": "Bioenergetics & Lipid Metabolism",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Bioenergetics & Lipid Metabolism."
+        },
+        {
+          "heading": "Terpenes, Phenolics & Alkaloids",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Terpenes, Phenolics & Alkaloids."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Key Rule / Equation",
+          "expr": "$v_0 = \\frac{V_{\\max}[S]}{K_m+[S]}$",
+          "note": "Core exam anchor."
+        },
+        {
+          "label": "High-Yield Contrast",
+          "expr": "$K_m^{\\text{app}}=K_m(1+[I]/K_i)$",
+          "note": "Frequently tested trap."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Uncompetitive inhibitor gives parallel lines on Lineweaver-Burk plot.",
+        "Verify exceptions (e.g., Oomycetes, Gnetales, Fritillaria, C4 Kranz anatomy)."
+      ],
+      "reference_books": [
+        "Nelson & Cox — Lehninger Principles of Biochemistry"
+      ],
+      "title_sa": "पादप-जैवरसायनं द्वितीयक-द्रव्याणि च",
+      "summary_hi": "Michaelis-Menten & Lineweaver-Burk kinetics, enzyme inhibition, glyoxylate cycle, terpenes, phenolics, and alkaloids.",
+      "summary_sa": "Michaelis-Menten & Lineweaver-Burk kinetics, enzyme inhibition, glyoxylate cycle, terpenes, phenolics, and alkaloids.",
+      "key_concepts_hi": [
+        {
+          "heading": "एन्ज़ाइम बलगतिकी एवं संदमन",
+          "content": "एन्ज़ाइम बलगतिकी एवं संदमन — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "जैवऊर्जाविज्ञान एवं लिपिड उपापचय",
+          "content": "जैवऊर्जाविज्ञान एवं लिपिड उपापचय — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "टर्पीन, फीनोलिक एवं ऐल्कैलॉइड",
+          "content": "टर्पीन, फीनोलिक एवं ऐल्कैलॉइड — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "एन्जाइम-बलगतिकी संदमनञ्च",
+          "content": "एन्जाइम-बलगतिकी संदमनञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "जैव-ऊर्जाविज्ञानं वसा-उपापचयश्च",
+          "content": "जैव-ऊर्जाविज्ञानं वसा-उपापचयश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "टर्पीन्-फीनोलिक्-ऐल्कैलॉइडाः",
+          "content": "टर्पीन्-फीनोलिक्-ऐल्कैलॉइडाः — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मुख्य नियम / समीकरण",
+          "expr": "$v_0 = \\frac{V_{\\max}[S]}{K_m+[S]}$",
+          "note": "परीक्षा का मुख्य आधार।"
+        },
+        {
+          "label": "उच्च-महत्व तुलना",
+          "expr": "$K_m^{\\text{app}}=K_m(1+[I]/K_i)$",
+          "note": "बार-बार पूछा जाने वाला त्रुटि-बिन्दु।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मुख्य-नियमः / समीकरणम्",
+          "expr": "$v_0 = \\frac{V_{\\max}[S]}{K_m+[S]}$",
+          "note": "परीक्षायाः मुख्यः आधारः।"
+        },
+        {
+          "label": "प्रमुख-तुलना",
+          "expr": "$K_m^{\\text{app}}=K_m(1+[I]/K_i)$",
+          "note": "बहुधा पृष्टः त्रुटि-बिन्दुः।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "अप्रतिस्पर्धी संदमक लाइनवीवर-बर्क आरेख पर समानांतर रेखाएँ देता है।",
+        "अपवाद सत्यापित करें (जैसे ऊमाइसिटीज़, नीटेल्स, फ्रिटिलेरिया, C4 क्रैंज़ शारीरिकी)।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "अप्रतिस्पर्धी-संदमकः लाइनवीवर्-बर्क्-आरेखे समानान्तर-रेखाः ददाति।",
+        "अपवादान् सत्यापयतु (यथा ऊमाइसिटीज़, नीटेल्स्, फ्रिटिलेरिया, C4 क्रैन्ज्-शारीरिकी)।"
+      ]
+    },
+    {
+      "id": "bot-guide-u06",
+      "subject": "botany",
+      "unit_number": 6,
+      "unit_code": "Unit 6",
+      "title_en": "Cell Biology & Molecular Biology of Plants",
+      "title_hi": "कोशिका एवं आण्विक पादप जीवविज्ञान",
+      "summary": "Plant RNA Pol I–V, organelle genomes, cell wall CesA, plasmodesmata, RdDM (CG/CHG/CHH), miRNA, and CRISPR-Cas9.",
+      "key_concepts": [
+        {
+          "heading": "Organelle Genomes & Endosymbiosis",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Organelle Genomes & Endosymbiosis."
+        },
+        {
+          "heading": "Cell Wall, Cytoskeleton & Cell Cycle",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Cell Wall, Cytoskeleton & Cell Cycle."
+        },
+        {
+          "heading": "Transcription, RNA Pol I–V & Splicing",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Transcription, RNA Pol I–V & Splicing."
+        },
+        {
+          "heading": "Epigenetics, RdDM, miRNA & CRISPR",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Epigenetics, RdDM, miRNA & CRISPR."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Key Rule / Equation",
+          "expr": "Pol IV & V = land-plant RdDM",
+          "note": "Core exam anchor."
+        },
+        {
+          "label": "High-Yield Contrast",
+          "expr": "Chargaff: $A=T, G=C$",
+          "note": "Frequently tested trap."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Plant mitochondrial genomes are much larger than animal mtDNA.",
+        "Verify exceptions (e.g., Oomycetes, Gnetales, Fritillaria, C4 Kranz anatomy)."
+      ],
+      "reference_books": [
+        "Alberts / Buchanan, Gruissem & Jones — Biochemistry & Molecular Biology of Plants"
+      ],
+      "title_sa": "कोशिका-आण्विक-पादप-जीवविज्ञानम्",
+      "summary_hi": "Plant RNA Pol I–V, organelle genomes, cell wall CesA, plasmodesmata, RdDM (CG/CHG/CHH), miRNA, and CRISPR-Cas9.",
+      "summary_sa": "Plant RNA Pol I–V, organelle genomes, cell wall CesA, plasmodesmata, RdDM (CG/CHG/CHH), miRNA, and CRISPR-Cas9.",
+      "key_concepts_hi": [
+        {
+          "heading": "कोशिकांग जीनोम एवं अंतःसहजीवन",
+          "content": "कोशिकांग जीनोम एवं अंतःसहजीवन — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "कोशिका भित्ति, कोशिकाकंकाल एवं कोशिका चक्र",
+          "content": "कोशिका भित्ति, कोशिकाकंकाल एवं कोशिका चक्र — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "अनुलेखन, RNA पॉलीमरेज़ I–V एवं स्प्लाइसिंग",
+          "content": "अनुलेखन, RNA पॉलीमरेज़ I–V एवं स्प्लाइसिंग — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "एपिजेनेटिक्स, RdDM, miRNA एवं CRISPR",
+          "content": "एपिजेनेटिक्स, RdDM, miRNA एवं CRISPR — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "कोशिकाङ्ग-जीनोमः अन्तःसहजीवनञ्च",
+          "content": "कोशिकाङ्ग-जीनोमः अन्तःसहजीवनञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "कोशिकाभित्तिः कोशिकाचक्रञ्च",
+          "content": "कोशिकाभित्तिः कोशिकाचक्रञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "अनुलेखनं RNA पॉलीमरेज़ च",
+          "content": "अनुलेखनं RNA पॉलीमरेज़ च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "अधि-आनुवंशिकी miRNA CRISPR च",
+          "content": "अधि-आनुवंशिकी miRNA CRISPR च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मुख्य नियम / समीकरण",
+          "expr": "Pol IV & V = land-plant RdDM",
+          "note": "परीक्षा का मुख्य आधार।"
+        },
+        {
+          "label": "उच्च-महत्व तुलना",
+          "expr": "Chargaff: $A=T, G=C$",
+          "note": "बार-बार पूछा जाने वाला त्रुटि-बिन्दु।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मुख्य-नियमः / समीकरणम्",
+          "expr": "Pol IV & V = land-plant RdDM",
+          "note": "परीक्षायाः मुख्यः आधारः।"
+        },
+        {
+          "label": "प्रमुख-तुलना",
+          "expr": "Chargaff: $A=T, G=C$",
+          "note": "बहुधा पृष्टः त्रुटि-बिन्दुः।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "पादप माइटोकॉन्ड्रियल जीनोम प्राणी mtDNA की तुलना में बहुत बड़े होते हैं।",
+        "अपवाद सत्यापित करें (जैसे ऊमाइसिटीज़, नीटेल्स, फ्रिटिलेरिया, C4 क्रैंज़ शारीरिकी)।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "पादप-माइटोकॉण्ड्रियल्-जीनोमाः प्राणि-mtDNA अपेक्षया महत्तरं भवन्ति।",
+        "अपवादान् सत्यापयतु (यथा ऊमाइसिटीज़, नीटेल्स्, फ्रिटिलेरिया, C4 क्रैन्ज्-शारीरिकी)।"
+      ]
+    },
+    {
+      "id": "bot-guide-u07",
+      "subject": "botany",
+      "unit_number": 7,
+      "unit_code": "Unit 7",
+      "title_en": "Genetics, Cytogenetics & Plant Breeding",
+      "title_hi": "आनुवंशिकी, कोशिकानुवंशिकी एवं पादप प्रजनन",
+      "summary": "Epistasis ratios, 3-point linkage mapping, interference/CoC, cytoplasmic inheritance, polyploidy, and Hardy-Weinberg.",
+      "key_concepts": [
+        {
+          "heading": "Epistasis & Mendelian Ratios",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Epistasis & Mendelian Ratios."
+        },
+        {
+          "heading": "Linkage & 3-Point Test Cross",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Linkage & 3-Point Test Cross."
+        },
+        {
+          "heading": "Cytoplasmic Inheritance & CMS",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Cytoplasmic Inheritance & CMS."
+        },
+        {
+          "heading": "Chromosomal Aberrations & Polyploidy",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Chromosomal Aberrations & Polyploidy."
+        },
+        {
+          "heading": "Hardy-Weinberg & QTL/Breeding",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Hardy-Weinberg & QTL/Breeding."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Key Rule / Equation",
+          "expr": "$p^2 + 2pq + q^2 = 1$",
+          "note": "Core exam anchor."
+        },
+        {
+          "label": "High-Yield Contrast",
+          "expr": "$I = 1 - \\text{Obs}/\\text{Exp}$",
+          "note": "Frequently tested trap."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Sum of every modified dihybrid epistasis ratio equals 16.",
+        "Verify exceptions (e.g., Oomycetes, Gnetales, Fritillaria, C4 Kranz anatomy)."
+      ],
+      "reference_books": [
+        "Gardner, Simmons & Snustad / Strickberger — Genetics"
+      ],
+      "title_sa": "आनुवंशिकी पादप-प्रजननञ्च",
+      "summary_hi": "Epistasis ratios, 3-point linkage mapping, interference/CoC, cytoplasmic inheritance, polyploidy, and Hardy-Weinberg.",
+      "summary_sa": "Epistasis ratios, 3-point linkage mapping, interference/CoC, cytoplasmic inheritance, polyploidy, and Hardy-Weinberg.",
+      "key_concepts_hi": [
+        {
+          "heading": "प्रबलता (एपिस्टैसिस) एवं मेंडेलियन अनुपात",
+          "content": "प्रबलता (एपिस्टैसिस) एवं मेंडेलियन अनुपात — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "सहलग्नता एवं त्रि-बिन्दु परीक्षण संकरण",
+          "content": "सहलग्नता एवं त्रि-बिन्दु परीक्षण संकरण — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "कोशिकाद्रव्यी वंशागति एवं CMS",
+          "content": "कोशिकाद्रव्यी वंशागति एवं CMS — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "गुणसूत्र विपथन एवं बहुगुणिता",
+          "content": "गुणसूत्र विपथन एवं बहुगुणिता — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "हार्डी-वाइनबर्ग एवं QTL/प्रजनन",
+          "content": "हार्डी-वाइनबर्ग एवं QTL/प्रजनन — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "प्रबलता मेण्डेलियन्-अनुपाताश्च",
+          "content": "प्रबलता मेण्डेलियन्-अनुपाताश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "सहलग्नता त्रिबिन्दु-परीक्षण-संकरणञ्च",
+          "content": "सहलग्नता त्रिबिन्दु-परीक्षण-संकरणञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "कोशिकाद्रव्यी-वंशागतिः CMS च",
+          "content": "कोशिकाद्रव्यी-वंशागतिः CMS च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "गुणसूत्र-विपथनं बहुगुणिता च",
+          "content": "गुणसूत्र-विपथनं बहुगुणिता च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "हार्डी-वाइनबर्गः पादप-प्रजननञ्च",
+          "content": "हार्डी-वाइनबर्गः पादप-प्रजननञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मुख्य नियम / समीकरण",
+          "expr": "$p^2 + 2pq + q^2 = 1$",
+          "note": "परीक्षा का मुख्य आधार।"
+        },
+        {
+          "label": "उच्च-महत्व तुलना",
+          "expr": "$I = 1 - \\text{Obs}/\\text{Exp}$",
+          "note": "बार-बार पूछा जाने वाला त्रुटि-बिन्दु।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मुख्य-नियमः / समीकरणम्",
+          "expr": "$p^2 + 2pq + q^2 = 1$",
+          "note": "परीक्षायाः मुख्यः आधारः।"
+        },
+        {
+          "label": "प्रमुख-तुलना",
+          "expr": "$I = 1 - \\text{Obs}/\\text{Exp}$",
+          "note": "बहुधा पृष्टः त्रुटि-बिन्दुः।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "प्रत्येक रूपांतरित द्विसंकर प्रबलता अनुपात का योग 16 होता है।",
+        "अपवाद सत्यापित करें (जैसे ऊमाइसिटीज़, नीटेल्स, फ्रिटिलेरिया, C4 क्रैंज़ शारीरिकी)।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "प्रत्येकस्य रूपान्तरित-द्विसंकर-प्रबलता-अनुपातस्य योगः १६ भवति।",
+        "अपवादान् सत्यापयतु (यथा ऊमाइसिटीज़, नीटेल्स्, फ्रिटिलेरिया, C4 क्रैन्ज्-शारीरिकी)।"
+      ]
+    },
+    {
+      "id": "bot-guide-u08",
+      "subject": "botany",
+      "unit_number": 8,
+      "unit_code": "Unit 8",
+      "title_en": "Plant Biotechnology & Tissue Culture",
+      "title_hi": "पादप जैवप्रौद्योगिकी एवं ऊतक संवर्धन",
+      "summary": "MS medium, Skoog-Miller auxin:cytokinin ratios, *Agrobacterium* Ti *vir* genes, GM crops, and RFLP/RAPD/SSR/AFLP/SNP.",
+      "key_concepts": [
+        {
+          "heading": "MS Medium & Morphogenesis",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for MS Medium & Morphogenesis."
+        },
+        {
+          "heading": "Protoplasts, Haploids & Somaclonal",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Protoplasts, Haploids & Somaclonal."
+        },
+        {
+          "heading": "Agrobacterium Ti & Transgenics",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Agrobacterium Ti & Transgenics."
+        },
+        {
+          "heading": "Molecular Markers & Bioinformatics",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Molecular Markers & Bioinformatics."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Key Rule / Equation",
+          "expr": "PCR: $N = N_0 2^n$",
+          "note": "Core exam anchor."
+        },
+        {
+          "label": "High-Yield Contrast",
+          "expr": "GUS (destructive) vs GFP (live)",
+          "note": "Frequently tested trap."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "RFLP, SSR, and SNP are co-dominant; RAPD and AFLP are dominant.",
+        "Verify exceptions (e.g., Oomycetes, Gnetales, Fritillaria, C4 Kranz anatomy)."
+      ],
+      "reference_books": [
+        "Slater, Scott & Fowler — Plant Biotechnology / Razdan"
+      ],
+      "title_sa": "पादप-जैवप्रौद्योगिकी ऊतक-संवर्धनञ्च",
+      "summary_hi": "MS medium, Skoog-Miller auxin:cytokinin ratios, *Agrobacterium* Ti *vir* genes, GM crops, and RFLP/RAPD/SSR/AFLP/SNP.",
+      "summary_sa": "MS medium, Skoog-Miller auxin:cytokinin ratios, *Agrobacterium* Ti *vir* genes, GM crops, and RFLP/RAPD/SSR/AFLP/SNP.",
+      "key_concepts_hi": [
+        {
+          "heading": "MS माध्यम एवं अंगजनन",
+          "content": "MS माध्यम एवं अंगजनन — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "प्रोटोप्लास्ट, अगुणित एवं कायक्लोनी",
+          "content": "प्रोटोप्लास्ट, अगुणित एवं कायक्लोनी — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "एग्रोबैक्टिरियम Ti एवं पारजीनी पादप",
+          "content": "एग्रोबैक्टिरियम Ti एवं पारजीनी पादप — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "आण्विक चिह्नक एवं जैवसूचनाविज्ञान",
+          "content": "आण्विक चिह्नक एवं जैवसूचनाविज्ञान — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "MS माध्यमम् अङ्गजननञ्च",
+          "content": "MS माध्यमम् अङ्गजननञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "प्रोटोप्लास्टाः अगुणिताश्च",
+          "content": "प्रोटोप्लास्टाः अगुणिताश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "एग्रोबैक्टिरियम् Ti पारजीनी-पादपाश्च",
+          "content": "एग्रोबैक्टिरियम् Ti पारजीनी-पादपाश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "आण्विक-चिह्नकानि जैवसूचनाविज्ञानञ्च",
+          "content": "आण्विक-चिह्नकानि जैवसूचनाविज्ञानञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मुख्य नियम / समीकरण",
+          "expr": "PCR: $N = N_0 2^n$",
+          "note": "परीक्षा का मुख्य आधार।"
+        },
+        {
+          "label": "उच्च-महत्व तुलना",
+          "expr": "GUS (destructive) vs GFP (live)",
+          "note": "बार-बार पूछा जाने वाला त्रुटि-बिन्दु।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मुख्य-नियमः / समीकरणम्",
+          "expr": "PCR: $N = N_0 2^n$",
+          "note": "परीक्षायाः मुख्यः आधारः।"
+        },
+        {
+          "label": "प्रमुख-तुलना",
+          "expr": "GUS (destructive) vs GFP (live)",
+          "note": "बहुधा पृष्टः त्रुटि-बिन्दुः।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "RFLP, SSR और SNP सह-प्रभावी हैं; RAPD और AFLP प्रभावी हैं।",
+        "अपवाद सत्यापित करें (जैसे ऊमाइसिटीज़, नीटेल्स, फ्रिटिलेरिया, C4 क्रैंज़ शारीरिकी)।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "RFLP, SSR, SNP च सह-प्रभाविणः; RAPD तथा AFLP प्रभाविणः।",
+        "अपवादान् सत्यापयतु (यथा ऊमाइसिटीज़, नीटेल्स्, फ्रिटिलेरिया, C4 क्रैन्ज्-शारीरिकी)।"
+      ]
+    },
+    {
+      "id": "bot-guide-u09",
+      "subject": "botany",
+      "unit_number": 9,
+      "unit_code": "Unit 9",
+      "title_en": "Plant Pathology & Applied Microbiology",
+      "title_hi": "पादप रोगविज्ञान एवं अनुप्रयुक्त सूक्ष्मजीवविज्ञान",
+      "summary": "Disease triangle, PTI/ETI/SAR immunity, major crop pathogens, biocontrol, viroids, and phytoplasmas.",
+      "key_concepts": [
+        {
+          "heading": "Disease Triangle & Koch's Postulates",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Disease Triangle & Koch's Postulates."
+        },
+        {
+          "heading": "PTI/ETI, R-Genes & SAR",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for PTI/ETI, R-Genes & SAR."
+        },
+        {
+          "heading": "Major Crop Diseases & Causal Agents",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Major Crop Diseases & Causal Agents."
+        },
+        {
+          "heading": "Biocontrol, Viroids & Prions",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Biocontrol, Viroids & Prions."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Key Rule / Equation",
+          "expr": "SAR = SA + NPR1 → PR genes",
+          "note": "Core exam anchor."
+        },
+        {
+          "label": "High-Yield Contrast",
+          "expr": "Phytoplasma = wall-less (tetracycline)",
+          "note": "Frequently tested trap."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Late blight of potato (*Phytophthora*) is an oomycete, NOT a true fungus.",
+        "Verify exceptions (e.g., Oomycetes, Gnetales, Fritillaria, C4 Kranz anatomy)."
+      ],
+      "reference_books": [
+        "Agrios — Plant Pathology / Mehrotra"
+      ],
+      "title_sa": "पादप-रोगविज्ञानम् अनुप्रयुक्त-सूक्ष्मजीवविज्ञानञ्च",
+      "summary_hi": "Disease triangle, PTI/ETI/SAR immunity, major crop pathogens, biocontrol, viroids, and phytoplasmas.",
+      "summary_sa": "Disease triangle, PTI/ETI/SAR immunity, major crop pathogens, biocontrol, viroids, and phytoplasmas.",
+      "key_concepts_hi": [
+        {
+          "heading": "रोग त्रिकोण एवं कॉख के अभिगृहीत",
+          "content": "रोग त्रिकोण एवं कॉख के अभिगृहीत — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "PTI/ETI, R-जीन एवं SAR प्रतिरक्षा",
+          "content": "PTI/ETI, R-जीन एवं SAR प्रतिरक्षा — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "प्रमुख फसल रोग एवं रोगकारक",
+          "content": "प्रमुख फसल रोग एवं रोगकारक — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "जैव नियंत्रण, वाइरॉइड एवं प्रायॉन",
+          "content": "जैव नियंत्रण, वाइरॉइड एवं प्रायॉन — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "रोग-त्रिकोणं कॉख-अभिगृहीतानि च",
+          "content": "रोग-त्रिकोणं कॉख-अभिगृहीतानि च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "PTI/ETI, R-जीनः SAR प्रतिरक्षा च",
+          "content": "PTI/ETI, R-जीनः SAR प्रतिरक्षा च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "प्रमुख-शस्यरोगाः रोगकारकाश्च",
+          "content": "प्रमुख-शस्यरोगाः रोगकारकाश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "जैवनियन्त्रणं वाइरॉइडाः प्रायॉनाश्च",
+          "content": "जैवनियन्त्रणं वाइरॉइडाः प्रायॉनाश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मुख्य नियम / समीकरण",
+          "expr": "SAR = SA + NPR1 → PR genes",
+          "note": "परीक्षा का मुख्य आधार।"
+        },
+        {
+          "label": "उच्च-महत्व तुलना",
+          "expr": "Phytoplasma = wall-less (tetracycline)",
+          "note": "बार-बार पूछा जाने वाला त्रुटि-बिन्दु।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मुख्य-नियमः / समीकरणम्",
+          "expr": "SAR = SA + NPR1 → PR genes",
+          "note": "परीक्षायाः मुख्यः आधारः।"
+        },
+        {
+          "label": "प्रमुख-तुलना",
+          "expr": "Phytoplasma = wall-less (tetracycline)",
+          "note": "बहुधा पृष्टः त्रुटि-बिन्दुः।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "आलू का पछेती झुलसा (*Phytophthora*) एक ऊमाइसीट है, वास्तविक कवक नहीं।",
+        "अपवाद सत्यापित करें (जैसे ऊमाइसिटीज़, नीटेल्स, फ्रिटिलेरिया, C4 क्रैंज़ शारीरिकी)।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "आलुकस्य पश्चात्-झुलसः (*Phytophthora*) ऊमाइसीट् अस्ति, न तु वास्तविकं कवकम्।",
+        "अपवादान् सत्यापयतु (यथा ऊमाइसिटीज़, नीटेल्स्, फ्रिटिलेरिया, C4 क्रैन्ज्-शारीरिकी)।"
+      ]
+    },
+    {
+      "id": "bot-guide-u10",
+      "subject": "botany",
+      "unit_number": 10,
+      "unit_code": "Unit 10",
+      "title_en": "Plant Ecology, Phytogeography, Evolution & Economic Botany",
+      "title_hi": "पारिस्थितिकी, पादप भूगोल एवं आर्थिक वनस्पतिविज्ञान",
+      "summary": "Lindeman 10% law, GPP/NPP, succession, r/K selection, India's 4 hotspots, IUCN categories, Vavilov centers, economic botany.",
+      "key_concepts": [
+        {
+          "heading": "Pyramids, Productivity & Energy Flow",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Pyramids, Productivity & Energy Flow."
+        },
+        {
+          "heading": "Succession, r/K & Lotka-Volterra",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Succession, r/K & Lotka-Volterra."
+        },
+        {
+          "heading": "Biodiversity Hotspots & IUCN",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Biodiversity Hotspots & IUCN."
+        },
+        {
+          "heading": "Vavilov Centers & Economic Botany",
+          "content": "High-yield CSIR-NET Life Sciences & Asst. Prof. Botany focus for Vavilov Centers & Economic Botany."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Key Rule / Equation",
+          "expr": "$\\text{GPP} = \\text{NPP} + R$",
+          "note": "Core exam anchor."
+        },
+        {
+          "label": "High-Yield Contrast",
+          "expr": "$E_n = E_1 \\cdot 0.1^{n-1}$",
+          "note": "Frequently tested trap."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Cotton fiber is seed-coat epidermis; jute fiber is secondary phloem bast.",
+        "Verify exceptions (e.g., Oomycetes, Gnetales, Fritillaria, C4 Kranz anatomy)."
+      ],
+      "reference_books": [
+        "Odum — Fundamentals of Ecology / Verma & Agarwal"
+      ],
+      "title_sa": "पारिस्थितिकी आर्थिक-वनस्पतिविज्ञानञ्च",
+      "summary_hi": "लिंडमैन 10% नियम, GPP/NPP, अनुक्रमण, r/K चयन, भारत के 4 हॉटस्पॉट, IUCN श्रेणियाँ, वाविलोव केंद्र एवं आर्थिक वनस्पतिविज्ञान।",
+      "summary_sa": "लिण्डमैन-१०%-नियमः, GPP/NPP, अनुक्रमणम्, r/K चयनम्, भारतस्य ४ हॉटस्पॉट-स्थानानि, IUCN श्रेण्यः, वाविलोव-केन्द्राणि च।",
+      "key_concepts_hi": [
+        {
+          "heading": "पारिस्थितिक पिरामिड, उत्पादकता एवं ऊर्जा प्रवाह",
+          "content": "पारिस्थितिक पिरामिड, उत्पादकता एवं ऊर्जा प्रवाह — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "अनुक्रमण, r/K चयन एवं लोट्का-वोल्टेरा",
+          "content": "अनुक्रमण, r/K चयन एवं लोट्का-वोल्टेरा — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "जैव विविधता हॉटस्पॉट एवं IUCN",
+          "content": "जैव विविधता हॉटस्पॉट एवं IUCN — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "वाविलोव उत्पत्ति केंद्र एवं आर्थिक वनस्पतिविज्ञान",
+          "content": "वाविलोव उत्पत्ति केंद्र एवं आर्थिक वनस्पतिविज्ञान — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "पारिस्थितिक-पिरामिडाः ऊर्जा-प्रवाहश्च",
+          "content": "पारिस्थितिक-पिरामिडाः ऊर्जा-प्रवाहश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "अनुक्रमणं r/K लोट्का-वोल्टेरा च",
+          "content": "अनुक्रमणं r/K लोट्का-वोल्टेरा च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "जैवविविधता-स्थानानि IUCN च",
+          "content": "जैवविविधता-स्थानानि IUCN च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "वाविलोव-केन्द्राणि आर्थिक-वनस्पतिविज्ञानञ्च",
+          "content": "वाविलोव-केन्द्राणि आर्थिक-वनस्पतिविज्ञानञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मुख्य नियम / समीकरण",
+          "expr": "$\\text{GPP} = \\text{NPP} + R$",
+          "note": "परीक्षा का मुख्य आधार।"
+        },
+        {
+          "label": "उच्च-महत्व तुलना",
+          "expr": "$E_n = E_1 \\cdot 0.1^{n-1}$",
+          "note": "बार-बार पूछा जाने वाला त्रुटि-बिन्दु।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मुख्य-नियमः / समीकरणम्",
+          "expr": "$\\text{GPP} = \\text{NPP} + R$",
+          "note": "परीक्षायाः मुख्यः आधारः।"
+        },
+        {
+          "label": "प्रमुख-तुलना",
+          "expr": "$E_n = E_1 \\cdot 0.1^{n-1}$",
+          "note": "बहुधा पृष्टः त्रुटि-बिन्दुः।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "कपास रेशा बीजावरण अधिचर्म है; जूट रेशा द्वितीयक फ्लोएम बास्ट है।",
+        "अपवाद सत्यापित करें (जैसे ऊमाइसिटीज़, नीटेल्स, फ्रिटिलेरिया, C4 क्रैंज़ शारीरिकी)।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "कार्पास-तन्तुः बीजावरण-अधिचर्म अस्ति; पटसन-तन्तुः द्वितीयक-फ्लोएम्-बास्टः।",
+        "अपवादान् सत्यापयतु (यथा ऊमाइसिटीज़, नीटेल्स्, फ्रिटिलेरिया, C4 क्रैन्ज्-शारीरिकी)।"
+      ]
+    }
+  ]
+}

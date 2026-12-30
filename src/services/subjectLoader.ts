@@ -15,7 +15,7 @@ import type {
 } from '../types/models';
 
 const SUBJECTS_DB_NAME = 'SRK_Pratispardha_Subjects_DB';
-const SUBJECTS_DB_VERSION = 1;
+const SUBJECTS_DB_VERSION = 2;
 const STORES = ['manifests', 'units', 'studyGuides', 'mnemonics', 'cheatsheets', 'meta'] as const;
 type SubjectsStore = (typeof STORES)[number];
 
@@ -52,11 +52,15 @@ function openSubjectsDb(): Promise<IDBDatabase> {
       return;
     }
     const req = indexedDB.open(SUBJECTS_DB_NAME, SUBJECTS_DB_VERSION);
-    req.onupgradeneeded = () => {
+    req.onupgradeneeded = (ev) => {
       const db = req.result;
+      const tx = req.transaction;
       for (const name of STORES) {
         if (!db.objectStoreNames.contains(name)) {
           db.createObjectStore(name, { keyPath: 'id' });
+        } else if (ev.oldVersion > 0 && ev.oldVersion < 2 && tx) {
+          // Refresh cached v1 English-only science shards to trilingual v2 packs
+          tx.objectStore(name).clear();
         }
       }
     };

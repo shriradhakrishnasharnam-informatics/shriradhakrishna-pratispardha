@@ -1,1 +1,677 @@
-{"pack_id":"computer-science-cheatsheets","title":"Computer Science & Applications (UGC NET Code 87) — A4 Print Cheat Sheets","subject":"computer-science","version":"1.0.0","license":"original-shriradhakrishna-agplv3","cheatsheets":[{"id":"cs-cs-01","subject":"computer-science","number":1,"title_en":"Discrete Math, Architecture & Graphics","title_hi":"विविक्त गणित, स्थापत्य एवं ग्राफिक्स","subtitle":"UGC NET CS (Code 87) — A4 Print Reference Sheet 1/4","sections":[{"heading":"Discrete Structures","rows":[["Euler Planar","$V - E + F = 2$","Max edges $3V - 6$"],["Cayley Trees","$T(K_n) = n^{n-2}$","Labeled spanning trees"],["Pigeonhole","$n = k(m-1)+1$","Min for $\\ge m$ in 1 bin"],["Relations on n","Refl $2^{n^2-n}$; Sym $2^{n(n+1)/2}$","Antisym $2^n 3^{n(n-1)/2}$"]]},{"heading":"Architecture & Graphics","rows":[["Cache EMAT","$t_c + (1-h)t_m$","Tag = Addr - Set - Offset"],["Pipeline Speedup","$kn/(k+n-1)$","Ideal uniform $k$ stages"],["2's Complement","$[-2^{n-1}, 2^{n-1}-1]$","IEEE-754 bias 127 / 1023"],["90° CCW / Clip","$(x,y)\\to(-y,x)$","Cohen-Sutherland TBRL"]]}]},{"id":"cs-cs-02","subject":"computer-science","number":2,"title_en":"DBMS, Operating Systems & Software Engineering","title_hi":"डेटाबेस, ऑपरेटिंग सिस्टम एवं सॉफ्टवेयर अभियांत्रिकी","subtitle":"UGC NET CS (Code 87) — A4 Print Reference Sheet 2/4","sections":[{"heading":"DBMS & OS Core","rows":[["B+ Tree Order","$pP + (p-1)K \\le B$","Internal node capacity"],["3NF vs BCNF","3NF: dep-pres · BCNF: superkey","Strict 2PL: cascadeless"],["TLB EMAT","$t_{\\text{TLB}}+(2-h)t_m$","Belady in FIFO only"],["Deadlock / Need","Mutual · Hold · No-Preempt · Circular","Need = Max - Alloc"]]},{"heading":"Software Engineering","rows":[["Cyclomatic","$V(G)=E-N+2P$","Basis test upper bound"],["Function Point","$\\text{UFP}(0.65+0.01\\sum F_i)$","14 GSCs"],["Cohesion (Best→Worst)","Func>Seq>Comm>Proc>Temp>Log>Coinc","Coupling: Data best"],["CMMI Levels","Init → Managed → Defined → Quant → Opt","5 maturity levels"]]}]},{"id":"cs-cs-03","subject":"computer-science","number":3,"title_en":"Algorithms, Data Structures & TOC/Compilers","title_hi":"कलनविधि, डेटा संरचनाएँ एवं कम्पाइलर","subtitle":"UGC NET CS (Code 87) — A4 Print Reference Sheet 3/4","sections":[{"heading":"Algorithms & Structures","rows":[["Master Theorem","Compare $\\log_b a$ vs $d$","Tie multiplies by $\\log n$"],["1-Based Heap","Parent $i/2$, Left $2i$, Right $2i+1$","Build-Heap $O(n)$"],["AVL Min Nodes","$N(h)=N(h-1)+N(h-2)+1$","Balance $\\in\\{-1,0,+1\\}$"],["Shortest Paths","Dijkstra $O((V+E)\\log V)$","Bellman-Ford $O(VE)$; FW $O(V^3)$"]]},{"heading":"TOC & Compilers","rows":[["Chomsky Hierarchy","Reg ⊂ CFL ⊂ CSL ⊂ RE","FA ⊂ PDA ⊂ LBA ⊂ TM"],["CFL Closure Trap","NOT closed: ∩, complement","DCFL closed: complement"],["LR Hierarchy","LR(0) ⊂ SLR(1) ⊂ LALR(1) ⊂ CLR(1)","LALR merges cores"],["Mod-k / Product","$k$ states / $mn$ states","Rice: semantic undecidable"]]}]},{"id":"cs-cs-04","subject":"computer-science","number":4,"title_en":"Computer Networks, Security & AI/ML","title_hi":"कम्प्यूटर नेटवर्क, सुरक्षा एवं कृत्रिम बुद्धिमत्ता","subtitle":"UGC NET CS (Code 87) — A4 Print Reference Sheet 4/4","sections":[{"heading":"Networking & Cryptography","rows":[["Shannon / Nyquist","$B\\log_2(1+S/N)$ / $2B\\log_2 L$","Linear S/N ratio"],["Flow Efficiency","$\\min(1, W/(1+2a))$","Stop-and-Wait: $W=1$"],["CIDR / RSA","Hosts $2^{32-p}-2$","$\\phi(pq)=(p-1)(q-1)$"],["OSI 7 Layers","Phys · Link · Net · Trans · Sess · Pres · App","PDUs b-f-p-s-d"]]},{"heading":"AI, Soft Computing & ML","rows":[["Alpha-Beta","Best $O(b^{d/2})$ vs Minimax $O(b^d)$","Doubles depth"],["CNN Output","$\\lfloor(W-K+2P)/S\\rfloor+1$","Add $2P$ & $+1$"],["Fuzzy Operators","OR=max · AND=min · NOT=$1-\\mu$","Zadeh standard"],["Bayes Posterior","$P(D|+)=\\frac{P(+|D)P(D)}{P(+)}$","Watch base-rate trap"]]}]}]}
+{
+  "pack_id": "computer-science-cheatsheets",
+  "title": "Computer Science & Applications (UGC NET Code 87) — A4 Print Cheat Sheets",
+  "subject": "computer-science",
+  "version": "1.0.0",
+  "license": "original-shriradhakrishna-agplv3",
+  "cheatsheets": [
+    {
+      "id": "cs-cs-01",
+      "subject": "computer-science",
+      "number": 1,
+      "title_en": "Discrete Math, Architecture & Graphics",
+      "title_hi": "विविक्त गणित, स्थापत्य एवं ग्राफिक्स",
+      "subtitle": "UGC NET CS (Code 87) — A4 Print Reference Sheet 1/4",
+      "sections": [
+        {
+          "heading": "Discrete Structures",
+          "rows": [
+            [
+              "Euler Planar",
+              "$V - E + F = 2$",
+              "Max edges $3V - 6$"
+            ],
+            [
+              "Cayley Trees",
+              "$T(K_n) = n^{n-2}$",
+              "Labeled spanning trees"
+            ],
+            [
+              "Pigeonhole",
+              "$n = k(m-1)+1$",
+              "Min for $\\ge m$ in 1 bin"
+            ],
+            [
+              "Relations on n",
+              "Refl $2^{n^2-n}$; Sym $2^{n(n+1)/2}$",
+              "Antisym $2^n 3^{n(n-1)/2}$"
+            ]
+          ]
+        },
+        {
+          "heading": "Architecture & Graphics",
+          "rows": [
+            [
+              "Cache EMAT",
+              "$t_c + (1-h)t_m$",
+              "Tag = Addr - Set - Offset"
+            ],
+            [
+              "Pipeline Speedup",
+              "$kn/(k+n-1)$",
+              "Ideal uniform $k$ stages"
+            ],
+            [
+              "2's Complement",
+              "$[-2^{n-1}, 2^{n-1}-1]$",
+              "IEEE-754 bias 127 / 1023"
+            ],
+            [
+              "90° CCW / Clip",
+              "$(x,y)\\to(-y,x)$",
+              "Cohen-Sutherland TBRL"
+            ]
+          ]
+        }
+      ],
+      "title_sa": "विविक्त-गणितं, स्थापत्यं चित्राणि च",
+      "subtitle_hi": "UGC NET कम्प्यूटर विज्ञान (कोड 87) — A4 संदर्भ पत्रक 1/4",
+      "subtitle_sa": "UGC NET सङ्गणक-विज्ञानम् (कोड 87) — A4 सन्दर्भ-पत्रकम् 1/4",
+      "sections_hi": [
+        {
+          "heading": "विविक्त संरचनाएँ",
+          "rows": [
+            [
+              "Euler Planar",
+              "$V - E + F = 2$",
+              "Max edges $3V - 6$"
+            ],
+            [
+              "Cayley Trees",
+              "$T(K_n) = n^{n-2}$",
+              "Labeled spanning trees"
+            ],
+            [
+              "Pigeonhole",
+              "$n = k(m-1)+1$",
+              "Min for $\\ge m$ in 1 bin"
+            ],
+            [
+              "Relations on n",
+              "Refl $2^{n^2-n}$; Sym $2^{n(n+1)/2}$",
+              "Antisym $2^n 3^{n(n-1)/2}$"
+            ]
+          ]
+        },
+        {
+          "heading": "स्थापत्य एवं ग्राफिक्स",
+          "rows": [
+            [
+              "Cache EMAT",
+              "$t_c + (1-h)t_m$",
+              "Tag = Addr - Set - Offset"
+            ],
+            [
+              "Pipeline Speedup",
+              "$kn/(k+n-1)$",
+              "Ideal uniform $k$ stages"
+            ],
+            [
+              "2's Complement",
+              "$[-2^{n-1}, 2^{n-1}-1]$",
+              "IEEE-754 bias 127 / 1023"
+            ],
+            [
+              "90° CCW / Clip",
+              "$(x,y)\\to(-y,x)$",
+              "Cohen-Sutherland TBRL"
+            ]
+          ]
+        }
+      ],
+      "sections_sa": [
+        {
+          "heading": "विविक्त-संरचनाः",
+          "rows": [
+            [
+              "Euler Planar",
+              "$V - E + F = 2$",
+              "Max edges $3V - 6$"
+            ],
+            [
+              "Cayley Trees",
+              "$T(K_n) = n^{n-2}$",
+              "Labeled spanning trees"
+            ],
+            [
+              "Pigeonhole",
+              "$n = k(m-1)+1$",
+              "Min for $\\ge m$ in 1 bin"
+            ],
+            [
+              "Relations on n",
+              "Refl $2^{n^2-n}$; Sym $2^{n(n+1)/2}$",
+              "Antisym $2^n 3^{n(n-1)/2}$"
+            ]
+          ]
+        },
+        {
+          "heading": "स्थापत्यं चित्राणि च",
+          "rows": [
+            [
+              "Cache EMAT",
+              "$t_c + (1-h)t_m$",
+              "Tag = Addr - Set - Offset"
+            ],
+            [
+              "Pipeline Speedup",
+              "$kn/(k+n-1)$",
+              "Ideal uniform $k$ stages"
+            ],
+            [
+              "2's Complement",
+              "$[-2^{n-1}, 2^{n-1}-1]$",
+              "IEEE-754 bias 127 / 1023"
+            ],
+            [
+              "90° CCW / Clip",
+              "$(x,y)\\to(-y,x)$",
+              "Cohen-Sutherland TBRL"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cs-cs-02",
+      "subject": "computer-science",
+      "number": 2,
+      "title_en": "DBMS, Operating Systems & Software Engineering",
+      "title_hi": "DBMS, ऑपरेटिंग सिस्टम एवं सॉफ्टवेयर अभियांत्रिकी",
+      "subtitle": "UGC NET CS (Code 87) — A4 Print Reference Sheet 2/4",
+      "sections": [
+        {
+          "heading": "DBMS & OS Core",
+          "rows": [
+            [
+              "B+ Tree Order",
+              "$pP + (p-1)K \\le B$",
+              "Internal node capacity"
+            ],
+            [
+              "3NF vs BCNF",
+              "3NF: dep-pres · BCNF: superkey",
+              "Strict 2PL: cascadeless"
+            ],
+            [
+              "TLB EMAT",
+              "$t_{\\text{TLB}}+(2-h)t_m$",
+              "Belady in FIFO only"
+            ],
+            [
+              "Deadlock / Need",
+              "Mutual · Hold · No-Preempt · Circular",
+              "Need = Max - Alloc"
+            ]
+          ]
+        },
+        {
+          "heading": "Software Engineering",
+          "rows": [
+            [
+              "Cyclomatic",
+              "$V(G)=E-N+2P$",
+              "Basis test upper bound"
+            ],
+            [
+              "Function Point",
+              "$\\text{UFP}(0.65+0.01\\sum F_i)$",
+              "14 GSCs"
+            ],
+            [
+              "Cohesion (Best→Worst)",
+              "Func>Seq>Comm>Proc>Temp>Log>Coinc",
+              "Coupling: Data best"
+            ],
+            [
+              "CMMI Levels",
+              "Init → Managed → Defined → Quant → Opt",
+              "5 maturity levels"
+            ]
+          ]
+        }
+      ],
+      "title_sa": "DBMS, प्रचालन-तन्त्रं सॉफ्टवेयर-अभियान्त्रिकी च",
+      "subtitle_hi": "UGC NET कम्प्यूटर विज्ञान (कोड 87) — A4 संदर्भ पत्रक 2/4",
+      "subtitle_sa": "UGC NET सङ्गणक-विज्ञानम् (कोड 87) — A4 सन्दर्भ-पत्रकम् 2/4",
+      "sections_hi": [
+        {
+          "heading": "DBMS एवं OS मूल",
+          "rows": [
+            [
+              "B+ Tree Order",
+              "$pP + (p-1)K \\le B$",
+              "Internal node capacity"
+            ],
+            [
+              "3NF vs BCNF",
+              "3NF: dep-pres · BCNF: superkey",
+              "Strict 2PL: cascadeless"
+            ],
+            [
+              "TLB EMAT",
+              "$t_{\\text{TLB}}+(2-h)t_m$",
+              "Belady in FIFO only"
+            ],
+            [
+              "Deadlock / Need",
+              "Mutual · Hold · No-Preempt · Circular",
+              "Need = Max - Alloc"
+            ]
+          ]
+        },
+        {
+          "heading": "सॉफ्टवेयर अभियांत्रिकी",
+          "rows": [
+            [
+              "Cyclomatic",
+              "$V(G)=E-N+2P$",
+              "Basis test upper bound"
+            ],
+            [
+              "Function Point",
+              "$\\text{UFP}(0.65+0.01\\sum F_i)$",
+              "14 GSCs"
+            ],
+            [
+              "Cohesion (Best→Worst)",
+              "Func>Seq>Comm>Proc>Temp>Log>Coinc",
+              "Coupling: Data best"
+            ],
+            [
+              "CMMI Levels",
+              "Init → Managed → Defined → Quant → Opt",
+              "5 maturity levels"
+            ]
+          ]
+        }
+      ],
+      "sections_sa": [
+        {
+          "heading": "DBMS तथा OS मूलम्",
+          "rows": [
+            [
+              "B+ Tree Order",
+              "$pP + (p-1)K \\le B$",
+              "Internal node capacity"
+            ],
+            [
+              "3NF vs BCNF",
+              "3NF: dep-pres · BCNF: superkey",
+              "Strict 2PL: cascadeless"
+            ],
+            [
+              "TLB EMAT",
+              "$t_{\\text{TLB}}+(2-h)t_m$",
+              "Belady in FIFO only"
+            ],
+            [
+              "Deadlock / Need",
+              "Mutual · Hold · No-Preempt · Circular",
+              "Need = Max - Alloc"
+            ]
+          ]
+        },
+        {
+          "heading": "सॉफ्टवेयर-अभियान्त्रिकी",
+          "rows": [
+            [
+              "Cyclomatic",
+              "$V(G)=E-N+2P$",
+              "Basis test upper bound"
+            ],
+            [
+              "Function Point",
+              "$\\text{UFP}(0.65+0.01\\sum F_i)$",
+              "14 GSCs"
+            ],
+            [
+              "Cohesion (Best→Worst)",
+              "Func>Seq>Comm>Proc>Temp>Log>Coinc",
+              "Coupling: Data best"
+            ],
+            [
+              "CMMI Levels",
+              "Init → Managed → Defined → Quant → Opt",
+              "5 maturity levels"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cs-cs-03",
+      "subject": "computer-science",
+      "number": 3,
+      "title_en": "Algorithms, Data Structures & TOC/Compilers",
+      "title_hi": "कलनविधि, डेटा संरचनाएँ एवं TOC/कम्पाइलर",
+      "subtitle": "UGC NET CS (Code 87) — A4 Print Reference Sheet 3/4",
+      "sections": [
+        {
+          "heading": "Algorithms & Structures",
+          "rows": [
+            [
+              "Master Theorem",
+              "Compare $\\log_b a$ vs $d$",
+              "Tie multiplies by $\\log n$"
+            ],
+            [
+              "1-Based Heap",
+              "Parent $i/2$, Left $2i$, Right $2i+1$",
+              "Build-Heap $O(n)$"
+            ],
+            [
+              "AVL Min Nodes",
+              "$N(h)=N(h-1)+N(h-2)+1$",
+              "Balance $\\in\\{-1,0,+1\\}$"
+            ],
+            [
+              "Shortest Paths",
+              "Dijkstra $O((V+E)\\log V)$",
+              "Bellman-Ford $O(VE)$; FW $O(V^3)$"
+            ]
+          ]
+        },
+        {
+          "heading": "TOC & Compilers",
+          "rows": [
+            [
+              "Chomsky Hierarchy",
+              "Reg ⊂ CFL ⊂ CSL ⊂ RE",
+              "FA ⊂ PDA ⊂ LBA ⊂ TM"
+            ],
+            [
+              "CFL Closure Trap",
+              "NOT closed: ∩, complement",
+              "DCFL closed: complement"
+            ],
+            [
+              "LR Hierarchy",
+              "LR(0) ⊂ SLR(1) ⊂ LALR(1) ⊂ CLR(1)",
+              "LALR merges cores"
+            ],
+            [
+              "Mod-k / Product",
+              "$k$ states / $mn$ states",
+              "Rice: semantic undecidable"
+            ]
+          ]
+        }
+      ],
+      "title_sa": "कलनविधयः, दत्तांश-संरचनाः TOC/कम्पाइलरश्च",
+      "subtitle_hi": "UGC NET कम्प्यूटर विज्ञान (कोड 87) — A4 संदर्भ पत्रक 3/4",
+      "subtitle_sa": "UGC NET सङ्गणक-विज्ञानम् (कोड 87) — A4 सन्दर्भ-पत्रकम् 3/4",
+      "sections_hi": [
+        {
+          "heading": "कलनविधि एवं डेटा संरचनाएँ",
+          "rows": [
+            [
+              "Master Theorem",
+              "Compare $\\log_b a$ vs $d$",
+              "Tie multiplies by $\\log n$"
+            ],
+            [
+              "1-Based Heap",
+              "Parent $i/2$, Left $2i$, Right $2i+1$",
+              "Build-Heap $O(n)$"
+            ],
+            [
+              "AVL Min Nodes",
+              "$N(h)=N(h-1)+N(h-2)+1$",
+              "Balance $\\in\\{-1,0,+1\\}$"
+            ],
+            [
+              "Shortest Paths",
+              "Dijkstra $O((V+E)\\log V)$",
+              "Bellman-Ford $O(VE)$; FW $O(V^3)$"
+            ]
+          ]
+        },
+        {
+          "heading": "TOC एवं कम्पाइलर",
+          "rows": [
+            [
+              "Chomsky Hierarchy",
+              "Reg ⊂ CFL ⊂ CSL ⊂ RE",
+              "FA ⊂ PDA ⊂ LBA ⊂ TM"
+            ],
+            [
+              "CFL Closure Trap",
+              "NOT closed: ∩, complement",
+              "DCFL closed: complement"
+            ],
+            [
+              "LR Hierarchy",
+              "LR(0) ⊂ SLR(1) ⊂ LALR(1) ⊂ CLR(1)",
+              "LALR merges cores"
+            ],
+            [
+              "Mod-k / Product",
+              "$k$ states / $mn$ states",
+              "Rice: semantic undecidable"
+            ]
+          ]
+        }
+      ],
+      "sections_sa": [
+        {
+          "heading": "कलनविधयः दत्तांश-संरचनाश्च",
+          "rows": [
+            [
+              "Master Theorem",
+              "Compare $\\log_b a$ vs $d$",
+              "Tie multiplies by $\\log n$"
+            ],
+            [
+              "1-Based Heap",
+              "Parent $i/2$, Left $2i$, Right $2i+1$",
+              "Build-Heap $O(n)$"
+            ],
+            [
+              "AVL Min Nodes",
+              "$N(h)=N(h-1)+N(h-2)+1$",
+              "Balance $\\in\\{-1,0,+1\\}$"
+            ],
+            [
+              "Shortest Paths",
+              "Dijkstra $O((V+E)\\log V)$",
+              "Bellman-Ford $O(VE)$; FW $O(V^3)$"
+            ]
+          ]
+        },
+        {
+          "heading": "TOC तथा कम्पाइलरः",
+          "rows": [
+            [
+              "Chomsky Hierarchy",
+              "Reg ⊂ CFL ⊂ CSL ⊂ RE",
+              "FA ⊂ PDA ⊂ LBA ⊂ TM"
+            ],
+            [
+              "CFL Closure Trap",
+              "NOT closed: ∩, complement",
+              "DCFL closed: complement"
+            ],
+            [
+              "LR Hierarchy",
+              "LR(0) ⊂ SLR(1) ⊂ LALR(1) ⊂ CLR(1)",
+              "LALR merges cores"
+            ],
+            [
+              "Mod-k / Product",
+              "$k$ states / $mn$ states",
+              "Rice: semantic undecidable"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cs-cs-04",
+      "subject": "computer-science",
+      "number": 4,
+      "title_en": "Computer Networks, Security & AI/ML",
+      "title_hi": "कम्प्यूटर नेटवर्क, सुरक्षा एवं AI/ML",
+      "subtitle": "UGC NET CS (Code 87) — A4 Print Reference Sheet 4/4",
+      "sections": [
+        {
+          "heading": "Networking & Cryptography",
+          "rows": [
+            [
+              "Shannon / Nyquist",
+              "$B\\log_2(1+S/N)$ / $2B\\log_2 L$",
+              "Linear S/N ratio"
+            ],
+            [
+              "Flow Efficiency",
+              "$\\min(1, W/(1+2a))$",
+              "Stop-and-Wait: $W=1$"
+            ],
+            [
+              "CIDR / RSA",
+              "Hosts $2^{32-p}-2$",
+              "$\\phi(pq)=(p-1)(q-1)$"
+            ],
+            [
+              "OSI 7 Layers",
+              "Phys · Link · Net · Trans · Sess · Pres · App",
+              "PDUs b-f-p-s-d"
+            ]
+          ]
+        },
+        {
+          "heading": "AI, Soft Computing & ML",
+          "rows": [
+            [
+              "Alpha-Beta",
+              "Best $O(b^{d/2})$ vs Minimax $O(b^d)$",
+              "Doubles depth"
+            ],
+            [
+              "CNN Output",
+              "$\\lfloor(W-K+2P)/S\\rfloor+1$",
+              "Add $2P$ & $+1$"
+            ],
+            [
+              "Fuzzy Operators",
+              "OR=max · AND=min · NOT=$1-\\mu$",
+              "Zadeh standard"
+            ],
+            [
+              "Bayes Posterior",
+              "$P(D|+)=\\frac{P(+|D)P(D)}{P(+)}$",
+              "Watch base-rate trap"
+            ]
+          ]
+        }
+      ],
+      "title_sa": "सङ्गणक-जालं, सुरक्षा AI/ML च",
+      "subtitle_hi": "UGC NET कम्प्यूटर विज्ञान (कोड 87) — A4 संदर्भ पत्रक 4/4",
+      "subtitle_sa": "UGC NET सङ्गणक-विज्ञानम् (कोड 87) — A4 सन्दर्भ-पत्रकम् 4/4",
+      "sections_hi": [
+        {
+          "heading": "नेटवर्किंग एवं कूटलेखन",
+          "rows": [
+            [
+              "Shannon / Nyquist",
+              "$B\\log_2(1+S/N)$ / $2B\\log_2 L$",
+              "Linear S/N ratio"
+            ],
+            [
+              "Flow Efficiency",
+              "$\\min(1, W/(1+2a))$",
+              "Stop-and-Wait: $W=1$"
+            ],
+            [
+              "CIDR / RSA",
+              "Hosts $2^{32-p}-2$",
+              "$\\phi(pq)=(p-1)(q-1)$"
+            ],
+            [
+              "OSI 7 Layers",
+              "Phys · Link · Net · Trans · Sess · Pres · App",
+              "PDUs b-f-p-s-d"
+            ]
+          ]
+        },
+        {
+          "heading": "कृत्रिम बुद्धिमत्ता, सॉफ्ट कम्प्यूटिंग एवं ML",
+          "rows": [
+            [
+              "Alpha-Beta",
+              "Best $O(b^{d/2})$ vs Minimax $O(b^d)$",
+              "Doubles depth"
+            ],
+            [
+              "CNN Output",
+              "$\\lfloor(W-K+2P)/S\\rfloor+1$",
+              "Add $2P$ & $+1$"
+            ],
+            [
+              "Fuzzy Operators",
+              "OR=max · AND=min · NOT=$1-\\mu$",
+              "Zadeh standard"
+            ],
+            [
+              "Bayes Posterior",
+              "$P(D|+)=\\frac{P(+|D)P(D)}{P(+)}$",
+              "Watch base-rate trap"
+            ]
+          ]
+        }
+      ],
+      "sections_sa": [
+        {
+          "heading": "जाल-विज्ञानं कूटलेखनञ्च",
+          "rows": [
+            [
+              "Shannon / Nyquist",
+              "$B\\log_2(1+S/N)$ / $2B\\log_2 L$",
+              "Linear S/N ratio"
+            ],
+            [
+              "Flow Efficiency",
+              "$\\min(1, W/(1+2a))$",
+              "Stop-and-Wait: $W=1$"
+            ],
+            [
+              "CIDR / RSA",
+              "Hosts $2^{32-p}-2$",
+              "$\\phi(pq)=(p-1)(q-1)$"
+            ],
+            [
+              "OSI 7 Layers",
+              "Phys · Link · Net · Trans · Sess · Pres · App",
+              "PDUs b-f-p-s-d"
+            ]
+          ]
+        },
+        {
+          "heading": "AI, मृदु-सङ्गणनं ML च",
+          "rows": [
+            [
+              "Alpha-Beta",
+              "Best $O(b^{d/2})$ vs Minimax $O(b^d)$",
+              "Doubles depth"
+            ],
+            [
+              "CNN Output",
+              "$\\lfloor(W-K+2P)/S\\rfloor+1$",
+              "Add $2P$ & $+1$"
+            ],
+            [
+              "Fuzzy Operators",
+              "OR=max · AND=min · NOT=$1-\\mu$",
+              "Zadeh standard"
+            ],
+            [
+              "Bayes Posterior",
+              "$P(D|+)=\\frac{P(+|D)P(D)}{P(+)}$",
+              "Watch base-rate trap"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

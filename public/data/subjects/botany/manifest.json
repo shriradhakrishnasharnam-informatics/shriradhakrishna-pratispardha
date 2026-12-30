@@ -1,1 +1,311 @@
-{"subject":"botany","title_en":"Botany (CSIR-UGC NET Life Sciences & Asst. Prof.)","title_hi":"वनस्पति विज्ञान (CSIR-UGC NET)","title_sa":"वनस्पति-विज्ञानम् (CSIR-UGC NET)","exam_name":"CSIR-UGC NET Life Sciences (Botany) & Asst. Prof.","track":"ugc-csir-net-botany","version":"1.0.0","license":"original-shriradhakrishna-agplv3","total_questions":5000,"total_bytes":6219574,"study_guides_count":10,"study_guides_bytes":15692,"mnemonics_count":155,"mnemonics_bytes":39076,"cheatsheets_count":4,"cheatsheets_bytes":4419,"units":[{"number":1,"code":"Unit 1","file":"unit-01.json","title_en":"Plant Systematics, Taxonomy & Angiosperm Families","title_hi":"पादप वर्गिकी एवं आवृतबीजी कुल","title_sa":"पादप-वर्गिकी आवृतबीजी-कुलानि च","question_count":500,"bytes":624371,"subtopics":["ICN Nomenclature & Systems","Molecular & Chemotaxonomy","Floral Formulas & Diagnostics","Monocot & Dicot Families"]},{"number":2,"code":"Unit 2","file":"unit-02.json","title_en":"Lower Plants (Algae, Fungi, Lichens, Bryophytes, Pteridophytes) & Gymnosperms","title_hi":"शैवाल, कवक, ब्रायोफाइट, टेरिडोफाइट एवं अनावृतबीजी","title_sa":"शैवाल-कवक-ब्रायोफाइट-टेरिडोफाइट-अनावृतबीजिनः","question_count":500,"bytes":619142,"subtopics":["Algae & Fritsch Classification","Fungi, Lichens & Mycorrhiza","Bryophytes & Evolution","Pteridophytes & Stelar Theory","Gymnosperms"]},{"number":3,"code":"Unit 3","file":"unit-03.json","title_en":"Plant Anatomy, Morphogenesis & Embryology","title_hi":"पादप शारीरिकी, आकारिकी विकास एवं भ्रूणविज्ञान","title_sa":"पादप-शारीरिकी भ्रूणविज्ञानञ्च","question_count":500,"bytes":729223,"subtopics":["SAM/RAM & ABCDE Floral Model","Anomalous Secondary Growth","Micro/Megasporogenesis & Embryo Sacs","Fertilization, Endosperm & Apomixis"]},{"number":4,"code":"Unit 4","file":"unit-04.json","title_en":"Plant Physiology & Stress Biology","title_hi":"पादप कार्यिकी एवं तनाव जीवविज्ञान","title_sa":"पादप-कार्यिकी तनाव-जीवविज्ञानञ्च","question_count":500,"bytes":594120,"subtopics":["Water Potential & Translocation","Mineral Nutrition & Deficiency","Photosynthesis (C3, C4, CAM) & Respiration","Nitrogen Fixation","Phytohormones & Photomorphogenesis","Stress Physiology"]},{"number":5,"code":"Unit 5","file":"unit-05.json","title_en":"Plant Biochemistry & Secondary Metabolites","title_hi":"पादप जैवरसायन एवं द्वितीयक उपापचयज","title_sa":"पादप-जैवरसायनं द्वितीयक-द्रव्याणि च","question_count":500,"bytes":565996,"subtopics":["Enzyme Kinetics & Inhibition","Bioenergetics & Lipid Metabolism","Terpenes, Phenolics & Alkaloids"]},{"number":6,"code":"Unit 6","file":"unit-06.json","title_en":"Cell Biology & Molecular Biology of Plants","title_hi":"कोशिका एवं आण्विक पादप जीवविज्ञान","title_sa":"कोशिका-आण्विक-पादप-जीवविज्ञानम्","question_count":500,"bytes":590379,"subtopics":["Organelle Genomes & Endosymbiosis","Cell Wall, Cytoskeleton & Cell Cycle","Transcription, RNA Pol I–V & Splicing","Epigenetics, RdDM, miRNA & CRISPR"]},{"number":7,"code":"Unit 7","file":"unit-07.json","title_en":"Genetics, Cytogenetics & Plant Breeding","title_hi":"आनुवंशिकी, कोशिकानुवंशिकी एवं पादप प्रजनन","title_sa":"आनुवंशिकी पादप-प्रजननञ्च","question_count":500,"bytes":584755,"subtopics":["Epistasis & Mendelian Ratios","Linkage & 3-Point Test Cross","Cytoplasmic Inheritance & CMS","Chromosomal Aberrations & Polyploidy","Hardy-Weinberg & QTL/Breeding"]},{"number":8,"code":"Unit 8","file":"unit-08.json","title_en":"Plant Biotechnology & Tissue Culture","title_hi":"पादप जैवप्रौद्योगिकी एवं ऊतक संवर्धन","title_sa":"पादप-जैवप्रौद्योगिकी ऊतक-संवर्धनञ्च","question_count":500,"bytes":573595,"subtopics":["MS Medium & Morphogenesis","Protoplasts, Haploids & Somaclonal","Agrobacterium Ti & Transgenics","Molecular Markers & Bioinformatics"]},{"number":9,"code":"Unit 9","file":"unit-09.json","title_en":"Plant Pathology & Applied Microbiology","title_hi":"पादप रोगविज्ञान एवं अनुप्रयुक्त सूक्ष्मजीवविज्ञान","title_sa":"पादप-रोगविज्ञानम् अनुप्रयुक्त-सूक्ष्मजीवविज्ञानञ्च","question_count":500,"bytes":669808,"subtopics":["Disease Triangle & Koch's Postulates","PTI/ETI, R-Genes & SAR","Major Crop Diseases & Causal Agents","Biocontrol, Viroids & Prions"]},{"number":10,"code":"Unit 10","file":"unit-10.json","title_en":"Plant Ecology, Phytogeography, Evolution & Economic Botany","title_hi":"पारिस्थितिकी, पादप भूगोल एवं आर्थिक वनस्पतिविज्ञान","title_sa":"पारिस्थितिकी आर्थिक-वनस्पतिविज्ञानञ्च","question_count":500,"bytes":608998,"subtopics":["Pyramids, Productivity & Energy Flow","Succession, r/K & Lotka-Volterra","Biodiversity Hotspots & IUCN","Vavilov Centers & Economic Botany"]}]}
+{
+  "subject": "botany",
+  "title_en": "Botany (CSIR-UGC NET Life Sciences & Asst. Prof.)",
+  "title_hi": "वनस्पति विज्ञान (CSIR-UGC NET)",
+  "title_sa": "वनस्पति-विज्ञानम् (CSIR-UGC NET)",
+  "exam_name": "CSIR-UGC NET Life Sciences (Botany) & Asst. Prof.",
+  "track": "ugc-csir-net-botany",
+  "version": "1.0.0",
+  "license": "original-shriradhakrishna-agplv3",
+  "total_questions": 5000,
+  "total_bytes": 18767284,
+  "study_guides_count": 10,
+  "study_guides_bytes": 91626,
+  "mnemonics_count": 155,
+  "mnemonics_bytes": 163584,
+  "cheatsheets_count": 4,
+  "cheatsheets_bytes": 21273,
+  "units": [
+    {
+      "number": 1,
+      "code": "Unit 1",
+      "file": "unit-01.json",
+      "title_en": "Plant Systematics, Taxonomy & Angiosperm Families",
+      "title_hi": "पादप वर्गिकी एवं आवृतबीजी कुल",
+      "title_sa": "पादप-वर्गिकी आवृतबीजी-कुलानि च",
+      "question_count": 500,
+      "bytes": 1859518,
+      "subtopics": [
+        "ICN Nomenclature & Systems",
+        "Molecular & Chemotaxonomy",
+        "Floral Formulas & Diagnostics",
+        "Monocot & Dicot Families"
+      ],
+      "subtopics_hi": [
+        "ICN नामकरण एवं वर्गीकरण प्रणालियाँ",
+        "आण्विक एवं रसायन वर्गिकी",
+        "पुष्प सूत्र एवं नैदानिक लक्षण",
+        "एकबीजपत्री एवं द्विबीजपत्री कुल"
+      ],
+      "subtopics_sa": [
+        "ICN नामकरणं वर्गीकरण-प्रणालयश्च",
+        "आण्विक-रसायन-वर्गिकी",
+        "पुष्प-सूत्राणि नैदानिक-लक्षणानि च",
+        "एकबीजपत्री-द्विबीजपत्री-कुलानि"
+      ]
+    },
+    {
+      "number": 2,
+      "code": "Unit 2",
+      "file": "unit-02.json",
+      "title_en": "Lower Plants (Algae, Fungi, Lichens, Bryophytes, Pteridophytes) & Gymnosperms",
+      "title_hi": "शैवाल, कवक, ब्रायोफाइट, टेरिडोफाइट एवं अनावृतबीजी",
+      "title_sa": "शैवाल-कवक-ब्रायोफाइट-टेरिडोफाइट-अनावृतबीजिनः",
+      "question_count": 500,
+      "bytes": 1805388,
+      "subtopics": [
+        "Algae & Fritsch Classification",
+        "Fungi, Lichens & Mycorrhiza",
+        "Bryophytes & Evolution",
+        "Pteridophytes & Stelar Theory",
+        "Gymnosperms"
+      ],
+      "subtopics_hi": [
+        "शैवाल एवं फ्रिट्श वर्गीकरण",
+        "कवक, लाइकेन एवं कवकजाल (माइकोराइजा)",
+        "ब्रायोफाइट एवं उद्विकास",
+        "टेरिडोफाइट एवं रंभ सिद्धान्त",
+        "अनावृतबीजी पादप"
+      ],
+      "subtopics_sa": [
+        "शैवालाः फ्रिट्श-वर्गीकरणञ्च",
+        "कवकाः शैवाकाः कवकमूलानि च",
+        "ब्रायोफाइटाः उद्‌विकासश्च",
+        "टेरिडोफाइटाः रम्भ-सिद्धान्तश्च",
+        "अनावृतबीजिनः"
+      ]
+    },
+    {
+      "number": 3,
+      "code": "Unit 3",
+      "file": "unit-03.json",
+      "title_en": "Plant Anatomy, Morphogenesis & Embryology",
+      "title_hi": "पादप शारीरिकी, आकारिकी विकास एवं भ्रूणविज्ञान",
+      "title_sa": "पादप-शारीरिकी भ्रूणविज्ञानञ्च",
+      "question_count": 500,
+      "bytes": 2198604,
+      "subtopics": [
+        "SAM/RAM & ABCDE Floral Model",
+        "Anomalous Secondary Growth",
+        "Micro/Megasporogenesis & Embryo Sacs",
+        "Fertilization, Endosperm & Apomixis"
+      ],
+      "subtopics_hi": [
+        "SAM/RAM एवं ABCDE पुष्पीय मॉडल",
+        "असामान्य द्वितीयक वृद्धि",
+        "लघु/गुरुबीजाणुजनन एवं भ्रूणकोश",
+        "निषेचन, भ्रूणपोष एवं असंगजनन"
+      ],
+      "subtopics_sa": [
+        "SAM/RAM तथा ABCDE पुष्प-प्रतिरूपम्",
+        "असामान्य-द्वितीयक-वृद्धिः",
+        "लघु-गुरु-बीजाणुजननं भ्रूणकोशाश्च",
+        "निषेचनं भ्रूणपोषः असङ्गजननञ्च"
+      ]
+    },
+    {
+      "number": 4,
+      "code": "Unit 4",
+      "file": "unit-04.json",
+      "title_en": "Plant Physiology & Stress Biology",
+      "title_hi": "पादप कार्यिकी एवं तनाव जीवविज्ञान",
+      "title_sa": "पादप-कार्यिकी तनाव-जीवविज्ञानञ्च",
+      "question_count": 500,
+      "bytes": 1775549,
+      "subtopics": [
+        "Water Potential & Translocation",
+        "Mineral Nutrition & Deficiency",
+        "Photosynthesis (C3, C4, CAM) & Respiration",
+        "Nitrogen Fixation",
+        "Phytohormones & Photomorphogenesis",
+        "Stress Physiology"
+      ],
+      "subtopics_hi": [
+        "जल विभव एवं स्थानांतरण",
+        "खनिज पोषण एवं हीनता लक्षण",
+        "प्रकाश संश्लेषण (C3, C4, CAM) एवं श्वसन",
+        "नाइट्रोजन स्थिरीकरण",
+        "पादप हार्मोन एवं प्रकाश-आकारिकी विकास",
+        "तनाव कार्यिकी"
+      ],
+      "subtopics_sa": [
+        "जल-विभवः स्थानान्तरणञ्च",
+        "खनिज-पोषणं न्यूनता-लक्षणानि च",
+        "प्रकाश-संश्लेषणं श्वसनञ्च",
+        "नाइट्रोजन्-स्थिरीकरणम्",
+        "पादप-हार्मोनाः प्रकाश-विकासश्च",
+        "तनाव-कार्यिकी"
+      ]
+    },
+    {
+      "number": 5,
+      "code": "Unit 5",
+      "file": "unit-05.json",
+      "title_en": "Plant Biochemistry & Secondary Metabolites",
+      "title_hi": "पादप जैवरसायन एवं द्वितीयक उपापचयज",
+      "title_sa": "पादप-जैवरसायनं द्वितीयक-द्रव्याणि च",
+      "question_count": 500,
+      "bytes": 1732510,
+      "subtopics": [
+        "Enzyme Kinetics & Inhibition",
+        "Bioenergetics & Lipid Metabolism",
+        "Terpenes, Phenolics & Alkaloids"
+      ],
+      "subtopics_hi": [
+        "एन्ज़ाइम बलगतिकी एवं संदमन",
+        "जैवऊर्जाविज्ञान एवं लिपिड उपापचय",
+        "टर्पीन, फीनोलिक एवं ऐल्कैलॉइड"
+      ],
+      "subtopics_sa": [
+        "एन्जाइम-बलगतिकी संदमनञ्च",
+        "जैव-ऊर्जाविज्ञानं वसा-उपापचयश्च",
+        "टर्पीन्-फीनोलिक्-ऐल्कैलॉइडाः"
+      ]
+    },
+    {
+      "number": 6,
+      "code": "Unit 6",
+      "file": "unit-06.json",
+      "title_en": "Cell Biology & Molecular Biology of Plants",
+      "title_hi": "कोशिका एवं आण्विक पादप जीवविज्ञान",
+      "title_sa": "कोशिका-आण्विक-पादप-जीवविज्ञानम्",
+      "question_count": 500,
+      "bytes": 1715764,
+      "subtopics": [
+        "Organelle Genomes & Endosymbiosis",
+        "Cell Wall, Cytoskeleton & Cell Cycle",
+        "Transcription, RNA Pol I–V & Splicing",
+        "Epigenetics, RdDM, miRNA & CRISPR"
+      ],
+      "subtopics_hi": [
+        "कोशिकांग जीनोम एवं अंतःसहजीवन",
+        "कोशिका भित्ति, कोशिकाकंकाल एवं कोशिका चक्र",
+        "अनुलेखन, RNA पॉलीमरेज़ I–V एवं स्प्लाइसिंग",
+        "एपिजेनेटिक्स, RdDM, miRNA एवं CRISPR"
+      ],
+      "subtopics_sa": [
+        "कोशिकाङ्ग-जीनोमः अन्तःसहजीवनञ्च",
+        "कोशिकाभित्तिः कोशिकाचक्रञ्च",
+        "अनुलेखनं RNA पॉलीमरेज़ च",
+        "अधि-आनुवंशिकी miRNA CRISPR च"
+      ]
+    },
+    {
+      "number": 7,
+      "code": "Unit 7",
+      "file": "unit-07.json",
+      "title_en": "Genetics, Cytogenetics & Plant Breeding",
+      "title_hi": "आनुवंशिकी, कोशिकानुवंशिकी एवं पादप प्रजनन",
+      "title_sa": "आनुवंशिकी पादप-प्रजननञ्च",
+      "question_count": 500,
+      "bytes": 1883002,
+      "subtopics": [
+        "Epistasis & Mendelian Ratios",
+        "Linkage & 3-Point Test Cross",
+        "Cytoplasmic Inheritance & CMS",
+        "Chromosomal Aberrations & Polyploidy",
+        "Hardy-Weinberg & QTL/Breeding"
+      ],
+      "subtopics_hi": [
+        "प्रबलता (एपिस्टैसिस) एवं मेंडेलियन अनुपात",
+        "सहलग्नता एवं त्रि-बिन्दु परीक्षण संकरण",
+        "कोशिकाद्रव्यी वंशागति एवं CMS",
+        "गुणसूत्र विपथन एवं बहुगुणिता",
+        "हार्डी-वाइनबर्ग एवं QTL/प्रजनन"
+      ],
+      "subtopics_sa": [
+        "प्रबलता मेण्डेलियन्-अनुपाताश्च",
+        "सहलग्नता त्रिबिन्दु-परीक्षण-संकरणञ्च",
+        "कोशिकाद्रव्यी-वंशागतिः CMS च",
+        "गुणसूत्र-विपथनं बहुगुणिता च",
+        "हार्डी-वाइनबर्गः पादप-प्रजननञ्च"
+      ]
+    },
+    {
+      "number": 8,
+      "code": "Unit 8",
+      "file": "unit-08.json",
+      "title_en": "Plant Biotechnology & Tissue Culture",
+      "title_hi": "पादप जैवप्रौद्योगिकी एवं ऊतक संवर्धन",
+      "title_sa": "पादप-जैवप्रौद्योगिकी ऊतक-संवर्धनञ्च",
+      "question_count": 500,
+      "bytes": 1794465,
+      "subtopics": [
+        "MS Medium & Morphogenesis",
+        "Protoplasts, Haploids & Somaclonal",
+        "Agrobacterium Ti & Transgenics",
+        "Molecular Markers & Bioinformatics"
+      ],
+      "subtopics_hi": [
+        "MS माध्यम एवं अंगजनन",
+        "प्रोटोप्लास्ट, अगुणित एवं कायक्लोनी",
+        "एग्रोबैक्टिरियम Ti एवं पारजीनी पादप",
+        "आण्विक चिह्नक एवं जैवसूचनाविज्ञान"
+      ],
+      "subtopics_sa": [
+        "MS माध्यमम् अङ्गजननञ्च",
+        "प्रोटोप्लास्टाः अगुणिताश्च",
+        "एग्रोबैक्टिरियम् Ti पारजीनी-पादपाश्च",
+        "आण्विक-चिह्नकानि जैवसूचनाविज्ञानञ्च"
+      ]
+    },
+    {
+      "number": 9,
+      "code": "Unit 9",
+      "file": "unit-09.json",
+      "title_en": "Plant Pathology & Applied Microbiology",
+      "title_hi": "पादप रोगविज्ञान एवं अनुप्रयुक्त सूक्ष्मजीवविज्ञान",
+      "title_sa": "पादप-रोगविज्ञानम् अनुप्रयुक्त-सूक्ष्मजीवविज्ञानञ्च",
+      "question_count": 500,
+      "bytes": 2105286,
+      "subtopics": [
+        "Disease Triangle & Koch's Postulates",
+        "PTI/ETI, R-Genes & SAR",
+        "Major Crop Diseases & Causal Agents",
+        "Biocontrol, Viroids & Prions"
+      ],
+      "subtopics_hi": [
+        "रोग त्रिकोण एवं कॉख के अभिगृहीत",
+        "PTI/ETI, R-जीन एवं SAR प्रतिरक्षा",
+        "प्रमुख फसल रोग एवं रोगकारक",
+        "जैव नियंत्रण, वाइरॉइड एवं प्रायॉन"
+      ],
+      "subtopics_sa": [
+        "रोग-त्रिकोणं कॉख-अभिगृहीतानि च",
+        "PTI/ETI, R-जीनः SAR प्रतिरक्षा च",
+        "प्रमुख-शस्यरोगाः रोगकारकाश्च",
+        "जैवनियन्त्रणं वाइरॉइडाः प्रायॉनाश्च"
+      ]
+    },
+    {
+      "number": 10,
+      "code": "Unit 10",
+      "file": "unit-10.json",
+      "title_en": "Plant Ecology, Phytogeography, Evolution & Economic Botany",
+      "title_hi": "पारिस्थितिकी, पादप भूगोल एवं आर्थिक वनस्पतिविज्ञान",
+      "title_sa": "पारिस्थितिकी आर्थिक-वनस्पतिविज्ञानञ्च",
+      "question_count": 500,
+      "bytes": 1897198,
+      "subtopics": [
+        "Pyramids, Productivity & Energy Flow",
+        "Succession, r/K & Lotka-Volterra",
+        "Biodiversity Hotspots & IUCN",
+        "Vavilov Centers & Economic Botany"
+      ],
+      "subtopics_hi": [
+        "पारिस्थितिक पिरामिड, उत्पादकता एवं ऊर्जा प्रवाह",
+        "अनुक्रमण, r/K चयन एवं लोट्का-वोल्टेरा",
+        "जैव विविधता हॉटस्पॉट एवं IUCN",
+        "वाविलोव उत्पत्ति केंद्र एवं आर्थिक वनस्पतिविज्ञान"
+      ],
+      "subtopics_sa": [
+        "पारिस्थितिक-पिरामिडाः ऊर्जा-प्रवाहश्च",
+        "अनुक्रमणं r/K लोट्का-वोल्टेरा च",
+        "जैवविविधता-स्थानानि IUCN च",
+        "वाविलोव-केन्द्राणि आर्थिक-वनस्पतिविज्ञानञ्च"
+      ]
+    }
+  ],
+  "exam_name_hi": "CSIR-UGC NET जीवविज्ञान (वनस्पति विज्ञान) एवं सहायक आचार्य",
+  "exam_name_sa": "CSIR-UGC NET वनस्पति-विज्ञानम् एवं सहायक-आचार्यः"
+}

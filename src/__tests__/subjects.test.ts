@@ -11,6 +11,7 @@ import path from 'node:path';
 import { scoreSectionedExam } from '../utils/scoring';
 import { hasMathDelimiters, renderLatexToHtml, splitMathSegments } from '../components/MathText';
 import { filterMnemonics } from '../pages/MnemonicVaultPage';
+import { localizeManifest, localizeQuestion, resolveContentLang } from '../utils/i18nContent';
 import type { ExamSectionBlueprint, Question, SubjectManifest, SubjectMnemonic } from '../types/models';
 
 const makeQ = (id: string, domain: string, correctIndex: number): Question => ({
@@ -141,6 +142,90 @@ describe('Unit-sharded offline subject packs on disk', () => {
       expect(fs.existsSync(path.join(dir, 'study-guides.json'))).toBe(true);
       expect(fs.existsSync(path.join(dir, 'mnemonics.json'))).toBe(true);
       expect(fs.existsSync(path.join(dir, 'cheatsheets.json'))).toBe(true);
+      expect(manifest.exam_name_hi).toMatch(/[\u0900-\u097F]/);
+      expect(manifest.exam_name_sa).toMatch(/[\u0900-\u097F]/);
+      const u1 = JSON.parse(fs.readFileSync(path.join(dir, manifest.units[0].file), 'utf8')) as { questions: Question[] };
+      expect(u1.questions[0].language_variants?.hi?.stem).toMatch(/[\u0900-\u097F]/);
+      expect(u1.questions[0].language_variants?.sa?.stem).toMatch(/[\u0900-\u097F]/);
     });
   }
 });
+
+describe('Trilingual science content localization (i18nContent)', () => {
+  it('resolves content language cleanly and switches stem/options/explanation for hi, sa, en, and en+hi', () => {
+    expect(resolveContentLang('hi', 'hi')).toBe('hi');
+    expect(resolveContentLang('sa', 'sa')).toBe('sa');
+    expect(resolveContentLang('en', 'en')).toBe('en');
+    expect(resolveContentLang('en', 'en+hi')).toBe('en+hi');
+    expect(resolveContentLang('hi', 'en')).toBe('hi');
+
+    const q: Question = {
+      ...makeQ('loc-1', 'Quantum Mechanics', 0),
+      stem: 'Find energy $E$:',
+      options: ['Zero', 'Infinite', 'Positive', 'Negative'],
+      explanation: 'Energy is zero.',
+      mnemonic: 'Check sign.',
+      exam_trap_note: 'Watch units.',
+      language_variants: {
+        hi: {
+          stem: 'ऊर्जा $E$ ज्ञात करें:',
+          options: ['शून्य', 'अनन्त', 'धनात्मक', 'ऋणात्मक'],
+          explanation: 'ऊर्जा शून्य है।',
+          mnemonic: 'चिह्न जाँचें।',
+          exam_trap_note: 'इकाई देखें।',
+          domain: 'क्वांटम यांत्रिकी',
+        },
+        sa: {
+          stem: 'ऊर्जां $E$ गणयतु:',
+          options: ['शून्यम्', 'अनन्तम्', 'धनात्मकम्', 'ऋणात्मकम्'],
+          explanation: 'ऊर्जा शून्या अस्ति।',
+          mnemonic: 'चिह्नं परीक्षताम्।',
+          exam_trap_note: 'एककं पश्यतु।',
+          domain: 'क्वाण्टम-यान्त्रिकी',
+        },
+      },
+    };
+
+    const hi = localizeQuestion(q, 'hi');
+    expect(hi.stem).toBe('ऊर्जा $E$ ज्ञात करें:');
+    expect(hi.options[0]).toBe('शून्य');
+    expect(hi.explanation).toBe('ऊर्जा शून्य है।');
+    expect(hi.domain).toBe('क्वांटम यांत्रिकी');
+
+    const sa = localizeQuestion(q, 'sa');
+    expect(sa.stem).toBe('ऊर्जां $E$ गणयतु:');
+    expect(sa.options[1]).toBe('अनन्तम्');
+
+    const en = localizeQuestion(q, 'en');
+    expect(en.stem).toBe('Find energy $E$:');
+
+    const enHi = localizeQuestion(q, 'en+hi');
+    expect(enHi.stem).toContain('Find energy $E$:');
+    expect(enHi.stem).toContain('ऊर्जा $E$ ज्ञात करें:');
+
+    const man: SubjectManifest = {
+      subject: 'physics',
+      title_en: 'Physics',
+      title_hi: 'भौतिक विज्ञान',
+      title_sa: 'भौतिक-विज्ञानम्',
+      track: 'csir-net-physics',
+      exam_name: 'CSIR-UGC NET Physical Sciences',
+      exam_name_hi: 'CSIR-UGC NET भौतिक विज्ञान',
+      exam_name_sa: 'CSIR-UGC NET भौतिक-विज्ञानम्',
+      version: '1',
+      license: 'original-shriradhakrishna-agplv3',
+      total_questions: 5000,
+      total_bytes: 100,
+      study_guides_count: 9,
+      study_guides_bytes: 10,
+      mnemonics_count: 150,
+      mnemonics_bytes: 10,
+      cheatsheets_count: 4,
+      cheatsheets_bytes: 10,
+      units: [],
+    };
+    expect(localizeManifest(man, 'hi').examName).toBe('CSIR-UGC NET भौतिक विज्ञान');
+    expect(localizeManifest(man, 'sa').examName).toBe('CSIR-UGC NET भौतिक-विज्ञानम्');
+  });
+});
+

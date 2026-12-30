@@ -12,6 +12,8 @@ import { scoreExam, scoreSectionedExam, type SectionScoreBreakdown } from '../ut
 import { renderScript } from '../utils/sanskrit/transliterate';
 import { vaultDelete, vaultGet, vaultPut } from '../services/vault';
 import { loadAllQuestionsForSubject, loadSubjectManifest, loadSubjectUnit } from '../services/subjectLoader';
+import { t } from '../i18n';
+import { formatExamSection, formatQType, localizeQuestion, resolveContentLang } from '../utils/i18nContent';
 import { MathText } from '../components/MathText';
 import { Icon, type IconName } from '../components/Icons';
 
@@ -45,7 +47,11 @@ interface BlueprintPreset {
   subject: SubjectId;
   icon: IconName;
   title: string;
+  titleHi: string;
+  titleSa: string;
   subtitle: string;
+  subtitleHi: string;
+  subtitleSa: string;
   mins: number;
   maxMarks: number;
   defaultApplyNeg: boolean;
@@ -58,7 +64,11 @@ const SCIENCE_BLUEPRINTS: BlueprintPreset[] = [
     subject: 'physics',
     icon: 'atom',
     title: 'CSIR NET Physical Sciences Full Mock',
+    titleHi: 'CSIR NET भौतिक विज्ञान पूर्ण मॉक',
+    titleSa: 'CSIR NET भौतिक-विज्ञानं पूर्ण-अभ्यासः',
     subtitle: 'Part A (20, max 15) + Part B (25, max 20) + Part C (30, max 20)',
+    subtitleHi: 'भाग A (20, अधिकतम 15) + भाग B (25, अधिकतम 20) + भाग C (30, अधिकतम 20)',
+    subtitleSa: 'भागः A (20, अधि. 15) + भागः B (25, अधि. 20) + भागः C (30, अधि. 20)',
     mins: 180,
     maxMarks: 200,
     defaultApplyNeg: true,
@@ -73,7 +83,11 @@ const SCIENCE_BLUEPRINTS: BlueprintPreset[] = [
     subject: 'botany',
     icon: 'leaf',
     title: 'CSIR-UGC NET Life Sciences (Botany) Full Mock',
+    titleHi: 'CSIR-UGC NET जीवविज्ञान (वनस्पति) पूर्ण मॉक',
+    titleSa: 'CSIR-UGC NET वनस्पति-विज्ञानं पूर्ण-अभ्यासः',
     subtitle: 'Part A (20, max 15) + Part B (50, max 35) + Part C (75, max 25)',
+    subtitleHi: 'भाग A (20, अधिकतम 15) + भाग B (50, अधिकतम 35) + भाग C (75, अधिकतम 25)',
+    subtitleSa: 'भागः A (20, अधि. 15) + भागः B (50, अधि. 35) + भागः C (75, अधि. 25)',
     mins: 180,
     maxMarks: 200,
     defaultApplyNeg: true,
@@ -88,7 +102,11 @@ const SCIENCE_BLUEPRINTS: BlueprintPreset[] = [
     subject: 'botany',
     icon: 'leaf',
     title: 'UGC / State Asst. Prof. Botany Preset',
+    titleHi: 'UGC / राज्य सहायक आचार्य वनस्पति विज्ञान',
+    titleSa: 'UGC / राज्य-सहायक-आचार्यः वनस्पति-विज्ञानम्',
     subtitle: '100 Qs · 200 Marks · 120 Min',
+    subtitleHi: '100 प्रश्न · 200 अंक · 120 मिनट',
+    subtitleSa: '100 प्रश्नाः · 200 अङ्काः · 120 निमेषाः',
     mins: 120,
     maxMarks: 200,
     defaultApplyNeg: false,
@@ -101,7 +119,11 @@ const SCIENCE_BLUEPRINTS: BlueprintPreset[] = [
     subject: 'computer-science',
     icon: 'cpu',
     title: 'UGC NET Computer Science (Code 87) Full Mock',
+    titleHi: 'UGC NET कम्प्यूटर विज्ञान (कोड 87) पूर्ण मॉक',
+    titleSa: 'UGC NET सङ्गणक-विज्ञानं (कोड 87) पूर्ण-अभ्यासः',
     subtitle: 'Paper 1 (50 Qs / 100 M) + Paper 2 (100 Qs / 200 M) · 0 Neg default',
+    subtitleHi: 'प्रश्नपत्र 1 (50 प्रश्न / 100 अंक) + प्रश्नपत्र 2 (100 प्रश्न / 200 अंक) · शून्य ऋणात्मक',
+    subtitleSa: 'पत्रम् 1 (50 प्रश्नाः / 100 अङ्काः) + पत्रम् 2 (100 प्रश्नाः / 200 अङ्काः) · शून्य-ऋणाङ्कः',
     mins: 180,
     maxMarks: 300,
     defaultApplyNeg: false,
@@ -255,8 +277,9 @@ export const ExamArenaPage: React.FC = () => {
 
       const flatQs = sectioned.flatMap((s) => s.questions);
       const useNeg = bp.subject === 'computer-science' ? csUseNegative : bp.defaultApplyNeg;
+      const bpTitle = prefs.lang === 'hi' ? bp.titleHi : prefs.lang === 'sa' ? bp.titleSa : bp.title;
       startSession(
-        bp.title,
+        bpTitle,
         bp.id,
         flatQs,
         useNeg ? 0.25 : 0,
@@ -509,13 +532,11 @@ export const ExamArenaPage: React.FC = () => {
       : `${String(mm).padStart(2, '0')}:${String(ss).padStart(2, '0')}`;
   };
 
+  const activeContentLang = resolveContentLang(prefs.lang, prefs.studyLang);
+
   const displayStem = (q: Question) => {
     if (isScienceQ(q)) {
-      if (prefs.studyLang === 'hi' && q.language_variants?.hi?.stem) return q.language_variants.hi.stem;
-      if (prefs.studyLang === 'en+hi' && q.language_variants?.hi?.stem) {
-        return `${q.stem}\n(${q.language_variants.hi.stem})`;
-      }
-      return q.stem;
+      return localizeQuestion(q, activeContentLang).stem;
     }
     const modeLang = prefs.studyLang;
     const sa = renderScript(q.stem, prefs.script, prefs.stripVedicAccents);
@@ -535,25 +556,25 @@ export const ExamArenaPage: React.FC = () => {
       <div className="stack">
         <div className="hero-banner row-between">
           <div>
-            <h2>CBT परीक्षा-क्षेत्रम् · Exam Arena</h2>
+            <h2>{t(prefs.lang, 'cbtTitle')}</h2>
             <p className="muted">
-              Full national-exam simulator with auto-save, bilingual toggle, negative marking, keyboard shortcuts (1–4, N/P, M), and grayscale-safe palette shapes.
+              {t(prefs.lang, 'cbtDesc')}
             </p>
           </div>
-          <span className="chip chip-soft">{allQuestions.length} offline questions</span>
+          <span className="chip chip-soft">{allQuestions.length} {t(prefs.lang, 'offlineQsCount')}</span>
         </div>
 
         {resumeDraft && (
           <div className="card row-between" style={{ borderColor: 'var(--accent)' }}>
             <div>
-              <strong>Unfinished Exam Saved: {resumeDraft.title}</strong>
+              <strong>{resumeDraft.title}</strong>
               <div className="muted" style={{ fontSize: '0.84rem' }}>
-                {Object.keys(resumeDraft.answers || {}).length}/{resumeDraft.questionIds.length} answered · {fmtClock(resumeDraft.remainingSec)} left
+                {Object.keys(resumeDraft.answers || {}).length}/{resumeDraft.questionIds.length} · {fmtClock(resumeDraft.remainingSec)}
               </div>
             </div>
             <div className="row">
-              <button type="button" className="btn btn-primary" onClick={resumeSavedSession}>Resume CBT</button>
-              <button type="button" className="btn btn-sm" onClick={() => { vaultDelete('inProgressExam', 'active'); setResumeDraft(null); }}>Discard</button>
+              <button type="button" className="btn btn-primary" onClick={resumeSavedSession}>{t(prefs.lang, 'resumeLabel')}</button>
+              <button type="button" className="btn btn-sm" onClick={() => { vaultDelete('inProgressExam', 'active'); setResumeDraft(null); }}>{t(prefs.lang, 'cancel')}</button>
             </div>
           </div>
         )}
@@ -564,10 +585,10 @@ export const ExamArenaPage: React.FC = () => {
             <div>
               <h3 style={{ display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
                 <Icon name="subjects" size={20} style={prefs.iconStyle} />
-                CSIR-UGC NET &amp; Code 87 Blueprint Mocks (15,000 Qs)
+                {t(prefs.lang, 'csirSectionTitle')}
               </h3>
               <p className="muted" style={{ fontSize: '0.84rem' }}>
-                Authentic per-part attempt caps &amp; negative marking rules. Required unit shards lazy-load into IndexedDB on launch.
+                {t(prefs.lang, 'csirSectionDesc')}
               </p>
             </div>
             <label className="chip" style={{ cursor: 'pointer' }}>
@@ -580,44 +601,61 @@ export const ExamArenaPage: React.FC = () => {
             </label>
           </div>
           <div className="grid-2">
-            {SCIENCE_BLUEPRINTS.map((bp) => (
-              <div key={bp.id} className="card-soft stack-sm" style={{ border: '1.5px solid var(--border)' }}>
-                <div className="row-between">
-                  <span className="chip chip-secondary">
-                    <Icon name={bp.icon} size={14} style={prefs.iconStyle} />
-                    {bp.mins} min · {bp.maxMarks} marks
-                  </span>
-                  <span className="muted" style={{ fontSize: '0.76rem' }}>
-                    {bp.subject === 'computer-science' ? (csUseNegative ? '-0.5 / Q' : 'No neg') : bp.defaultApplyNeg ? 'CSIR -25%' : 'No neg'}
-                  </span>
+            {SCIENCE_BLUEPRINTS.map((bp) => {
+              const bTitle = prefs.lang === 'hi' ? bp.titleHi : prefs.lang === 'sa' ? bp.titleSa : bp.title;
+              const bSub = prefs.lang === 'hi' ? bp.subtitleHi : prefs.lang === 'sa' ? bp.subtitleSa : bp.subtitle;
+              const minUnit = prefs.lang === 'hi' ? 'मिनट' : prefs.lang === 'sa' ? 'निमेषाः' : 'min';
+              const markUnit = prefs.lang === 'hi' ? 'अंक' : prefs.lang === 'sa' ? 'अङ्काः' : 'marks';
+              const noNegTxt = prefs.lang === 'hi' ? 'शून्य ऋणात्मक' : prefs.lang === 'sa' ? 'शून्य-ऋणाङ्कः' : 'No neg';
+              const loadTxt = prefs.lang === 'hi' ? 'लोड हो रहा है…' : prefs.lang === 'sa' ? 'भारं गृह्णाति…' : 'Loading shards…';
+              const startTxt = prefs.lang === 'hi' ? 'पूर्ण मॉक शुरू करें →' : prefs.lang === 'sa' ? 'पूर्ण-अभ्यासम् आरभताम् →' : 'Start Full Mock →';
+              return (
+                <div key={bp.id} className="card-soft stack-sm" style={{ border: '1.5px solid var(--border)' }}>
+                  <div className="row-between">
+                    <span className="chip chip-secondary">
+                      <Icon name={bp.icon} size={14} style={prefs.iconStyle} />
+                      {bp.mins} {minUnit} · {bp.maxMarks} {markUnit}
+                    </span>
+                    <span className="muted" style={{ fontSize: '0.76rem' }}>
+                      {bp.subject === 'computer-science' ? (csUseNegative ? '-0.5 / Q' : noNegTxt) : bp.defaultApplyNeg ? 'CSIR -25%' : noNegTxt}
+                    </span>
+                  </div>
+                  <strong style={{ fontSize: '1rem' }}>{bTitle}</strong>
+                  <span className="muted" style={{ fontSize: '0.8rem' }}>{bSub}</span>
+                  <button
+                    type="button"
+                    className="btn btn-sm btn-primary"
+                    style={{ alignSelf: 'flex-start' }}
+                    disabled={launchingId !== null}
+                    onClick={() => launchBlueprint(bp)}
+                  >
+                    {launchingId === bp.id ? loadTxt : startTxt}
+                  </button>
                 </div>
-                <strong style={{ fontSize: '1rem' }}>{bp.title}</strong>
-                <span className="muted" style={{ fontSize: '0.8rem' }}>{bp.subtitle}</span>
-                <button
-                  type="button"
-                  className="btn btn-sm btn-primary"
-                  style={{ alignSelf: 'flex-start' }}
-                  disabled={launchingId !== null}
-                  onClick={() => launchBlueprint(bp)}
-                >
-                  {launchingId === bp.id ? 'Loading shards…' : 'Start Full Mock →'}
-                </button>
-              </div>
-            ))}
+              );
+            })}
           </div>
           <div className="row" style={{ flexWrap: 'wrap', gap: '0.45rem' }}>
             {(['physics', 'botany', 'computer-science'] as SubjectId[]).map((subj) => {
-              const sLabel = subj === 'physics' ? 'Physics' : subj === 'botany' ? 'Botany' : 'CS';
+              const sLabel =
+                subj === 'physics'
+                  ? prefs.lang === 'hi' ? 'भौतिकी' : prefs.lang === 'sa' ? 'भौतिकी' : 'Physics'
+                  : subj === 'botany'
+                    ? prefs.lang === 'hi' ? 'वनस्पति' : prefs.lang === 'sa' ? 'वनस्पतिः' : 'Botany'
+                    : prefs.lang === 'hi' ? 'CS' : prefs.lang === 'sa' ? 'सङ्गणकम्' : 'CS';
+              const u25 = prefs.lang === 'hi' ? 'इकाई-25' : prefs.lang === 'sa' ? 'एकक-25' : 'Unit-Wise 25';
+              const pc = prefs.lang === 'hi' ? 'भाग-C चुनौती' : prefs.lang === 'sa' ? 'भाग-C स्पर्धा' : 'Part-C Challenge';
+              const arm = prefs.lang === 'hi' ? 'AR एवं मिलान' : prefs.lang === 'sa' ? 'AR-मेलनम्' : 'AR & Match-List';
               return (
                 <React.Fragment key={subj}>
                   <button type="button" className="btn btn-sm" disabled={launchingId !== null} onClick={() => launchScienceQuickDrill(subj, 'unit25')}>
-                    {sLabel}: Unit-Wise 25
+                    {sLabel}: {u25}
                   </button>
                   <button type="button" className="btn btn-sm" disabled={launchingId !== null} onClick={() => launchScienceQuickDrill(subj, 'partc')}>
-                    {sLabel}: Part-C Challenge
+                    {sLabel}: {pc}
                   </button>
                   <button type="button" className="btn btn-sm" disabled={launchingId !== null} onClick={() => launchScienceQuickDrill(subj, 'armatch')}>
-                    {sLabel}: AR &amp; Match-List
+                    {sLabel}: {arm}
                   </button>
                 </React.Fragment>
               );
@@ -625,7 +663,9 @@ export const ExamArenaPage: React.FC = () => {
           </div>
         </div>
 
-        <h3 style={{ marginTop: '0.35rem' }}>Sanskrit Exam Presets</h3>
+        <h3 style={{ marginTop: '0.35rem' }}>
+          {prefs.lang === 'hi' ? 'संस्कृत परीक्षा प्रीसेट' : prefs.lang === 'sa' ? 'संस्कृत-परीक्षा-संयोजनानि' : 'Sanskrit Exam Presets'}
+        </h3>
         <div className="grid-3">
           {PRESETS.map((p) => (
             <div key={p.id} className="card card-interactive stack-sm" onClick={() => launchPreset(p)}>
@@ -740,10 +780,10 @@ export const ExamArenaPage: React.FC = () => {
         )}
 
         <div className="card stack">
-          <h3>Domain Breakdown</h3>
+          <h3>{t(prefs.lang, 'domainBreakdown')}</h3>
           <div className="table-scroll">
             <table className="data-table">
-              <thead><tr><th>Domain</th><th>Correct</th><th>Total</th><th>Accuracy</th></tr></thead>
+              <thead><tr><th>{t(prefs.lang, 'colDomain')}</th><th>{t(prefs.lang, 'colCorrect')}</th><th>{t(prefs.lang, 'colTotal')}</th><th>{t(prefs.lang, 'colAccuracy')}</th></tr></thead>
               <tbody>
                 {Object.entries(result.byDomain).map(([dom, stats]) => (
                   <tr key={dom}>
@@ -759,15 +799,21 @@ export const ExamArenaPage: React.FC = () => {
         </div>
 
         <div className="card stack">
-          <h3>Detailed Solutions &amp; Citations</h3>
+          <h3>{t(prefs.lang, 'detailedSolutions')}</h3>
           {questions.map((q, i) => {
             const sel = answers[q.id];
             const ok = sel === q.correct_index;
             const sci = isScienceQ(q);
+            const lq = sci ? localizeQuestion(q, activeContentLang) : null;
+            const opts = lq ? lq.options : q.options;
+            const exp = lq ? lq.explanation : q.explanation;
+            const mn = lq ? lq.mnemonic : q.mnemonic;
+            const trap = lq ? lq.exam_trap_note : q.exam_trap_note;
+            const form = lq ? lq.formula_or_key_fact : q.formula_or_key_fact;
             return (
               <div key={q.id} className="card-soft stack-sm" style={{ borderLeft: `4px solid ${ok ? 'var(--ok)' : sel !== undefined ? 'var(--err)' : 'var(--border)'}` }}>
                 <div className="row-between">
-                  <strong>Q{i + 1}. {q.exam_section ? `${q.exam_section} · ` : ''}{q.type} · {q.domain}</strong>
+                  <strong>Q{i + 1}. {q.exam_section ? `${formatExamSection(q.exam_section, prefs.lang)} · ` : ''}{formatQType(q.type, prefs.lang)} · {lq?.domain ?? q.domain}</strong>
                   <div className="row">
                     {q.key_flag && <span className="pyq-flag-pill">! Key Caveat</span>}
                     <span className={`chip ${ok ? 'chip-secondary' : 'chip-soft'}`}>
@@ -780,39 +826,39 @@ export const ExamArenaPage: React.FC = () => {
                   </div>
                 </div>
                 <div className="serif-verse">
-                  {sci ? <MathText text={q.stem} /> : renderScript(q.stem, prefs.script, prefs.stripVedicAccents)}
+                  {sci && lq ? <MathText text={lq.stem} /> : renderScript(q.stem, prefs.script, prefs.stripVedicAccents)}
                 </div>
                 <div style={{ fontSize: '0.88rem' }}>
-                  <strong>Correct:</strong> {sci ? <MathText text={q.options[q.correct_index]} /> : q.options[q.correct_index]}
+                  <strong>{t(prefs.lang, 'correctLabel')}:</strong> {sci ? <MathText text={opts[q.correct_index]} /> : opts[q.correct_index]}
                   {sel !== undefined && sel !== q.correct_index && (
-                    <> · <span className="muted">Your choice: {sci ? <MathText text={q.options[sel]} /> : q.options[sel]}</span></>
+                    <> · <span className="muted">{t(prefs.lang, 'yourChoiceLabel')}: {sci ? <MathText text={opts[sel]} /> : opts[sel]}</span></>
                   )}
                 </div>
                 {sci ? (
-                  <MathText as="p" text={q.explanation} className="ink-2" style={{ fontSize: '0.86rem', whiteSpace: 'pre-wrap' }} />
+                  <MathText as="p" text={exp} className="ink-2" style={{ fontSize: '0.86rem', whiteSpace: 'pre-wrap' }} />
                 ) : (
-                  <p className="ink-2" style={{ fontSize: '0.86rem', whiteSpace: 'pre-wrap' }}>{q.explanation}</p>
+                  <p className="ink-2" style={{ fontSize: '0.86rem', whiteSpace: 'pre-wrap' }}>{exp}</p>
                 )}
-                {q.formula_or_key_fact && (
+                {form && (
                   <div className="card" style={{ padding: '0.55rem 0.75rem', fontSize: '0.85rem' }}>
-                    <strong>Key Fact / Formula: </strong><MathText text={q.formula_or_key_fact} />
+                    <strong>{t(prefs.lang, 'keyFactLabel')}: </strong><MathText text={form} />
                   </div>
                 )}
                 {q.other_options && (
                   <div className="pyq-callout pyq-callout-other">
-                    <div className="pyq-callout-title">Other Options Explained</div>
+                    <div className="pyq-callout-title">{t(prefs.lang, 'otherOptionsTitle')}</div>
                     <p style={{ whiteSpace: 'pre-wrap' }}>{q.other_options}</p>
                   </div>
                 )}
-                {q.mnemonic && (
+                {mn && (
                   <div className="pyq-callout pyq-callout-mnem">
-                    <div className="pyq-callout-title">Mnemonic &amp; Shortcut</div>
-                    {sci ? <MathText as="p" text={q.mnemonic} /> : <p style={{ whiteSpace: 'pre-wrap' }}>{q.mnemonic}</p>}
+                    <div className="pyq-callout-title">{t(prefs.lang, 'mnemonicShortcutTitle')}</div>
+                    {sci ? <MathText as="p" text={mn} /> : <p style={{ whiteSpace: 'pre-wrap' }}>{mn}</p>}
                   </div>
                 )}
-                {q.exam_trap_note && (
+                {trap && (
                   <div className="muted" style={{ fontSize: '0.8rem' }}>
-                    <strong>Exam Trap:</strong> <MathText text={q.exam_trap_note} />
+                    <strong>{t(prefs.lang, 'examTrapShort')}:</strong> <MathText text={trap} />
                   </div>
                 )}
                 <div>
@@ -834,6 +880,7 @@ export const ExamArenaPage: React.FC = () => {
     ? questions.slice(activeRange.start, activeRange.end).filter((q) => answers[q.id] !== undefined && answers[q.id] >= 0).length
     : 0;
   const curIsScience = currentQ ? isScienceQ(currentQ) : false;
+  const curLoc = currentQ && curIsScience ? localizeQuestion(currentQ, activeContentLang) : null;
 
   return (
     <div className="stack">
@@ -842,7 +889,7 @@ export const ExamArenaPage: React.FC = () => {
           <div>
             <strong>{examTitle}</strong>
             <div className="muted" style={{ fontSize: '0.78rem' }}>
-              Q {idx + 1} / {questions.length} · Keys: 1–4 select · N/P move · M mark
+              Q {idx + 1} / {questions.length} · Keys: 1–4 · N/P · M
             </div>
           </div>
           <div className="row">
@@ -860,8 +907,8 @@ export const ExamArenaPage: React.FC = () => {
               <option value="en">English</option>
             </select>
             <span className="chip chip-accent mono" style={{ fontSize: '0.95rem' }}>{fmtClock(remainingSec)}</span>
-            <button type="button" className="btn btn-sm" onClick={() => setPaused((v) => !v)}>{paused ? 'Resume' : 'Pause'}</button>
-            <button type="button" className="btn btn-sm btn-primary" onClick={submitExam}>Submit</button>
+            <button type="button" className="btn btn-sm" onClick={() => setPaused((v) => !v)}>{paused ? t(prefs.lang, 'resumeLabel') : t(prefs.lang, 'pauseLabel')}</button>
+            <button type="button" className="btn btn-sm btn-primary" onClick={submitExam}>{t(prefs.lang, 'submitLabel')}</button>
           </div>
         </div>
 
@@ -881,7 +928,7 @@ export const ExamArenaPage: React.FC = () => {
                     jumpTo(sec.start);
                   }}
                 >
-                  <span>{sec.name}</span>
+                  <span>{formatExamSection(sec.name, prefs.lang)}</span>
                   <span className="mono" style={{ fontSize: '0.75rem' }}>
                     {secAns}/{sec.maxAttempt}
                   </span>
@@ -890,7 +937,7 @@ export const ExamArenaPage: React.FC = () => {
             })}
             {activeRange && activeRangeAttempted > activeRange.maxAttempt && (
               <span className="pyq-flag-pill">
-                Over cap — first {activeRange.maxAttempt} evaluated per CSIR rules
+                Over cap — first {activeRange.maxAttempt}
               </span>
             )}
           </div>
@@ -899,17 +946,17 @@ export const ExamArenaPage: React.FC = () => {
 
       {paused ? (
         <div className="card stack" style={{ alignItems: 'center', padding: '3rem 1rem' }}>
-          <h3>Exam Paused</h3>
-          <button type="button" className="btn btn-primary" onClick={() => setPaused(false)}>Resume Timer</button>
+          <h3>{t(prefs.lang, 'examPaused')}</h3>
+          <button type="button" className="btn btn-primary" onClick={() => setPaused(false)}>{t(prefs.lang, 'resumeTimer')}</button>
         </div>
       ) : currentQ ? (
         <div className="split-lab">
           <div className="card stack">
             <div className="row-between">
               <span className="chip chip-soft">
-                Q{idx + 1} · {currentQ.exam_section ? `${currentQ.exam_section} · ` : ''}{currentQ.type} · {currentQ.domain}
+                Q{idx + 1} · {currentQ.exam_section ? `${formatExamSection(currentQ.exam_section, prefs.lang)} · ` : ''}{formatQType(currentQ.type, prefs.lang)} · {curLoc?.domain ?? currentQ.domain}
               </span>
-              <span className="muted" style={{ fontSize: '0.8rem' }}>Difficulty {currentQ.difficulty}/4</span>
+              <span className="muted" style={{ fontSize: '0.8rem' }}>{t(prefs.lang, 'difficultyLabel')} {currentQ.difficulty}/4</span>
             </div>
 
             {currentQ.passage_text && (
@@ -922,15 +969,15 @@ export const ExamArenaPage: React.FC = () => {
               {curIsScience ? <MathText text={displayStem(currentQ)} /> : displayStem(currentQ)}
             </div>
 
-            {currentQ.list_a && currentQ.list_b && (
+            {(curLoc?.list_a ?? currentQ.list_a) && (curLoc?.list_b ?? currentQ.list_b) && (
               <div className="table-scroll">
                 <table className="data-table">
-                  <thead><tr><th>List A (सूची-I)</th><th>List B (सूची-II)</th></tr></thead>
+                  <thead><tr><th>{t(prefs.lang, 'listI')}</th><th>{t(prefs.lang, 'listII')}</th></tr></thead>
                   <tbody>
-                    {currentQ.list_a.map((a, i) => (
+                    {(curLoc?.list_a ?? currentQ.list_a ?? []).map((a, i) => (
                       <tr key={i}>
                         <td>{curIsScience ? <MathText text={a} /> : a}</td>
-                        <td>{curIsScience ? <MathText text={currentQ.list_b?.[i] ?? ''} /> : (currentQ.list_b?.[i] ?? '')}</td>
+                        <td>{curIsScience ? <MathText text={(curLoc?.list_b ?? currentQ.list_b)?.[i] ?? ''} /> : ((curLoc?.list_b ?? currentQ.list_b)?.[i] ?? '')}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -938,16 +985,16 @@ export const ExamArenaPage: React.FC = () => {
               </div>
             )}
 
-            {currentQ.statements && (
+            {(curLoc?.statements ?? currentQ.statements) && (
               <div className="card-soft stack-sm">
-                {currentQ.statements.map((st, i) => (
+                {(curLoc?.statements ?? currentQ.statements ?? []).map((st, i) => (
                   <div key={i}>{curIsScience ? <MathText text={st} /> : st}</div>
                 ))}
               </div>
             )}
 
             <div className="stack-sm">
-              {currentQ.options.map((opt, oi) => {
+              {(curLoc?.options ?? currentQ.options).map((opt, oi) => {
                 const picked = answers[currentQ.id] === oi;
                 return (
                   <button
@@ -966,7 +1013,7 @@ export const ExamArenaPage: React.FC = () => {
 
             <div className="row-between" style={{ paddingTop: '0.5rem' }}>
               <div className="row">
-                <button type="button" className="btn btn-sm" onClick={() => setAnswers((p) => { const n = { ...p }; delete n[currentQ.id]; return n; })}>Clear Response</button>
+                <button type="button" className="btn btn-sm" onClick={() => setAnswers((p) => { const n = { ...p }; delete n[currentQ.id]; return n; })}>{t(prefs.lang, 'clearResponse')}</button>
                 <button
                   type="button"
                   className={`chip ${marked.has(currentQ.id) ? 'active' : ''}`}
@@ -977,23 +1024,23 @@ export const ExamArenaPage: React.FC = () => {
                     return n;
                   })}
                 >
-                  {marked.has(currentQ.id) ? '★ Marked' : '☆ Mark for Review'}
+                  {marked.has(currentQ.id) ? `★ ${t(prefs.lang, 'markedLabel')}` : `☆ ${t(prefs.lang, 'markReview')}`}
                 </button>
               </div>
               <div className="row">
-                <button type="button" className="btn btn-sm" disabled={idx === 0} onClick={() => jumpTo(idx - 1)}>← Prev</button>
-                <button type="button" className="btn btn-sm btn-primary" disabled={idx === questions.length - 1} onClick={() => jumpTo(idx + 1)}>Save &amp; Next →</button>
+                <button type="button" className="btn btn-sm" disabled={idx === 0} onClick={() => jumpTo(idx - 1)}>{t(prefs.lang, 'prevLabel')}</button>
+                <button type="button" className="btn btn-sm btn-primary" disabled={idx === questions.length - 1} onClick={() => jumpTo(idx + 1)}>{t(prefs.lang, 'saveNext')}</button>
               </div>
             </div>
           </div>
 
           <div className="card stack">
-            <h3>{activeRange ? `Palette · ${activeRange.name}` : 'Question Palette'}</h3>
+            <h3>{activeRange ? `${t(prefs.lang, 'paletteTitle')} · ${formatExamSection(activeRange.name, prefs.lang)}` : t(prefs.lang, 'paletteTitle')}</h3>
             <div className="row" style={{ fontSize: '0.78rem' }}>
-              <span className="chip">● Answered: {counts.answered}</span>
-              <span className="chip">■ Not Ans: {counts['not-answered']}</span>
-              <span className="chip">◌ Marked: {counts.marked + counts['answered-marked']}</span>
-              <span className="chip">□ Unvisited: {counts.unvisited}</span>
+              <span className="chip">● {t(prefs.lang, 'answeredLabel')}: {counts.answered}</span>
+              <span className="chip">■ {t(prefs.lang, 'notAnsLabel')}: {counts['not-answered']}</span>
+              <span className="chip">◌ {t(prefs.lang, 'markedLabel')}: {counts.marked + counts['answered-marked']}</span>
+              <span className="chip">□ {t(prefs.lang, 'unvisitedLabel')}: {counts.unvisited}</span>
             </div>
             <div className="palette-grid">
               {(activeRange ? questions.slice(activeRange.start, activeRange.end) : questions).map((q, localIdx) => {

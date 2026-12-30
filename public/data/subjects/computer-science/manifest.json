@@ -1,1 +1,302 @@
-{"subject":"computer-science","title_en":"Computer Science & Applications (UGC NET Code 87)","title_hi":"कम्प्यूटर विज्ञान (UGC NET Code 87)","title_sa":"सङ्गणक-विज्ञानम् (UGC NET Code 87)","exam_name":"UGC NET Code 87 Computer Science & Applications","track":"ugc-net-cs","version":"1.0.0","license":"original-shriradhakrishna-agplv3","total_questions":5000,"total_bytes":5127781,"study_guides_count":10,"study_guides_bytes":14099,"mnemonics_count":155,"mnemonics_bytes":40432,"cheatsheets_count":4,"cheatsheets_bytes":4201,"units":[{"number":1,"code":"Unit 1","file":"unit-01.json","title_en":"Discrete Structures & Optimization","title_hi":"विविक्त संरचनाएँ एवं इष्टतमीकरण","title_sa":"विविक्त-संरचनाः इष्टतमीकरणञ्च","question_count":500,"bytes":471515,"subtopics":["Logic, Sets & Relations","Combinatorics & Recurrences","Graph Theory & Trees","Boolean Algebra & LPP/PERT"]},{"number":2,"code":"Unit 2","file":"unit-02.json","title_en":"Computer System Architecture","title_hi":"कम्प्यूटर तंत्र स्थापत्य","title_sa":"सङ्गणक-तन्त्र-स्थापत्यम्","question_count":500,"bytes":529783,"subtopics":["Digital Logic & IEEE-754","Pipelining & Speedup","Cache Mapping & EMAT","Virtual Memory, I/O & Flynn"]},{"number":3,"code":"Unit 3","file":"unit-03.json","title_en":"Programming Languages & Computer Graphics","title_hi":"प्रोग्रामिंग भाषाएँ एवं कम्प्यूटर ग्राफिक्स","title_sa":"प्रोग्रामिंग-भाषाः चित्रक्रीडा च","question_count":500,"bytes":442694,"subtopics":["C/C++, OOP & JVM","Parameter Passing & Scoping","2D/3D Transformations & Clipping","Rasterization, Curves & Z-Buffer"]},{"number":4,"code":"Unit 4","file":"unit-04.json","title_en":"Database Management Systems (DBMS)","title_hi":"डेटाबेस प्रबन्धन प्रणाली","title_sa":"दत्तांशकोश-प्रबन्धन-प्रणाली","question_count":500,"bytes":522532,"subtopics":["Relational Algebra & SQL","Normalization & Functional Dependencies","B/B+ Trees & Hashing","Transactions, 2PL, Recovery & Mining"]},{"number":5,"code":"Unit 5","file":"unit-05.json","title_en":"System Software & Operating Systems","title_hi":"सिस्टम सॉफ्टवेयर एवं ऑपरेटिंग सिस्टम","title_sa":"तन्त्र-सॉफ्टवेयर प्रचालन-तन्त्रञ्च","question_count":500,"bytes":516692,"subtopics":["CPU Scheduling","Synchronization & Deadlocks","Paging & Page Replacement","Disk Scheduling, Files & Unix"]},{"number":6,"code":"Unit 6","file":"unit-06.json","title_en":"Software Engineering","title_hi":"सॉफ्टवेयर अभियांत्रिकी","title_sa":"सॉफ्टवेयर-अभियान्त्रिकी","question_count":500,"bytes":447924,"subtopics":["Process Models & Agile","Cohesion, Coupling & UML","Cyclomatic Complexity, FP & COCOMO","Testing, CMMI & Reliability"]},{"number":7,"code":"Unit 7","file":"unit-07.json","title_en":"Data Structures & Algorithms","title_hi":"डेटा संरचनाएँ एवं कलनविधि","title_sa":"दत्तांश-संरचनाः कलनविधयश्च","question_count":500,"bytes":517707,"subtopics":["Asymptotics & Master Theorem","Trees, Heaps & Hashing","Greedy, DP & Graph Algorithms","String Matching & NP-Completeness"]},{"number":8,"code":"Unit 8","file":"unit-08.json","title_en":"Theory of Computation & Compilers","title_hi":"संगणना सिद्धान्त एवं कम्पाइलर","title_sa":"सङ्गणना-सिद्धान्तः कम्पाइलरश्च","question_count":500,"bytes":591277,"subtopics":["Chomsky Hierarchy & Automata","Closure, Pumping Lemma & Decidability","LL(1)/LR Parsers & FIRST/FOLLOW","SDT, Optimization & Code Gen"]},{"number":9,"code":"Unit 9","file":"unit-09.json","title_en":"Data Communication & Computer Networks","title_hi":"डेटा संचार एवं कम्प्यूटर नेटवर्क","title_sa":"दत्तांश-सञ्चारः सङ्गणक-जालञ्च","question_count":500,"bytes":509628,"subtopics":["Shannon/Nyquist & Error Control","Flow Control & MAC Protocols","CIDR Subnetting & Routing","TCP/UDP, DNS & Cryptography"]},{"number":10,"code":"Unit 10","file":"unit-10.json","title_en":"Artificial Intelligence & Soft Computing","title_hi":"कृत्रिम बुद्धिमत्ता एवं सॉफ्ट कम्प्यूटिंग","title_sa":"कृत्रिम-बुद्धिमत्ता मृदु-सङ्गणनञ्च","question_count":500,"bytes":519297,"subtopics":["Search, A* & Alpha-Beta","Logic, Bayes & CSPs","Fuzzy Logic & Genetic Algorithms","Neural Networks, CNN & ML/RL"]}]}
+{
+  "subject": "computer-science",
+  "title_en": "Computer Science & Applications (UGC NET Code 87)",
+  "title_hi": "कम्प्यूटर विज्ञान (UGC NET Code 87)",
+  "title_sa": "सङ्गणक-विज्ञानम् (UGC NET Code 87)",
+  "exam_name": "UGC NET Code 87 Computer Science & Applications",
+  "track": "ugc-net-cs",
+  "version": "1.0.0",
+  "license": "original-shriradhakrishna-agplv3",
+  "total_questions": 5000,
+  "total_bytes": 15663479,
+  "study_guides_count": 10,
+  "study_guides_bytes": 84603,
+  "mnemonics_count": 155,
+  "mnemonics_bytes": 164840,
+  "cheatsheets_count": 4,
+  "cheatsheets_bytes": 20359,
+  "units": [
+    {
+      "number": 1,
+      "code": "Unit 1",
+      "file": "unit-01.json",
+      "title_en": "Discrete Structures & Optimization",
+      "title_hi": "विविक्त संरचनाएँ एवं इष्टतमीकरण",
+      "title_sa": "विविक्त-संरचनाः इष्टतमीकरणञ्च",
+      "question_count": 500,
+      "bytes": 1475677,
+      "subtopics": [
+        "Logic, Sets & Relations",
+        "Combinatorics & Recurrences",
+        "Graph Theory & Trees",
+        "Boolean Algebra & LPP/PERT"
+      ],
+      "subtopics_hi": [
+        "तर्कशास्त्र, समुच्चय एवं संबंध",
+        "संचय-क्रमचय एवं पुनरावृत्ति संबंध",
+        "ग्राफ सिद्धान्त एवं वृक्ष",
+        "बूलियन बीजगणित एवं LPP/PERT"
+      ],
+      "subtopics_sa": [
+        "तर्कशास्त्रं समुच्चयाः सम्बन्धाश्च",
+        "सञ्चय-क्रमचयः पुनरावृत्ति-सम्बन्धाश्च",
+        "ग्राफ-सिद्धान्तः वृक्षाश्च",
+        "बूलियन्-बीजगणितं LPP/PERT च"
+      ]
+    },
+    {
+      "number": 2,
+      "code": "Unit 2",
+      "file": "unit-02.json",
+      "title_en": "Computer System Architecture",
+      "title_hi": "कम्प्यूटर तंत्र स्थापत्य",
+      "title_sa": "सङ्गणक-तन्त्र-स्थापत्यम्",
+      "question_count": 500,
+      "bytes": 1611938,
+      "subtopics": [
+        "Digital Logic & IEEE-754",
+        "Pipelining & Speedup",
+        "Cache Mapping & EMAT",
+        "Virtual Memory, I/O & Flynn"
+      ],
+      "subtopics_hi": [
+        "डिजिटल लॉजिक एवं IEEE-754",
+        "पाइपलाइनिंग एवं त्वरण (स्पीडअप)",
+        "कैश मैपिंग एवं EMAT",
+        "वर्चुअल मेमोरी, I/O एवं फ्लिन वर्गीकरण"
+      ],
+      "subtopics_sa": [
+        "अङ्कीय-तर्कः IEEE-754 च",
+        "पाइपलाइनिंग् त्वरणञ्च",
+        "कैश-मैपिंग् EMAT च",
+        "आभासी-स्मृतिः I/O फ्लिन्-वर्गीकरणञ्च"
+      ]
+    },
+    {
+      "number": 3,
+      "code": "Unit 3",
+      "file": "unit-03.json",
+      "title_en": "Programming Languages & Computer Graphics",
+      "title_hi": "प्रोग्रामिंग भाषाएँ एवं कम्प्यूटर ग्राफिक्स",
+      "title_sa": "प्रोग्रामिंग-भाषाः चित्रक्रीडा च",
+      "question_count": 500,
+      "bytes": 1411131,
+      "subtopics": [
+        "C/C++, OOP & JVM",
+        "Parameter Passing & Scoping",
+        "2D/3D Transformations & Clipping",
+        "Rasterization, Curves & Z-Buffer"
+      ],
+      "subtopics_hi": [
+        "C/C++, OOP एवं JVM",
+        "पैरामीटर पासिंग एवं स्कोपिंग",
+        "2D/3D रूपांतरण एवं क्लिपिंग",
+        "रास्टराइज़ेशन, वक्र एवं Z-बफर"
+      ],
+      "subtopics_sa": [
+        "C/C++, OOP तथा JVM",
+        "प्राचल-प्रदानं परिधिश्च",
+        "2D/3D रूपान्तरणं क्लिपिंग् च",
+        "रास्टराइज़ेशन् वक्राः Z-बफरश्च"
+      ]
+    },
+    {
+      "number": 4,
+      "code": "Unit 4",
+      "file": "unit-04.json",
+      "title_en": "Database Management Systems (DBMS)",
+      "title_hi": "डेटाबेस प्रबन्धन प्रणाली",
+      "title_sa": "दत्तांशकोश-प्रबन्धन-प्रणाली",
+      "question_count": 500,
+      "bytes": 1606181,
+      "subtopics": [
+        "Relational Algebra & SQL",
+        "Normalization & Functional Dependencies",
+        "B/B+ Trees & Hashing",
+        "Transactions, 2PL, Recovery & Mining"
+      ],
+      "subtopics_hi": [
+        "संबंधपरक बीजगणित एवं SQL",
+        "सामान्यीकरण एवं कार्यात्मक निर्भरता",
+        "B/B+ ट्री एवं हैशिंग",
+        "लेनदेन (ट्रांज़ैक्शन), 2PL, पुनर्प्राप्ति एवं माइनिंग"
+      ],
+      "subtopics_sa": [
+        "सम्बन्धपरक-बीजगणितं SQL च",
+        "सामान्यीकरणं कार्यात्मक-निर्भरता च",
+        "B/B+ वृक्षाः हैशिंग् च",
+        "व्यवहारः 2PL पुनर्प्राप्तिश्च"
+      ]
+    },
+    {
+      "number": 5,
+      "code": "Unit 5",
+      "file": "unit-05.json",
+      "title_en": "System Software & Operating Systems",
+      "title_hi": "सिस्टम सॉफ्टवेयर एवं ऑपरेटिंग सिस्टम",
+      "title_sa": "तन्त्र-सॉफ्टवेयर प्रचालन-तन्त्रञ्च",
+      "question_count": 500,
+      "bytes": 1655346,
+      "subtopics": [
+        "CPU Scheduling",
+        "Synchronization & Deadlocks",
+        "Paging & Page Replacement",
+        "Disk Scheduling, Files & Unix"
+      ],
+      "subtopics_hi": [
+        "CPU अनुसूचन (शेड्यूलिंग)",
+        "समन्वयन एवं गतिरोध (डेडलॉक)",
+        "पेजिंग एवं पृष्ठ प्रतिस्थापन",
+        "डिस्क अनुसूचन, फ़ाइल प्रणाली एवं यूनिक्स"
+      ],
+      "subtopics_sa": [
+        "CPU अनुसूचनम्",
+        "समन्वयनं गतिरोधश्च",
+        "पेजिंग् पृष्ठ-प्रतिस्थापनञ्च",
+        "डिस्क-अनुसूचनं सञ्चिका-प्रणाली च"
+      ]
+    },
+    {
+      "number": 6,
+      "code": "Unit 6",
+      "file": "unit-06.json",
+      "title_en": "Software Engineering",
+      "title_hi": "सॉफ्टवेयर अभियांत्रिकी",
+      "title_sa": "सॉफ्टवेयर-अभियान्त्रिकी",
+      "question_count": 500,
+      "bytes": 1356542,
+      "subtopics": [
+        "Process Models & Agile",
+        "Cohesion, Coupling & UML",
+        "Cyclomatic Complexity, FP & COCOMO",
+        "Testing, CMMI & Reliability"
+      ],
+      "subtopics_hi": [
+        "प्रक्रिया मॉडल एवं एजाइल",
+        "संसंजन (कोहेज़न), युग्मन (कपलिंग) एवं UML",
+        "साइक्लोमैटिक जटिलता, FP एवं COCOMO",
+        "परीक्षण, CMMI एवं विश्वसनीयता"
+      ],
+      "subtopics_sa": [
+        "प्रक्रिया-प्रतिरूपाणि एजाइलश्च",
+        "संसंजनं युग्मनं UML च",
+        "साइक्लोमैटिक-जटिलता FP COCOMO च",
+        "परीक्षणं CMMI विश्वसनीयता च"
+      ]
+    },
+    {
+      "number": 7,
+      "code": "Unit 7",
+      "file": "unit-07.json",
+      "title_en": "Data Structures & Algorithms",
+      "title_hi": "डेटा संरचनाएँ एवं कलनविधि",
+      "title_sa": "दत्तांश-संरचनाः कलनविधयश्च",
+      "question_count": 500,
+      "bytes": 1584236,
+      "subtopics": [
+        "Asymptotics & Master Theorem",
+        "Trees, Heaps & Hashing",
+        "Greedy, DP & Graph Algorithms",
+        "String Matching & NP-Completeness"
+      ],
+      "subtopics_hi": [
+        "अनंतस्पर्शी विश्लेषण एवं मास्टर प्रमेय",
+        "वृक्ष, हीप एवं हैशिंग",
+        "लोभी (ग्रीडी), गतिशील प्रोग्रामिंग एवं ग्राफ कलनविधि",
+        "स्ट्रिंग मिलान एवं NP-पूर्णता"
+      ],
+      "subtopics_sa": [
+        "अनन्तस्पर्शी-विश्लेषणं मास्टर-प्रमेयश्च",
+        "वृक्षाः हीपाः हैशिंग् च",
+        "लोभी-पद्धतिः गतिशील-प्रोग्रामिंग् च",
+        "सूत्र-मेलनं NP-पूर्णता च"
+      ]
+    },
+    {
+      "number": 8,
+      "code": "Unit 8",
+      "file": "unit-08.json",
+      "title_en": "Theory of Computation & Compilers",
+      "title_hi": "संगणना सिद्धान्त एवं कम्पाइलर",
+      "title_sa": "सङ्गणना-सिद्धान्तः कम्पाइलरश्च",
+      "question_count": 500,
+      "bytes": 1831807,
+      "subtopics": [
+        "Chomsky Hierarchy & Automata",
+        "Closure, Pumping Lemma & Decidability",
+        "LL(1)/LR Parsers & FIRST/FOLLOW",
+        "SDT, Optimization & Code Gen"
+      ],
+      "subtopics_hi": [
+        "चोम्स्की पदानुक्रम एवं ऑटोमेटा",
+        "संवृतता, पम्पिंग लेमा एवं निर्णयेयता",
+        "LL(1)/LR पार्सर एवं FIRST/FOLLOW",
+        "SDT, अनुकूलन एवं कोड जनरेशन"
+      ],
+      "subtopics_sa": [
+        "चोम्स्की-पदानुक्रमः ऑटोमेटा च",
+        "संवृतता पम्पिंग्-प्रमेयिका निर्णयेयता च",
+        "LL(1)/LR पार्सराः FIRST/FOLLOW च",
+        "SDT अनुकूलनं कूट-जननञ्च"
+      ]
+    },
+    {
+      "number": 9,
+      "code": "Unit 9",
+      "file": "unit-09.json",
+      "title_en": "Data Communication & Computer Networks",
+      "title_hi": "डेटा संचार एवं कम्प्यूटर नेटवर्क",
+      "title_sa": "दत्तांश-सञ्चारः सङ्गणक-जालञ्च",
+      "question_count": 500,
+      "bytes": 1556495,
+      "subtopics": [
+        "Shannon/Nyquist & Error Control",
+        "Flow Control & MAC Protocols",
+        "CIDR Subnetting & Routing",
+        "TCP/UDP, DNS & Cryptography"
+      ],
+      "subtopics_hi": [
+        "शैनन/नाइक्विस्ट एवं त्रुटि नियंत्रण",
+        "प्रवाह नियंत्रण एवं MAC प्रोटोकॉल",
+        "CIDR सबनेटिंग एवं रूटिंग",
+        "TCP/UDP, DNS एवं कूटलेखन"
+      ],
+      "subtopics_sa": [
+        "शैनन्-नाइक्विस्ट् त्रुटि-नियन्त्रणञ्च",
+        "प्रवाह-नियन्त्रणं MAC प्रोटोकॉलाः",
+        "CIDR सबनेटिंग् मार्गनिर्धारणञ्च",
+        "TCP/UDP, DNS कूटलेखनञ्च"
+      ]
+    },
+    {
+      "number": 10,
+      "code": "Unit 10",
+      "file": "unit-10.json",
+      "title_en": "Artificial Intelligence & Soft Computing",
+      "title_hi": "कृत्रिम बुद्धिमत्ता एवं सॉफ्ट कम्प्यूटिंग",
+      "title_sa": "कृत्रिम-बुद्धिमत्ता मृदु-सङ्गणनञ्च",
+      "question_count": 500,
+      "bytes": 1574126,
+      "subtopics": [
+        "Search, A* & Alpha-Beta",
+        "Logic, Bayes & CSPs",
+        "Fuzzy Logic & Genetic Algorithms",
+        "Neural Networks, CNN & ML/RL"
+      ],
+      "subtopics_hi": [
+        "खोज, A* एवं अल्फा-बीटा छँटाई",
+        "तर्क, बेयस एवं CSP",
+        "फ़ज़ी लॉजिक एवं आनुवंशिक कलनविधि",
+        "तंत्रिका जाल, CNN एवं ML/RL"
+      ],
+      "subtopics_sa": [
+        "अन्वेषणम् A* अल्फा-बीटा च",
+        "तर्कः बेयस्-प्रमेयः CSP च",
+        "फज़ी-तर्कः आनुवंशिक-कलनविधयश्च",
+        "तन्त्रिका-जालानि CNN ML/RL च"
+      ]
+    }
+  ],
+  "exam_name_hi": "UGC NET कोड 87 कम्प्यूटर विज्ञान एवं अनुप्रयोग",
+  "exam_name_sa": "UGC NET कोड 87 सङ्गणक-विज्ञानम् अनुप्रयोगश्च"
+}

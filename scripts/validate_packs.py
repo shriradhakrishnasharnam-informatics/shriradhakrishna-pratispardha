@@ -135,6 +135,26 @@ def validate_json_file(
                 for field in (q.get("stem", ""), q.get("explanation", ""), q.get("mnemonic", ""), q.get("formula_or_key_fact", ""), *(opts or [])):
                     if not balanced_latex(str(field)):
                         errors.append(f"{rel}[{qid}]: unbalanced LaTeX delimiters in {str(field)[:80]!r}")
+                lv = q.get("language_variants") or {}
+                for lc in ("hi", "sa"):
+                    v = lv.get(lc)
+                    if not isinstance(v, dict):
+                        errors.append(f"{rel}[{qid}]: missing language_variants.{lc}")
+                        continue
+                    v_stem = str(v.get("stem", ""))
+                    v_expl = str(v.get("explanation", ""))
+                    v_opts = v.get("options")
+                    if not re.search(r"[\u0900-\u097F]", v_stem):
+                        errors.append(f"{rel}[{qid}]: language_variants.{lc}.stem missing Devanagari")
+                    if not re.search(r"[\u0900-\u097F]", v_expl):
+                        errors.append(f"{rel}[{qid}]: language_variants.{lc}.explanation missing Devanagari")
+                    if not isinstance(v_opts, list) or len(v_opts) != 4:
+                        errors.append(f"{rel}[{qid}]: language_variants.{lc}.options must have 4 items")
+                    elif len({str(o).strip() for o in v_opts}) != 4:
+                        errors.append(f"{rel}[{qid}]: duplicate options in language_variants.{lc}")
+                    for field in (v_stem, v_expl, str(v.get("mnemonic", "")), str(v.get("exam_trap_note", "")), str(v.get("formula_or_key_fact", "")), *(v_opts or [])):
+                        if not balanced_latex(str(field)):
+                            errors.append(f"{rel}[{qid}]: unbalanced LaTeX in {lc} field {str(field)[:80]!r}")
 
             stem_hash = norm_stem_hash(q.get("stem", ""))
             if not stem_hash:

@@ -1,1 +1,662 @@
-{"pack_id":"botany-cheatsheets","title":"Botany (CSIR-UGC NET Life Sciences & Asst. Prof.) — A4 Print Cheat Sheets","subject":"botany","version":"1.0.0","license":"original-shriradhakrishna-agplv3","cheatsheets":[{"id":"bot-cs-01","subject":"botany","number":1,"title_en":"Angiosperm Families & Lower Plants","title_hi":"आवृतबीजी कुल एवं निम्न पादप वर्ग","subtitle":"CSIR-UGC NET Life Sciences (Botany) — A4 Print Sheet 1/4","sections":[{"heading":"High-Yield Angiosperm Families","rows":[["Brassicaceae","Cruciform 4C, tetradynamous 2+4A, siliqua","Glucosinolates"],["Fabaceae","Vexillary, (9)+1 stamens, legume","Root nodules"],["Asteraceae","Capitulum, syngenesious, pappus, cypsela","Inulin"],["Solanaceae","Oblique swollen placenta, persistent calyx","Tropane alkaloids"],["Lamiaceae","Square stem, verticillaster, gynobasic style","Essential oils"],["Poaceae","Spikelet, lemma/palea, lodicules, caryopsis","Silica bodies"]]},{"heading":"Algal & Fungal Divisions","rows":[["Chlorophyceae","Chl a,b · Starch · Cellulose","2 equal apical flagella"],["Phaeophyceae","Chl a,c · Fucoxanthin · Laminarin · Algin","2 lateral unequal"],["Rhodophyceae","Chl a,d · Phycoerythrin · Floridean starch","No flagella"],["Oomycetes","Cellulose wall (NOT chitin!) · Oospore","Phytophthora, Albugo"],["Ascomycetes / Basidio","8 endogenous / 4 exogenous spores","Dolipore in Basidio"]]}]},{"id":"bot-cs-02","subject":"botany","number":2,"title_en":"Anatomy, Embryology & Plant Physiology","title_hi":"पादप शारीरिकी, भ्रूणविज्ञान एवं कार्यिकी","subtitle":"CSIR-UGC NET Life Sciences (Botany) — A4 Print Sheet 2/4","sections":[{"heading":"Anatomy & Embryology","rows":[["ABCDE Model","A=Sep, AB=Pet, BC=Sta, C=Car","E (SEP) in all whorls"],["Polygonum vs Oenothera","Mono 8n (3n endo) vs Mono 4n (2n endo)","Fritillaria = 5n endo"],["Anomalous Stems","Boerhaavia rings · Bignonia wedges · Dracaena","Salvadora included phloem"]]},{"heading":"Physiology & Hormones","rows":[["Water Potential","$\\Psi_w = \\Psi_s + \\Psi_p$; $\\Psi_s=-iCRT$","High → Low movement"],["Auxin / GA / CK","Trp→TIR1 · GGPP→GID1 · AMP→AHK","Key signaling pairs"],["ABA / Eth / JA / SA","Carot→PYR · Met→ETR1 · ALA→COI1 · Chor→NPR1","Stress & defense"],["Mineral Mobility","Mobile: N,P,K,Mg | Immobile: Ca,Fe,B","Old vs Young symptoms"]]}]},{"id":"bot-cs-03","subject":"botany","number":3,"title_en":"Biochemistry, Molecular Biology & Genetics","title_hi":"जैवरसायन, आण्विक जीवविज्ञान एवं आनुवंशिकी","subtitle":"CSIR-UGC NET Life Sciences (Botany) — A4 Print Sheet 3/4","sections":[{"heading":"Enzymes & Pathways","rows":[["Michaelis-Menten","$v_0 = V_{\\max}[S]/(K_m+[S])$","Competitive $K_m^{\\text{app}}=\\alpha K_m$"],["Lineweaver-Burk","Comp: Y-axis · Non: X-axis · Uncomp: Parallel","Intercept check"],["Secondary Metabolites","Terpenes: MVA/MEP · Phenolics: Shikimate","Alkaloids: Amino acids"]]},{"heading":"Genetics & Molecular Core","rows":[["Plant RNA Pol I–V","IV/V drive RdDM (CHH methylation)","Land-plant exclusive"],["Epistasis Ratios","9:3:4 · 12:3:1 · 9:7 · 15:1 · 13:3","Sum always = 16"],["Hardy-Weinberg","$p^2+2pq+q^2=1$","Carriers = $2pq$"],["Linkage & Interference","$1\\%\\,\\text{RF}=1\\,\\text{cM}$; $I=1-\\text{Obs}/\\text{Exp}$","Max single RF = 50%"]]}]},{"id":"bot-cs-04","subject":"botany","number":4,"title_en":"Biotechnology, Pathology & Ecology","title_hi":"जैवप्रौद्योगिकी, रोगविज्ञान एवं पारिस्थितिकी","subtitle":"CSIR-UGC NET Life Sciences (Botany) — A4 Print Sheet 4/4","sections":[{"heading":"Biotech & Pathology","rows":[["Skoog-Miller Ratio","High Auxin=Root; High CK=Shoot","Equal=Callus"],["Marker Dominance","Co-dom: RFLP/SSR/SNP | Dom: RAPD/AFLP","PCR $N=N_0 2^n$"],["Key Diseases","Potato LB (*Phytophthora*), Wheat Rust (*Puccinia*)","Phytoplasma: tetracycline"]]},{"heading":"Ecology & Economic Botany","rows":[["Energy & GPP","Lindeman 10% · $\\text{GPP}=\\text{NPP}+R$","Energy pyramid upright"],["India's 4 Hotspots","Himalaya, Indo-Burma, W. Ghats, Sundaland","Endemic plants ≥1,500"],["Economic Parts","Cotton=seed hair · Jute=bast · Saffron=stigma","Clove=flower bud"]]}]}]}
+{
+  "pack_id": "botany-cheatsheets",
+  "title": "Botany (CSIR-UGC NET Life Sciences & Asst. Prof.) — A4 Print Cheat Sheets",
+  "subject": "botany",
+  "version": "1.0.0",
+  "license": "original-shriradhakrishna-agplv3",
+  "cheatsheets": [
+    {
+      "id": "bot-cs-01",
+      "subject": "botany",
+      "number": 1,
+      "title_en": "Angiosperm Families & Lower Plants",
+      "title_hi": "आवृतबीजी कुल एवं निम्न पादप",
+      "subtitle": "CSIR-UGC NET Life Sciences (Botany) — A4 Print Sheet 1/4",
+      "sections": [
+        {
+          "heading": "High-Yield Angiosperm Families",
+          "rows": [
+            [
+              "Brassicaceae",
+              "Cruciform 4C, tetradynamous 2+4A, siliqua",
+              "Glucosinolates"
+            ],
+            [
+              "Fabaceae",
+              "Vexillary, (9)+1 stamens, legume",
+              "Root nodules"
+            ],
+            [
+              "Asteraceae",
+              "Capitulum, syngenesious, pappus, cypsela",
+              "Inulin"
+            ],
+            [
+              "Solanaceae",
+              "Oblique swollen placenta, persistent calyx",
+              "Tropane alkaloids"
+            ],
+            [
+              "Lamiaceae",
+              "Square stem, verticillaster, gynobasic style",
+              "Essential oils"
+            ],
+            [
+              "Poaceae",
+              "Spikelet, lemma/palea, lodicules, caryopsis",
+              "Silica bodies"
+            ]
+          ]
+        },
+        {
+          "heading": "Algal & Fungal Divisions",
+          "rows": [
+            [
+              "Chlorophyceae",
+              "Chl a,b · Starch · Cellulose",
+              "2 equal apical flagella"
+            ],
+            [
+              "Phaeophyceae",
+              "Chl a,c · Fucoxanthin · Laminarin · Algin",
+              "2 lateral unequal"
+            ],
+            [
+              "Rhodophyceae",
+              "Chl a,d · Phycoerythrin · Floridean starch",
+              "No flagella"
+            ],
+            [
+              "Oomycetes",
+              "Cellulose wall (NOT chitin!) · Oospore",
+              "Phytophthora, Albugo"
+            ],
+            [
+              "Ascomycetes / Basidio",
+              "8 endogenous / 4 exogenous spores",
+              "Dolipore in Basidio"
+            ]
+          ]
+        }
+      ],
+      "title_sa": "आवृतबीजी-कुलानि निम्न-पादपाश्च",
+      "subtitle_hi": "CSIR-UGC NET जीवविज्ञान (वनस्पति) — A4 मुद्रण पत्रक 1/4",
+      "subtitle_sa": "CSIR-UGC NET वनस्पति-विज्ञानम् — A4 मुद्रण-पत्रकम् 1/4",
+      "sections_hi": [
+        {
+          "heading": "प्रमुख आवृतबीजी कुल",
+          "rows": [
+            [
+              "Brassicaceae",
+              "Cruciform 4C, tetradynamous 2+4A, siliqua",
+              "Glucosinolates"
+            ],
+            [
+              "Fabaceae",
+              "Vexillary, (9)+1 stamens, legume",
+              "Root nodules"
+            ],
+            [
+              "Asteraceae",
+              "Capitulum, syngenesious, pappus, cypsela",
+              "Inulin"
+            ],
+            [
+              "Solanaceae",
+              "Oblique swollen placenta, persistent calyx",
+              "Tropane alkaloids"
+            ],
+            [
+              "Lamiaceae",
+              "Square stem, verticillaster, gynobasic style",
+              "Essential oils"
+            ],
+            [
+              "Poaceae",
+              "Spikelet, lemma/palea, lodicules, caryopsis",
+              "Silica bodies"
+            ]
+          ]
+        },
+        {
+          "heading": "शैवाल एवं कवक प्रभाग",
+          "rows": [
+            [
+              "Chlorophyceae",
+              "Chl a,b · Starch · Cellulose",
+              "2 equal apical flagella"
+            ],
+            [
+              "Phaeophyceae",
+              "Chl a,c · Fucoxanthin · Laminarin · Algin",
+              "2 lateral unequal"
+            ],
+            [
+              "Rhodophyceae",
+              "Chl a,d · Phycoerythrin · Floridean starch",
+              "No flagella"
+            ],
+            [
+              "Oomycetes",
+              "सेलुलोज़ भित्ति (NOT chitin!) · Oospore",
+              "Phytophthora, Albugo"
+            ],
+            [
+              "Ascomycetes / Basidio",
+              "8 endogenous / 4 exogenous spores",
+              "Dolipore in Basidio"
+            ]
+          ]
+        }
+      ],
+      "sections_sa": [
+        {
+          "heading": "प्रमुख-आवृतबीजी-कुलानि",
+          "rows": [
+            [
+              "Brassicaceae",
+              "Cruciform 4C, tetradynamous 2+4A, siliqua",
+              "Glucosinolates"
+            ],
+            [
+              "Fabaceae",
+              "Vexillary, (9)+1 stamens, legume",
+              "Root nodules"
+            ],
+            [
+              "Asteraceae",
+              "Capitulum, syngenesious, pappus, cypsela",
+              "Inulin"
+            ],
+            [
+              "Solanaceae",
+              "Oblique swollen placenta, persistent calyx",
+              "Tropane alkaloids"
+            ],
+            [
+              "Lamiaceae",
+              "Square stem, verticillaster, gynobasic style",
+              "Essential oils"
+            ],
+            [
+              "Poaceae",
+              "Spikelet, lemma/palea, lodicules, caryopsis",
+              "Silica bodies"
+            ]
+          ]
+        },
+        {
+          "heading": "शैवाल-कवक-प्रभागाः",
+          "rows": [
+            [
+              "Chlorophyceae",
+              "Chl a,b · Starch · Cellulose",
+              "2 equal apical flagella"
+            ],
+            [
+              "Phaeophyceae",
+              "Chl a,c · Fucoxanthin · Laminarin · Algin",
+              "2 lateral unequal"
+            ],
+            [
+              "Rhodophyceae",
+              "Chl a,d · Phycoerythrin · Floridean starch",
+              "No flagella"
+            ],
+            [
+              "Oomycetes",
+              "सेलुलोज़-भित्तिः (NOT chitin!) · Oospore",
+              "Phytophthora, Albugo"
+            ],
+            [
+              "Ascomycetes / Basidio",
+              "8 endogenous / 4 exogenous spores",
+              "Dolipore in Basidio"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bot-cs-02",
+      "subject": "botany",
+      "number": 2,
+      "title_en": "Anatomy, Embryology & Plant Physiology",
+      "title_hi": "शारीरिकी, भ्रूणविज्ञान एवं पादप कार्यिकी",
+      "subtitle": "CSIR-UGC NET Life Sciences (Botany) — A4 Print Sheet 2/4",
+      "sections": [
+        {
+          "heading": "Anatomy & Embryology",
+          "rows": [
+            [
+              "ABCDE Model",
+              "A=Sep, AB=Pet, BC=Sta, C=Car",
+              "E (SEP) in all whorls"
+            ],
+            [
+              "Polygonum vs Oenothera",
+              "Mono 8n (3n endo) vs Mono 4n (2n endo)",
+              "Fritillaria = 5n endo"
+            ],
+            [
+              "Anomalous Stems",
+              "Boerhaavia rings · Bignonia wedges · Dracaena",
+              "Salvadora included phloem"
+            ]
+          ]
+        },
+        {
+          "heading": "Physiology & Hormones",
+          "rows": [
+            [
+              "Water Potential",
+              "$\\Psi_w = \\Psi_s + \\Psi_p$; $\\Psi_s=-iCRT$",
+              "High → Low movement"
+            ],
+            [
+              "Auxin / GA / CK",
+              "Trp→TIR1 · GGPP→GID1 · AMP→AHK",
+              "Key signaling pairs"
+            ],
+            [
+              "ABA / Eth / JA / SA",
+              "Carot→PYR · Met→ETR1 · ALA→COI1 · Chor→NPR1",
+              "Stress & defense"
+            ],
+            [
+              "Mineral Mobility",
+              "Mobile: N,P,K,Mg | Immobile: Ca,Fe,B",
+              "Old vs Young symptoms"
+            ]
+          ]
+        }
+      ],
+      "title_sa": "शारीरिकी, भ्रूणविज्ञानं पादप-कार्यिकी च",
+      "subtitle_hi": "CSIR-UGC NET जीवविज्ञान (वनस्पति) — A4 मुद्रण पत्रक 2/4",
+      "subtitle_sa": "CSIR-UGC NET वनस्पति-विज्ञानम् — A4 मुद्रण-पत्रकम् 2/4",
+      "sections_hi": [
+        {
+          "heading": "शारीरिकी एवं भ्रूणविज्ञान",
+          "rows": [
+            [
+              "ABCDE Model",
+              "A=Sep, AB=Pet, BC=Sta, C=Car",
+              "E (SEP) in all whorls"
+            ],
+            [
+              "Polygonum vs Oenothera",
+              "Mono 8n (3n endo) vs Mono 4n (2n endo)",
+              "Fritillaria = 5n endo"
+            ],
+            [
+              "Anomalous Stems",
+              "Boerhaavia rings · Bignonia wedges · Dracaena",
+              "Salvadora included phloem"
+            ]
+          ]
+        },
+        {
+          "heading": "कार्यिकी एवं पादप हार्मोन",
+          "rows": [
+            [
+              "Water Potential",
+              "$\\Psi_w = \\Psi_s + \\Psi_p$; $\\Psi_s=-iCRT$",
+              "High → Low movement"
+            ],
+            [
+              "Auxin / GA / CK",
+              "Trp→TIR1 · GGPP→GID1 · AMP→AHK",
+              "Key signaling pairs"
+            ],
+            [
+              "ABA / Eth / JA / SA",
+              "Carot→PYR · Met→ETR1 · ALA→COI1 · Chor→NPR1",
+              "Stress & defense"
+            ],
+            [
+              "Mineral Mobility",
+              "Mobile: N,P,K,Mg | Immobile: Ca,Fe,B",
+              "Old vs Young symptoms"
+            ]
+          ]
+        }
+      ],
+      "sections_sa": [
+        {
+          "heading": "शारीरिकी भ्रूणविज्ञानञ्च",
+          "rows": [
+            [
+              "ABCDE Model",
+              "A=Sep, AB=Pet, BC=Sta, C=Car",
+              "E (SEP) in all whorls"
+            ],
+            [
+              "Polygonum vs Oenothera",
+              "Mono 8n (3n endo) vs Mono 4n (2n endo)",
+              "Fritillaria = 5n endo"
+            ],
+            [
+              "Anomalous Stems",
+              "Boerhaavia rings · Bignonia wedges · Dracaena",
+              "Salvadora included phloem"
+            ]
+          ]
+        },
+        {
+          "heading": "कार्यिकी पादप-हार्मोनाश्च",
+          "rows": [
+            [
+              "Water Potential",
+              "$\\Psi_w = \\Psi_s + \\Psi_p$; $\\Psi_s=-iCRT$",
+              "High → Low movement"
+            ],
+            [
+              "Auxin / GA / CK",
+              "Trp→TIR1 · GGPP→GID1 · AMP→AHK",
+              "Key signaling pairs"
+            ],
+            [
+              "ABA / Eth / JA / SA",
+              "Carot→PYR · Met→ETR1 · ALA→COI1 · Chor→NPR1",
+              "Stress & defense"
+            ],
+            [
+              "Mineral Mobility",
+              "Mobile: N,P,K,Mg | Immobile: Ca,Fe,B",
+              "Old vs Young symptoms"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bot-cs-03",
+      "subject": "botany",
+      "number": 3,
+      "title_en": "Biochemistry, Molecular Biology & Genetics",
+      "title_hi": "जैवरसायन, आण्विक जीवविज्ञान एवं आनुवंशिकी",
+      "subtitle": "CSIR-UGC NET Life Sciences (Botany) — A4 Print Sheet 3/4",
+      "sections": [
+        {
+          "heading": "Enzymes & Pathways",
+          "rows": [
+            [
+              "Michaelis-Menten",
+              "$v_0 = V_{\\max}[S]/(K_m+[S])$",
+              "Competitive $K_m^{\\text{app}}=\\alpha K_m$"
+            ],
+            [
+              "Lineweaver-Burk",
+              "Comp: Y-axis · Non: X-axis · Uncomp: Parallel",
+              "Intercept check"
+            ],
+            [
+              "Secondary Metabolites",
+              "Terpenes: MVA/MEP · Phenolics: Shikimate",
+              "Alkaloids: Amino acids"
+            ]
+          ]
+        },
+        {
+          "heading": "Genetics & Molecular Core",
+          "rows": [
+            [
+              "Plant RNA Pol I–V",
+              "IV/V drive RdDM (CHH methylation)",
+              "Land-plant exclusive"
+            ],
+            [
+              "Epistasis Ratios",
+              "9:3:4 · 12:3:1 · 9:7 · 15:1 · 13:3",
+              "Sum always = 16"
+            ],
+            [
+              "Hardy-Weinberg",
+              "$p^2+2pq+q^2=1$",
+              "Carriers = $2pq$"
+            ],
+            [
+              "Linkage & Interference",
+              "$1\\%\\,\\text{RF}=1\\,\\text{cM}$; $I=1-\\text{Obs}/\\text{Exp}$",
+              "Max single RF = 50%"
+            ]
+          ]
+        }
+      ],
+      "title_sa": "जैवरसायनम्, आण्विक-जीवविज्ञानम् आनुवंशिकी च",
+      "subtitle_hi": "CSIR-UGC NET जीवविज्ञान (वनस्पति) — A4 मुद्रण पत्रक 3/4",
+      "subtitle_sa": "CSIR-UGC NET वनस्पति-विज्ञानम् — A4 मुद्रण-पत्रकम् 3/4",
+      "sections_hi": [
+        {
+          "heading": "एन्ज़ाइम एवं उपापचय पथ",
+          "rows": [
+            [
+              "Michaelis-Menten",
+              "$v_0 = V_{\\max}[S]/(K_m+[S])$",
+              "Competitive $K_m^{\\text{app}}=\\alpha K_m$"
+            ],
+            [
+              "Lineweaver-Burk",
+              "Comp: Y-axis · Non: X-axis · Uncomp: Parallel",
+              "Intercept check"
+            ],
+            [
+              "Secondary Metabolites",
+              "Terpenes: MVA/MEP · Phenolics: Shikimate",
+              "Alkaloids: Amino acids"
+            ]
+          ]
+        },
+        {
+          "heading": "आनुवंशिकी एवं आण्विक मूल",
+          "rows": [
+            [
+              "Plant RNA Pol I–V",
+              "IV/V drive RdDM (CHH methylation)",
+              "Land-plant exclusive"
+            ],
+            [
+              "Epistasis Ratios",
+              "9:3:4 · 12:3:1 · 9:7 · 15:1 · 13:3",
+              "Sum always = 16"
+            ],
+            [
+              "Hardy-Weinberg",
+              "$p^2+2pq+q^2=1$",
+              "Carriers = $2pq$"
+            ],
+            [
+              "Linkage & Interference",
+              "$1\\%\\,\\text{RF}=1\\,\\text{cM}$; $I=1-\\text{Obs}/\\text{Exp}$",
+              "Max single RF = 50%"
+            ]
+          ]
+        }
+      ],
+      "sections_sa": [
+        {
+          "heading": "एन्जाइमाः उपापचय-मार्गाश्च",
+          "rows": [
+            [
+              "Michaelis-Menten",
+              "$v_0 = V_{\\max}[S]/(K_m+[S])$",
+              "Competitive $K_m^{\\text{app}}=\\alpha K_m$"
+            ],
+            [
+              "Lineweaver-Burk",
+              "Comp: Y-axis · Non: X-axis · Uncomp: Parallel",
+              "Intercept check"
+            ],
+            [
+              "Secondary Metabolites",
+              "Terpenes: MVA/MEP · Phenolics: Shikimate",
+              "Alkaloids: Amino acids"
+            ]
+          ]
+        },
+        {
+          "heading": "आनुवंशिकी आण्विक-मूलञ्च",
+          "rows": [
+            [
+              "Plant RNA Pol I–V",
+              "IV/V drive RdDM (CHH methylation)",
+              "Land-plant exclusive"
+            ],
+            [
+              "Epistasis Ratios",
+              "9:3:4 · 12:3:1 · 9:7 · 15:1 · 13:3",
+              "Sum always = 16"
+            ],
+            [
+              "Hardy-Weinberg",
+              "$p^2+2pq+q^2=1$",
+              "Carriers = $2pq$"
+            ],
+            [
+              "Linkage & Interference",
+              "$1\\%\\,\\text{RF}=1\\,\\text{cM}$; $I=1-\\text{Obs}/\\text{Exp}$",
+              "Max single RF = 50%"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bot-cs-04",
+      "subject": "botany",
+      "number": 4,
+      "title_en": "Biotechnology, Pathology & Ecology",
+      "title_hi": "जैवप्रौद्योगिकी, रोगविज्ञान एवं पारिस्थितिकी",
+      "subtitle": "CSIR-UGC NET Life Sciences (Botany) — A4 Print Sheet 4/4",
+      "sections": [
+        {
+          "heading": "Biotech & Pathology",
+          "rows": [
+            [
+              "Skoog-Miller Ratio",
+              "High Auxin=Root; High CK=Shoot",
+              "Equal=Callus"
+            ],
+            [
+              "Marker Dominance",
+              "Co-dom: RFLP/SSR/SNP | Dom: RAPD/AFLP",
+              "PCR $N=N_0 2^n$"
+            ],
+            [
+              "Key Diseases",
+              "Potato LB (*Phytophthora*), Wheat Rust (*Puccinia*)",
+              "Phytoplasma: tetracycline"
+            ]
+          ]
+        },
+        {
+          "heading": "Ecology & Economic Botany",
+          "rows": [
+            [
+              "Energy & GPP",
+              "Lindeman 10% · $\\text{GPP}=\\text{NPP}+R$",
+              "Energy pyramid upright"
+            ],
+            [
+              "India's 4 Hotspots",
+              "Himalaya, Indo-Burma, W. Ghats, Sundaland",
+              "Endemic plants ≥1,500"
+            ],
+            [
+              "Economic Parts",
+              "Cotton=seed hair · Jute=bast · Saffron=stigma",
+              "Clove=flower bud"
+            ]
+          ]
+        }
+      ],
+      "title_sa": "जैवप्रौद्योगिकी, रोगविज्ञानं पारिस्थितिकी च",
+      "subtitle_hi": "CSIR-UGC NET जीवविज्ञान (वनस्पति) — A4 मुद्रण पत्रक 4/4",
+      "subtitle_sa": "CSIR-UGC NET वनस्पति-विज्ञानम् — A4 मुद्रण-पत्रकम् 4/4",
+      "sections_hi": [
+        {
+          "heading": "जैवप्रौद्योगिकी एवं रोगविज्ञान",
+          "rows": [
+            [
+              "Skoog-Miller Ratio",
+              "High Auxin=Root; High CK=Shoot",
+              "Equal=Callus"
+            ],
+            [
+              "Marker Dominance",
+              "Co-dom: RFLP/SSR/SNP | Dom: RAPD/AFLP",
+              "PCR $N=N_0 2^n$"
+            ],
+            [
+              "Key Diseases",
+              "Potato LB (*Phytophthora*), Wheat Rust (*Puccinia*)",
+              "Phytoplasma: tetracycline"
+            ]
+          ]
+        },
+        {
+          "heading": "पारिस्थितिकी एवं आर्थिक वनस्पतिविज्ञान",
+          "rows": [
+            [
+              "Energy & GPP",
+              "Lindeman 10% · $\\text{GPP}=\\text{NPP}+R$",
+              "Energy pyramid upright"
+            ],
+            [
+              "India's 4 Hotspots",
+              "Himalaya, Indo-Burma, W. Ghats, Sundaland",
+              "Endemic plants ≥1,500"
+            ],
+            [
+              "Economic Parts",
+              "Cotton=seed hair · Jute=bast · Saffron=stigma",
+              "Clove=flower bud"
+            ]
+          ]
+        }
+      ],
+      "sections_sa": [
+        {
+          "heading": "जैवप्रौद्योगिकी रोगविज्ञानञ्च",
+          "rows": [
+            [
+              "Skoog-Miller Ratio",
+              "High Auxin=Root; High CK=Shoot",
+              "Equal=Callus"
+            ],
+            [
+              "Marker Dominance",
+              "Co-dom: RFLP/SSR/SNP | Dom: RAPD/AFLP",
+              "PCR $N=N_0 2^n$"
+            ],
+            [
+              "Key Diseases",
+              "Potato LB (*Phytophthora*), Wheat Rust (*Puccinia*)",
+              "Phytoplasma: tetracycline"
+            ]
+          ]
+        },
+        {
+          "heading": "पारिस्थितिकी आर्थिक-वनस्पतिविज्ञानञ्च",
+          "rows": [
+            [
+              "Energy & GPP",
+              "Lindeman 10% · $\\text{GPP}=\\text{NPP}+R$",
+              "Energy pyramid upright"
+            ],
+            [
+              "India's 4 Hotspots",
+              "Himalaya, Indo-Burma, W. Ghats, Sundaland",
+              "Endemic plants ≥1,500"
+            ],
+            [
+              "Economic Parts",
+              "Cotton=seed hair · Jute=bast · Saffron=stigma",
+              "Clove=flower bud"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

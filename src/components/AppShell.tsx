@@ -34,12 +34,12 @@ const NAV_ITEMS: Array<{ route: NavRoute; labelKey: DictKey; icon: IconName }> =
   { route: 'settings', labelKey: 'navSettings', icon: 'settings' },
 ];
 
-const PHONE_NAV: Array<{ route: NavRoute; short: string; icon: IconName }> = [
-  { route: 'home', short: 'Home', icon: 'home' },
-  { route: 'subjects', short: 'CSIR', icon: 'subjects' },
-  { route: 'pyq', short: 'PYQ', icon: 'pyq' },
-  { route: 'exam', short: 'CBT', icon: 'exam' },
-  { route: 'mnemonics', short: 'Memory', icon: 'mnemonic' },
+const PHONE_NAV: Array<{ route: NavRoute; labelKey: DictKey; icon: IconName }> = [
+  { route: 'home', labelKey: 'phoneHome', icon: 'home' },
+  { route: 'subjects', labelKey: 'phoneCsir', icon: 'subjects' },
+  { route: 'pyq', labelKey: 'phonePyq', icon: 'pyq' },
+  { route: 'exam', labelKey: 'phoneCbt', icon: 'exam' },
+  { route: 'mnemonics', labelKey: 'phoneMemory', icon: 'mnemonic' },
 ];
 
 export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) => {
@@ -215,12 +215,12 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
             onClick={() => navigate(item.route)}
           >
             <Icon name={item.icon} size={20} style={prefs.iconStyle} />
-            <span>{item.short}</span>
+            <span>{t(prefs.lang, item.labelKey)}</span>
           </button>
         ))}
         <button type="button" className={`bottom-btn ${route === 'settings' ? 'active' : ''}`} onClick={() => navigate('settings')}>
           <Icon name="settings" size={20} style={prefs.iconStyle} />
-          <span>More</span>
+          <span>{t(prefs.lang, 'phoneMore')}</span>
         </button>
       </nav>
 

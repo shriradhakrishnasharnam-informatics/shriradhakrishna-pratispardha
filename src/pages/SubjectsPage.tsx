@@ -31,6 +31,16 @@ import {
   type SubjectDownloadProgress,
 } from '../services/subjectLoader';
 import { estimateVaultQuota } from '../services/vault';
+import { t } from '../i18n';
+import {
+  formatExamSection,
+  formatQType,
+  localizeCheatSheet,
+  localizeGuide,
+  localizeManifest,
+  localizeQuestion,
+  localizeUnitMeta,
+} from '../utils/i18nContent';
 import { Icon, type IconName } from '../components/Icons';
 import { MathText } from '../components/MathText';
 import type { SearchDoc } from '../workers/searchWorker';
@@ -357,15 +367,25 @@ export const SubjectsPage: React.FC = () => {
     for (const s of SUBJECT_IDS) {
       const cached = await loadAllCachedQuestionsForSubject(s);
       if (!cached.length) continue;
-      const docs: SearchDoc[] = cached.map((q) => ({
-        id: q.id,
-        kind: 'question',
-        title: q.stem.replace(/\$+/g, '').slice(0, 72),
-        subtitle: `${SUBJECT_META[s].labelEn} · ${q.unit ?? ''}`,
-        route: 'subjects',
-        refId: `${s}:unit-01.json`,
-        normText: `${q.subtopic ?? ''} ${q.mnemonic ?? ''}`,
-      }));
+      const docs: SearchDoc[] = cached.map((q) => {
+        const hi = q.language_variants?.hi;
+        const sa = q.language_variants?.sa;
+        const locTitle =
+          prefs.lang === 'hi'
+            ? hi?.stem ?? q.stem
+            : prefs.lang === 'sa'
+              ? sa?.stem ?? q.stem
+              : q.stem;
+        return {
+          id: q.id,
+          kind: 'question',
+          title: locTitle.replace(/\$+/g, '').slice(0, 72),
+          subtitle: `${SUBJECT_META[s].labelEn} · ${q.unit ?? ''}`,
+          route: 'subjects',
+          refId: `${s}:unit-01.json`,
+          normText: `${q.stem} ${hi?.stem ?? ''} ${sa?.stem ?? ''} ${q.subtopic ?? ''} ${hi?.subtopic ?? ''} ${sa?.subtopic ?? ''} ${q.mnemonic ?? ''} ${hi?.mnemonic ?? ''} ${sa?.mnemonic ?? ''}`,
+        };
+      });
       appendSearchDocs(docs);
       totalDocs += docs.length;
     }
@@ -393,7 +413,9 @@ export const SubjectsPage: React.FC = () => {
       if (qDifficulty !== 'all' && String(q.difficulty) !== qDifficulty) return false;
       if (qType !== 'all' && q.type !== qType) return false;
       if (qLower) {
-        const hay = `${q.stem} ${q.subtopic ?? ''} ${q.mnemonic ?? ''} ${q.explanation} ${q.formula_or_key_fact ?? ''}`.toLowerCase();
+        const hi = q.language_variants?.hi;
+        const sa = q.language_variants?.sa;
+        const hay = `${q.stem} ${hi?.stem ?? ''} ${sa?.stem ?? ''} ${q.subtopic ?? ''} ${hi?.subtopic ?? ''} ${q.mnemonic ?? ''} ${hi?.mnemonic ?? ''} ${q.explanation} ${hi?.explanation ?? ''} ${q.formula_or_key_fact ?? ''}`.toLowerCase();
         if (!hay.includes(qLower)) return false;
       }
       return true;
@@ -411,6 +433,9 @@ export const SubjectsPage: React.FC = () => {
 
   const activeGuide = guides[selectedGuideIdx] ?? guides[0] ?? null;
   const activeSheet = cheatsheets[activeSheetIdx] ?? cheatsheets[0] ?? null;
+  const lmActiveManifest = activeManifest ? localizeManifest(activeManifest, prefs.lang) : null;
+  const lgActiveGuide = activeGuide ? localizeGuide(activeGuide, prefs.lang) : null;
+  const lcsActiveSheet = activeSheet ? localizeCheatSheet(activeSheet, prefs.lang) : null;
 
   return (
     <div className="stack">
@@ -420,16 +445,16 @@ export const SubjectsPage: React.FC = () => {
           <div>
             <h2 className="brand-compound" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
               <Icon name="subjects" size={24} style={prefs.iconStyle} />
-              <span>CSIR-UGC NET Science &amp; CS Hub · 15,000 Verified Q&amp;As</span>
+              <span>{t(prefs.lang, 'subjHubTitle')}</span>
             </h2>
             <p className="ink-2" style={{ fontSize: '0.92rem' }}>
-              Unit-sharded offline packs for Physics (5,000 Qs), Botany (5,000 Qs) &amp; Computer Science (5,000 Qs) with local KaTeX equations, study guides, 463+ mnemonics, and A4 print cheat sheets.
+              {t(prefs.lang, 'subjHubDesc')}
             </p>
           </div>
           <div className="row">
             <button type="button" className="btn btn-sm" onClick={() => navigate('mnemonics')}>
               <Icon name="mnemonic" size={16} style={prefs.iconStyle} />
-              Mnemonic Vault
+              {t(prefs.lang, 'mnemonicsTitle')}
             </button>
             <button
               type="button"
@@ -440,7 +465,7 @@ export const SubjectsPage: React.FC = () => {
               }}
             >
               <Icon name="exam" size={16} style={prefs.iconStyle} />
-              Launch CBT Mock
+              {t(prefs.lang, 'launchCbtMock')}
             </button>
           </div>
         </div>
@@ -477,10 +502,10 @@ export const SubjectsPage: React.FC = () => {
         {/* Sub-Tabs */}
         <div className="row">
           {([
-            ['packs', 'Offline Packs & Units', 'download'],
-            ['guides', 'Study Guides', 'book'],
-            ['practice', 'Practice Unit Qs', 'drills'],
-            ['cheatsheets', 'A4 Cheat Sheets', 'print'],
+            ['packs', t(prefs.lang, 'tabPacks'), 'download'],
+            ['guides', t(prefs.lang, 'tabGuides'), 'book'],
+            ['practice', t(prefs.lang, 'tabPractice'), 'drills'],
+            ['cheatsheets', t(prefs.lang, 'tabCheatsheets'), 'print'],
           ] as const).map(([key, label, icon]) => (
             <button
               key={key}
@@ -506,7 +531,7 @@ export const SubjectsPage: React.FC = () => {
       {progress && progress.active && (
         <div className="card stack-sm no-print">
           <div className="row-between">
-            <strong>Downloading {SUBJECT_META[progress.subject].labelEn} offline pack…</strong>
+            <strong>{t(prefs.lang, 'downloadOffline')} · {labelFor(progress.subject)}…</strong>
             <span className="mono" style={{ fontSize: '0.82rem' }}>
               {progress.done} / {progress.total} ({formatMB(progress.bytesDone)} / {formatMB(progress.totalBytes)})
             </span>
@@ -528,6 +553,7 @@ export const SubjectsPage: React.FC = () => {
           <div className="grid-3">
             {SUBJECT_IDS.map((s) => {
               const m = manifests[s];
+              const lm = m ? localizeManifest(m, prefs.lang) : null;
               const cachedUnits = cachedBySubject[s].size;
               const totalUnits = m?.units.length ?? 0;
               const isFull = totalUnits > 0 && cachedUnits === totalUnits;
@@ -542,12 +568,12 @@ export const SubjectsPage: React.FC = () => {
                       <strong>{labelFor(s)}</strong>
                     </div>
                     <span className={`chip ${isFull ? 'chip-secondary' : 'chip-soft'}`}>
-                      {isFull ? 'Offline Ready' : `${cachedUnits}/${totalUnits} units`}
+                      {isFull ? t(prefs.lang, 'offlineReadyPill') : `${cachedUnits}/${totalUnits} ${t(prefs.lang, 'unitsLabel')}`}
                     </span>
                   </div>
-                  <div className="muted" style={{ fontSize: '0.8rem' }}>{SUBJECT_META[s].examTag}</div>
+                  <div className="muted" style={{ fontSize: '0.8rem' }}>{lm?.examName ?? SUBJECT_META[s].examTag}</div>
                   <div className="row-between" style={{ fontSize: '0.82rem' }}>
-                    <span><strong>{m ? m.total_questions.toLocaleString('en-IN') : '5,000'}</strong> Qs · {m?.mnemonics_count ?? 150}+ Mnemonics</span>
+                    <span><strong>{m ? m.total_questions.toLocaleString('en-IN') : '5,000'}</strong> {t(prefs.lang, 'qsLabel')} · {m?.mnemonics_count ?? 150}+ {t(prefs.lang, 'mnemonicsShort')}</span>
                     <span className="mono">{m ? formatMB(totalPackBytes) : '—'}</span>
                   </div>
                   <div className="row" style={{ marginTop: '0.2rem' }}>
@@ -558,11 +584,11 @@ export const SubjectsPage: React.FC = () => {
                       onClick={() => handleDownloadFullPack(s)}
                     >
                       <Icon name="download" size={14} style={prefs.iconStyle} />
-                      {isFull ? 'Re-verify Pack' : 'Download Offline'}
+                      {isFull ? t(prefs.lang, 'reverifyPack') : t(prefs.lang, 'downloadOffline')}
                     </button>
                     {cachedUnits > 0 && (
                       <button type="button" className="btn btn-sm" onClick={() => handleRemoveFullPack(s)}>
-                        Remove
+                        {t(prefs.lang, 'removeLabel')}
                       </button>
                     )}
                   </div>
@@ -574,52 +600,53 @@ export const SubjectsPage: React.FC = () => {
           {/* Storage Quota & Search Worker Indexer */}
           <div className="card row-between">
             <div className="stack-sm">
-              <strong>Offline IndexedDB Storage (`SRK_Pratispardha_Subjects_DB`)</strong>
+              <strong>{t(prefs.lang, 'idbStorageLabel')}</strong>
               <span className="muted" style={{ fontSize: '0.84rem' }}>
                 {quota.quota > 0
-                  ? `Browser storage used: ${formatMB(quota.usage)} / ${formatMB(quota.quota)} (${((quota.usage / quota.quota) * 100).toFixed(2)}%)`
-                  : 'Browser storage estimate unavailable in this environment.'}
+                  ? `${formatMB(quota.usage)} / ${formatMB(quota.quota)} (${((quota.usage / quota.quota) * 100).toFixed(2)}%)`
+                  : '—'}
               </span>
             </div>
             <button type="button" className="btn btn-sm" onClick={handleIndexAllCached}>
               <Icon name="search" size={14} style={prefs.iconStyle} />
-              Index Cached into Quick Jump
+              {t(prefs.lang, 'indexQuickJump')}
             </button>
           </div>
 
           {/* Unit Shards Grid for Active Subject */}
           {loadingManifest && !activeManifest ? (
-            <div className="card muted">Loading {labelFor(subject)} manifest…</div>
-          ) : activeManifest ? (
+            <div className="card muted">{t(prefs.lang, 'working')}</div>
+          ) : activeManifest && lmActiveManifest ? (
             <div className="card stack">
               <div className="row-between">
                 <div>
-                  <h3>{activeManifest.title_en} — {activeManifest.units.length} Syllabus Units</h3>
+                  <h3>{lmActiveManifest.title} — {activeManifest.units.length} {t(prefs.lang, 'syllabusUnitsLabel')}</h3>
                   <p className="muted" style={{ fontSize: '0.84rem' }}>
-                    {activeManifest.title_hi} · {activeManifest.total_questions.toLocaleString('en-IN')} Qs · {activeManifest.study_guides_count} Guides · {activeManifest.mnemonics_count} Mnemonics · {activeManifest.cheatsheets_count} A4 Cheat Sheets
+                    {lmActiveManifest.secondaryTitle ? `${lmActiveManifest.secondaryTitle} · ` : ''}{activeManifest.total_questions.toLocaleString('en-IN')} {t(prefs.lang, 'qsLabel')} · {activeManifest.study_guides_count} {t(prefs.lang, 'guidesShort')} · {activeManifest.mnemonics_count} {t(prefs.lang, 'mnemonicsShort')} · {activeManifest.cheatsheets_count} {t(prefs.lang, 'sheetsShort')}
                   </p>
                 </div>
-                <span className="chip chip-soft mono">{formatMB(activeManifest.total_bytes)} Q-banks</span>
+                <span className="chip chip-soft mono">{formatMB(activeManifest.total_bytes)} {t(prefs.lang, 'qBanksLabel')}</span>
               </div>
 
               <div className="grid-2">
                 {activeManifest.units.map((u) => {
+                  const lu = localizeUnitMeta(u, prefs.lang);
                   const isCached = cachedBySubject[subject].has(u.file);
                   const isBusy = busyUnit === `${subject}:${u.file}`;
                   return (
                     <div key={u.file} className="card-soft stack-sm">
                       <div className="row-between">
-                        <span className="chip chip-secondary">{u.code}</span>
+                        <span className="chip chip-secondary">{lu.code}</span>
                         <div className="row">
-                          <span className="mono muted" style={{ fontSize: '0.76rem' }}>{u.question_count} Qs · {formatMB(u.bytes)}</span>
-                          {isCached && <span className="pyq-offline-pill">Cached</span>}
+                          <span className="mono muted" style={{ fontSize: '0.76rem' }}>{u.question_count} {t(prefs.lang, 'qsLabel')} · {formatMB(u.bytes)}</span>
+                          {isCached && <span className="pyq-offline-pill">{t(prefs.lang, 'cachedPill')}</span>}
                         </div>
                       </div>
-                      <strong style={{ fontSize: '0.96rem' }}>{u.title_en}</strong>
-                      <div className="muted" style={{ fontSize: '0.82rem' }}>{u.title_hi}</div>
+                      <strong style={{ fontSize: '0.96rem' }}>{lu.title}</strong>
+                      {lu.secondaryTitle && <div className="muted" style={{ fontSize: '0.82rem' }}>{lu.secondaryTitle}</div>}
                       <div className="muted" style={{ fontSize: '0.78rem' }}>
-                        {u.subtopics.slice(0, 6).join(' · ')}
-                        {u.subtopics.length > 6 ? ' …' : ''}
+                        {lu.subtopics.slice(0, 6).join(' · ')}
+                        {lu.subtopics.length > 6 ? ' …' : ''}
                       </div>
                       <div className="row" style={{ marginTop: '0.2rem' }}>
                         <button
@@ -630,14 +657,14 @@ export const SubjectsPage: React.FC = () => {
                             setSubTab('practice');
                           }}
                         >
-                          Practice Unit
+                          {t(prefs.lang, 'practiceUnit')}
                         </button>
                         <button
                           type="button"
                           className="btn btn-sm"
                           onClick={() => handleLaunchUnitDrill(subject, u)}
                         >
-                          25-Q Drill
+                          {t(prefs.lang, 'drill25Q')}
                         </button>
                         <button
                           type="button"
@@ -645,7 +672,7 @@ export const SubjectsPage: React.FC = () => {
                           disabled={isBusy}
                           onClick={() => handleToggleUnit(subject, u)}
                         >
-                          {isBusy ? 'Working…' : isCached ? 'Clear Cache' : 'Cache Unit'}
+                          {isBusy ? t(prefs.lang, 'working') : isCached ? t(prefs.lang, 'clearCache') : t(prefs.lang, 'cacheUnit')}
                         </button>
                       </div>
                     </div>
@@ -661,55 +688,58 @@ export const SubjectsPage: React.FC = () => {
       {subTab === 'guides' && (
         <div className="stack">
           <div className="card row" style={{ gap: '0.45rem' }}>
-            {guides.map((g, idx) => (
-              <button
-                key={g.id}
-                type="button"
-                className={`chip ${selectedGuideIdx === idx ? 'active' : ''}`}
-                onClick={() => setSelectedGuideIdx(idx)}
-              >
-                {g.unit_code}
-              </button>
-            ))}
+            {guides.map((g, idx) => {
+              const lg = localizeGuide(g, prefs.lang);
+              return (
+                <button
+                  key={g.id}
+                  type="button"
+                  className={`chip ${selectedGuideIdx === idx ? 'active' : ''}`}
+                  onClick={() => setSelectedGuideIdx(idx)}
+                >
+                  {lg.unitCode}
+                </button>
+              );
+            })}
           </div>
           {loadingGuides ? (
-            <div className="card muted">Loading {labelFor(subject)} study guides…</div>
-          ) : activeGuide ? (
+            <div className="card muted">{t(prefs.lang, 'working')}</div>
+          ) : activeGuide && lgActiveGuide ? (
             <article className="card stack">
               <div className="row-between">
                 <div>
-                  <span className="chip chip-secondary">{activeGuide.unit_code}</span>
-                  <h3 style={{ marginTop: '0.35rem' }}>{activeGuide.title_en}</h3>
-                  <div className="muted">{activeGuide.title_hi}</div>
+                  <span className="chip chip-secondary">{lgActiveGuide.unitCode}</span>
+                  <h3 style={{ marginTop: '0.35rem' }}>{lgActiveGuide.title}</h3>
+                  {lgActiveGuide.secondaryTitle && <div className="muted">{lgActiveGuide.secondaryTitle}</div>}
                 </div>
                 <div className="row no-print">
                   <button
                     type="button"
                     className="btn btn-sm"
                     onClick={() => {
-                      const front = `${activeGuide.unit_code}: ${activeGuide.title_en} — Core Formulae`;
-                      const back = activeGuide.core_formulas.map((f) => `${f.label}: ${f.expr}`).join('\n');
-                      addSRSCard('mnemonics', front, back, activeGuide.reference_books[0] ?? activeGuide.title_en, `guide-${activeGuide.id}`);
+                      const front = `${lgActiveGuide.unitCode}: ${lgActiveGuide.title}`;
+                      const back = lgActiveGuide.coreFormulas.map((f) => `${f.label}: ${f.expr}`).join('\n');
+                      addSRSCard('mnemonics', front, back, activeGuide.reference_books[0] ?? lgActiveGuide.title, `guide-${activeGuide.id}`);
                     }}
                   >
-                    Save Formulas to SRS
+                    {t(prefs.lang, 'saveFormulasSrs')}
                   </button>
                   <button type="button" className="btn btn-sm" onClick={() => window.print()}>
                     <Icon name="print" size={14} style={prefs.iconStyle} />
-                    Print
+                    {t(prefs.lang, 'print')}
                   </button>
                 </div>
               </div>
 
               <div className="card-soft">
-                <MathText as="p" text={activeGuide.summary} />
+                <MathText as="p" text={lgActiveGuide.summary} />
               </div>
 
-              {activeGuide.key_concepts.length > 0 && (
+              {lgActiveGuide.keyConcepts.length > 0 && (
                 <div className="stack-sm">
-                  <h4>Key Concepts</h4>
+                  <h4>{t(prefs.lang, 'keyConcepts')}</h4>
                   <div className="grid-2">
-                    {activeGuide.key_concepts.map((kc, i) => (
+                    {lgActiveGuide.keyConcepts.map((kc, i) => (
                       <div key={i} className="card-soft stack-sm">
                         <strong>{kc.heading}</strong>
                         <MathText as="p" text={kc.content} className="ink-2" style={{ fontSize: '0.9rem' }} />
@@ -719,16 +749,20 @@ export const SubjectsPage: React.FC = () => {
                 </div>
               )}
 
-              {activeGuide.core_formulas.length > 0 && (
+              {lgActiveGuide.coreFormulas.length > 0 && (
                 <div className="stack-sm">
-                  <h4>Core Formulas &amp; Laws</h4>
+                  <h4>{t(prefs.lang, 'coreFormulas')}</h4>
                   <div className="table-scroll">
                     <table className="data-table">
                       <thead>
-                        <tr><th>Concept</th><th>Expression</th><th>Exam Note</th></tr>
+                        <tr>
+                          <th>{t(prefs.lang, 'colConcept')}</th>
+                          <th>{t(prefs.lang, 'colExpression')}</th>
+                          <th>{t(prefs.lang, 'colExamNote')}</th>
+                        </tr>
                       </thead>
                       <tbody>
-                        {activeGuide.core_formulas.map((f, i) => (
+                        {lgActiveGuide.coreFormulas.map((f, i) => (
                           <tr key={i}>
                             <td><strong>{f.label}</strong></td>
                             <td><MathText text={f.expr} /></td>
@@ -741,11 +775,11 @@ export const SubjectsPage: React.FC = () => {
                 </div>
               )}
 
-              {activeGuide.high_yield_pitfalls.length > 0 && (
+              {lgActiveGuide.highYieldPitfalls.length > 0 && (
                 <div className="pyq-callout pyq-callout-other">
-                  <div className="pyq-callout-title">High-Yield Exam Pitfalls</div>
+                  <div className="pyq-callout-title">{t(prefs.lang, 'highYieldPitfalls')}</div>
                   <ul style={{ margin: '0.35rem 0 0', paddingLeft: '1.2rem' }}>
-                    {activeGuide.high_yield_pitfalls.map((pit, i) => (
+                    {lgActiveGuide.highYieldPitfalls.map((pit, i) => (
                       <li key={i}><MathText text={pit} /></li>
                     ))}
                   </ul>
@@ -754,12 +788,12 @@ export const SubjectsPage: React.FC = () => {
 
               {activeGuide.reference_books.length > 0 && (
                 <div className="muted" style={{ fontSize: '0.82rem' }}>
-                  <strong>Standard References:</strong> {activeGuide.reference_books.join(' · ')}
+                  <strong>{t(prefs.lang, 'stdReferences')}:</strong> {activeGuide.reference_books.join(' · ')}
                 </div>
               )}
             </article>
           ) : (
-            <div className="card muted">No study guides available yet.</div>
+            <div className="card muted">{t(prefs.lang, 'noGuides')}</div>
           )}
         </div>
       )}
@@ -770,48 +804,51 @@ export const SubjectsPage: React.FC = () => {
           <div className="card stack-sm">
             <div className="grid-4">
               <label className="stack-sm">
-                <span className="muted" style={{ fontSize: '0.78rem' }}>Unit Shard</span>
+                <span className="muted" style={{ fontSize: '0.78rem' }}>{t(prefs.lang, 'unitShard')}</span>
                 <select
                   className="select"
                   value={selectedUnitFile}
                   onChange={(e) => setSelectedUnitFile(e.target.value)}
                 >
-                  {(activeManifest?.units ?? []).map((u) => (
-                    <option key={u.file} value={u.file}>
-                      {u.code}: {u.title_en} ({u.question_count})
-                    </option>
-                  ))}
+                  {(activeManifest?.units ?? []).map((u) => {
+                    const lu = localizeUnitMeta(u, prefs.lang);
+                    return (
+                      <option key={u.file} value={u.file}>
+                        {lu.code}: {lu.title} ({u.question_count})
+                      </option>
+                    );
+                  })}
                 </select>
               </label>
               <label className="stack-sm">
-                <span className="muted" style={{ fontSize: '0.78rem' }}>Section</span>
+                <span className="muted" style={{ fontSize: '0.78rem' }}>{t(prefs.lang, 'sectionLabel')}</span>
                 <select className="select" value={qSection} onChange={(e) => { setQSection(e.target.value); setQPage(1); }}>
-                  <option value="all">All Sections</option>
-                  <option value="Part B">Part B</option>
-                  <option value="Part C">Part C</option>
-                  <option value="Paper 2">Paper 2</option>
+                  <option value="all">{t(prefs.lang, 'allSections')}</option>
+                  <option value="Part B">{formatExamSection('Part B', prefs.lang)}</option>
+                  <option value="Part C">{formatExamSection('Part C', prefs.lang)}</option>
+                  <option value="Paper 2">{formatExamSection('Paper 2', prefs.lang)}</option>
                 </select>
               </label>
               <label className="stack-sm">
-                <span className="muted" style={{ fontSize: '0.78rem' }}>Difficulty</span>
+                <span className="muted" style={{ fontSize: '0.78rem' }}>{t(prefs.lang, 'difficultyLabel')}</span>
                 <select className="select" value={qDifficulty} onChange={(e) => { setQDifficulty(e.target.value); setQPage(1); }}>
-                  <option value="all">All Levels</option>
-                  <option value="1">1 · Foundation</option>
-                  <option value="2">2 · NET Part B / Paper 2</option>
-                  <option value="3">3 · JRF / Part C</option>
-                  <option value="4">4 · Research Analytical</option>
+                  <option value="all">{t(prefs.lang, 'allLevels')}</option>
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
                 </select>
               </label>
               <label className="stack-sm">
-                <span className="muted" style={{ fontSize: '0.78rem' }}>Question Type</span>
+                <span className="muted" style={{ fontSize: '0.78rem' }}>{t(prefs.lang, 'qTypeLabel')}</span>
                 <select className="select" value={qType} onChange={(e) => { setQType(e.target.value); setQPage(1); }}>
-                  <option value="all">All Types</option>
-                  <option value="mcq">MCQ</option>
-                  <option value="numerical_mcq">Numerical MCQ</option>
-                  <option value="assertion_reason">Assertion-Reason</option>
-                  <option value="match_list">Match List</option>
-                  <option value="statements_ae">Statements A–E</option>
-                  <option value="multi_concept">Multi-Concept</option>
+                  <option value="all">{t(prefs.lang, 'allTypes')}</option>
+                  <option value="mcq">{formatQType('mcq', prefs.lang)}</option>
+                  <option value="numerical_mcq">{formatQType('numerical_mcq', prefs.lang)}</option>
+                  <option value="assertion_reason">{formatQType('assertion_reason', prefs.lang)}</option>
+                  <option value="match_list">{formatQType('match_list', prefs.lang)}</option>
+                  <option value="statements_ae">{formatQType('statements_ae', prefs.lang)}</option>
+                  <option value="multi_concept">{formatQType('multi_concept', prefs.lang)}</option>
                 </select>
               </label>
             </div>
@@ -821,9 +858,9 @@ export const SubjectsPage: React.FC = () => {
                 style={{ flex: 1, minWidth: 220 }}
                 value={qSearch}
                 onChange={(e) => { setQSearch(e.target.value); setQPage(1); }}
-                placeholder="Filter by keyword, formula, subtopic, or mnemonic…"
+                placeholder={t(prefs.lang, 'filterPlaceholder')}
               />
-              <span className="chip chip-soft">{filteredQuestions.length} matching</span>
+              <span className="chip chip-soft">{filteredQuestions.length} {t(prefs.lang, 'matchingLabel')}</span>
               {activeManifest && selectedUnitFile && (
                 <button
                   type="button"
@@ -833,17 +870,18 @@ export const SubjectsPage: React.FC = () => {
                     if (unitMeta) handleLaunchUnitDrill(subject, unitMeta);
                   }}
                 >
-                  Launch 25-Q Unit CBT
+                  {t(prefs.lang, 'launchUnitCbt')}
                 </button>
               )}
             </div>
           </div>
 
           {loadingUnit ? (
-            <div className="card muted">Loading unit questions into IndexedDB cache…</div>
+            <div className="card muted">{t(prefs.lang, 'working')}</div>
           ) : (
             <div className="stack">
               {pagedQuestions.map((q, idx) => {
+                const lq = localizeQuestion(q, prefs.lang);
                 const chosen = picked[q.id];
                 const isRevealed = revealed.has(q.id) || chosen !== undefined;
                 const qNum = (qPage - 1) * PAGE_SIZE + idx + 1;
@@ -852,17 +890,17 @@ export const SubjectsPage: React.FC = () => {
                     <div className="row-between">
                       <div className="row" style={{ gap: '0.4rem' }}>
                         <span className="pyq-q-badge">Q{qNum}</span>
-                        {q.exam_section && <span className="chip chip-secondary">{q.exam_section}</span>}
-                        <span className="chip chip-soft">{q.type}</span>
-                        <span className="muted" style={{ fontSize: '0.76rem' }}>L{q.difficulty} · {q.subtopic}</span>
+                        {q.exam_section && <span className="chip chip-secondary">{formatExamSection(q.exam_section, prefs.lang)}</span>}
+                        <span className="chip chip-soft">{formatQType(q.type, prefs.lang)}</span>
+                        <span className="muted" style={{ fontSize: '0.76rem' }}>L{q.difficulty} · {lq.subtopic ?? q.subtopic}</span>
                       </div>
                       <div className="row">
                         <button
                           type="button"
                           className="btn btn-sm"
                           onClick={() => {
-                            const front = q.stem;
-                            const back = `${q.options[q.correct_index]}\n\n${q.mnemonic ?? ''}\n${q.formula_or_key_fact ?? ''}`.trim();
+                            const front = lq.stem;
+                            const back = `${lq.options[q.correct_index]}\n\n${lq.mnemonic ?? ''}\n${lq.formula_or_key_fact ?? ''}`.trim();
                             addSRSCard('mnemonics', front, back, `${q.citation.work_title} ${q.citation.locus}`, `q-${q.id}`);
                           }}
                         >
@@ -878,22 +916,22 @@ export const SubjectsPage: React.FC = () => {
                             return next;
                           })}
                         >
-                          {isRevealed ? 'Hide' : 'Reveal'}
+                          {isRevealed ? t(prefs.lang, 'hideLabel') : t(prefs.lang, 'revealLabel')}
                         </button>
                       </div>
                     </div>
 
-                    <MathText as="div" text={q.stem} className="pyq-stem" />
+                    <MathText as="div" text={lq.stem} className="pyq-stem" />
 
-                    {q.list_a && q.list_b && (
+                    {lq.list_a && lq.list_b && (
                       <div className="table-scroll">
                         <table className="data-table">
-                          <thead><tr><th>List I</th><th>List II</th></tr></thead>
+                          <thead><tr><th>{t(prefs.lang, 'listI')}</th><th>{t(prefs.lang, 'listII')}</th></tr></thead>
                           <tbody>
-                            {q.list_a.map((a, li) => (
+                            {lq.list_a.map((a, li) => (
                               <tr key={li}>
                                 <td><MathText text={a} /></td>
-                                <td><MathText text={q.list_b?.[li] ?? ''} /></td>
+                                <td><MathText text={lq.list_b?.[li] ?? ''} /></td>
                               </tr>
                             ))}
                           </tbody>
@@ -901,14 +939,14 @@ export const SubjectsPage: React.FC = () => {
                       </div>
                     )}
 
-                    {q.statements && (
+                    {lq.statements && (
                       <div className="card-soft stack-sm">
-                        {q.statements.map((st, si) => <MathText key={si} as="div" text={st} />)}
+                        {lq.statements.map((st, si) => <MathText key={si} as="div" text={st} />)}
                       </div>
                     )}
 
                     <div className="grid-2">
-                      {q.options.map((opt, oi) => {
+                      {lq.options.map((opt, oi) => {
                         const isChosen = chosen === oi;
                         const isCorrect = oi === q.correct_index;
                         let cls = 'pyq-opt';
@@ -931,34 +969,34 @@ export const SubjectsPage: React.FC = () => {
                     {isRevealed && (
                       <div className="pyq-analysis-stack">
                         <div className="pyq-answer-line">
-                          <strong>Answer ({['A', 'B', 'C', 'D'][q.correct_index]}): </strong>
-                          <MathText text={q.options[q.correct_index]} />
+                          <strong>{t(prefs.lang, 'answerLabel')} ({['A', 'B', 'C', 'D'][q.correct_index]}): </strong>
+                          <MathText text={lq.options[q.correct_index]} />
                         </div>
                         <div className="pyq-callout pyq-callout-exp">
-                          <div className="pyq-callout-title">Derivation &amp; Proof</div>
-                          <MathText as="p" text={q.explanation} />
+                          <div className="pyq-callout-title">{t(prefs.lang, 'derivationTitle')}</div>
+                          <MathText as="p" text={lq.explanation} />
                         </div>
-                        {q.formula_or_key_fact && (
+                        {lq.formula_or_key_fact && (
                           <div className="card-soft">
-                            <strong>Formula / Key Fact: </strong>
-                            <MathText text={q.formula_or_key_fact} />
+                            <strong>{t(prefs.lang, 'formulaKeyFact')}: </strong>
+                            <MathText text={lq.formula_or_key_fact} />
                           </div>
                         )}
-                        {q.mnemonic && (
+                        {lq.mnemonic && (
                           <div className="pyq-callout pyq-callout-mnem">
-                            <div className="pyq-callout-title">Memory Hook / Mnemonic</div>
-                            <MathText as="p" text={q.mnemonic} />
+                            <div className="pyq-callout-title">{t(prefs.lang, 'memoryHookTitle')}</div>
+                            <MathText as="p" text={lq.mnemonic} />
                           </div>
                         )}
-                        {q.exam_trap_note && (
+                        {lq.exam_trap_note && (
                           <div className="pyq-callout pyq-callout-other">
-                            <div className="pyq-callout-title">Exam Trap Note</div>
-                            <MathText as="p" text={q.exam_trap_note} />
+                            <div className="pyq-callout-title">{t(prefs.lang, 'examTrapTitle')}</div>
+                            <MathText as="p" text={lq.exam_trap_note} />
                           </div>
                         )}
                         <div>
                           <button type="button" className="btn btn-sm" onClick={() => openCitation(q.citation)}>
-                            Reference: {q.citation.work_title} · {q.citation.locus}
+                            {t(prefs.lang, 'referenceLabel')}: {q.citation.work_title} · {q.citation.locus}
                           </button>
                         </div>
                       </div>
@@ -968,19 +1006,19 @@ export const SubjectsPage: React.FC = () => {
               })}
 
               {filteredQuestions.length === 0 && (
-                <div className="card muted">No questions match the current filters.</div>
+                <div className="card muted">{t(prefs.lang, 'noMatchingQs')}</div>
               )}
 
               {totalPages > 1 && (
                 <div className="card row-between no-print">
                   <button type="button" className="btn btn-sm" disabled={qPage <= 1} onClick={() => setQPage((p) => p - 1)}>
-                    Prev Page
+                    {t(prefs.lang, 'prevPage')}
                   </button>
                   <span className="muted" style={{ fontSize: '0.84rem' }}>
-                    Page {qPage} / {totalPages}
+                    {t(prefs.lang, 'pageLabel')} {qPage} / {totalPages}
                   </span>
                   <button type="button" className="btn btn-sm" disabled={qPage >= totalPages} onClick={() => setQPage((p) => p + 1)}>
-                    Next Page
+                    {t(prefs.lang, 'nextPage')}
                   </button>
                 </div>
               )}
@@ -1001,31 +1039,33 @@ export const SubjectsPage: React.FC = () => {
                   className={`chip ${activeSheetIdx === idx ? 'active' : ''}`}
                   onClick={() => setActiveSheetIdx(idx)}
                 >
-                  Sheet {cs.number}
+                  {t(prefs.lang, 'sheetLabel')} {cs.number}
                 </button>
               ))}
             </div>
             <button type="button" className="btn btn-sm btn-primary" onClick={() => window.print()}>
               <Icon name="print" size={14} style={prefs.iconStyle} />
-              Print A4 Cheat Sheet
+              {t(prefs.lang, 'printA4Sheet')}
             </button>
           </div>
 
           {loadingSheets ? (
-            <div className="card muted">Loading A4 cheat sheets…</div>
-          ) : activeSheet ? (
+            <div className="card muted">{t(prefs.lang, 'working')}</div>
+          ) : activeSheet && lcsActiveSheet ? (
             <section className="card stack print-sheet">
               <div>
                 <div className="row-between">
                   <span className="chip chip-secondary">
-                    Shriradhakrishna Pratispardha · {SUBJECT_META[subject].labelEn} Sheet {activeSheet.number}
+                    {t(prefs.lang, 'appName')} · {labelFor(subject)} {t(prefs.lang, 'sheetLabel')} {activeSheet.number}
                   </span>
-                  <span className="muted" style={{ fontSize: '0.78rem' }}>A4 Print-Ready</span>
+                  <span className="muted" style={{ fontSize: '0.78rem' }}>{t(prefs.lang, 'a4PrintReady')}</span>
                 </div>
-                <h3 style={{ marginTop: '0.45rem' }}>{activeSheet.title_en}</h3>
-                <div className="muted" style={{ fontSize: '0.88rem' }}>{activeSheet.title_hi} — {activeSheet.subtitle}</div>
+                <h3 style={{ marginTop: '0.45rem' }}>{lcsActiveSheet.title}</h3>
+                <div className="muted" style={{ fontSize: '0.88rem' }}>
+                  {lcsActiveSheet.secondaryTitle ? `${lcsActiveSheet.secondaryTitle} — ` : ''}{lcsActiveSheet.subtitle}
+                </div>
               </div>
-              {activeSheet.sections.map((sec, si) => (
+              {lcsActiveSheet.sections.map((sec, si) => (
                 <div key={si} className="stack-sm">
                   <h4 style={{ borderBottom: '1px solid var(--border)', paddingBottom: '0.2rem' }}>{sec.heading}</h4>
                   <div className="table-scroll">
@@ -1044,11 +1084,11 @@ export const SubjectsPage: React.FC = () => {
                 </div>
               ))}
               <div className="muted" style={{ fontSize: '0.74rem', textAlign: 'right' }}>
-                Shriradhakrishnasharnam Informatics · GNU AGPL-3.0-or-later
+                {t(prefs.lang, 'initiativeLine')} · GNU AGPL-3.0-or-later
               </div>
             </section>
           ) : (
-            <div className="card muted">No cheat sheets available.</div>
+            <div className="card muted">{t(prefs.lang, 'noSheets')}</div>
           )}
         </div>
       )}

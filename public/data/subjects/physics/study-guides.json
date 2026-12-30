@@ -1,1 +1,1278 @@
-{"pack_id":"physics-study-guides","title":"Physics (CSIR-UGC NET Physical Sciences) — Unit Study Guides","subject":"physics","version":"1.0.0","license":"original-shriradhakrishna-agplv3","guides":[{"id":"phy-guide-u01","subject":"physics","unit_number":1,"unit_code":"Unit 1","title_en":"Mathematical Methods of Physics","title_hi":"भौतिकी की गणितीय विधियाँ","summary":"Vector calculus, Hermitian/unitary algebra, Cauchy residues, Legendre/Hermite/Laguerre functions, transforms, and $SU(2)/SO(3)$.","key_concepts":[{"heading":"Vector Calculus & Curvilinear Coordinates","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Vector Calculus & Curvilinear Coordinates."},{"heading":"Linear Algebra & Matrices","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Linear Algebra & Matrices."},{"heading":"Complex Analysis & Residues","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Complex Analysis & Residues."},{"heading":"Special Functions & PDEs","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Special Functions & PDEs."},{"heading":"Fourier/Laplace Transforms & Green's Functions","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Fourier/Laplace Transforms & Green's Functions."},{"heading":"Probability, Group Theory & Numerical Methods","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Probability, Group Theory & Numerical Methods."}],"core_formulas":[{"label":"Primary Relation","expr":"$\\oint \\frac{f(z)}{z-z_0}dz = 2\\pi i f(z_0)$","note":"Memorize sign convention and SI units."},{"label":"Key Scaling / Norm","expr":"$\\|P_n\\|^2 = \\frac{2}{2n+1}$","note":"Frequently tested in Part B & C."}],"high_yield_pitfalls":["Never assume CR equations alone imply analyticity without checking continuous partial derivatives.","Always verify limiting cases ($n\\to 0$, $T\\to 0$, $v\\ll c$) before choosing an option."],"reference_books":["Arfken, Weber & Harris — Mathematical Methods for Physicists"]},{"id":"phy-guide-u02","subject":"physics","unit_number":2,"unit_code":"Unit 2","title_en":"Classical Mechanics","title_hi":"चिरसम्मत यांत्रिकी","summary":"Lagrangian/Hamiltonian formalism, cyclic coordinates, central forces, normal modes, canonical transformations, and special relativity.","key_concepts":[{"heading":"Lagrangian & Hamiltonian Dynamics","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Lagrangian & Hamiltonian Dynamics."},{"heading":"Central Force & Scattering","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Central Force & Scattering."},{"heading":"Small Oscillations & Normal Modes","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Small Oscillations & Normal Modes."},{"heading":"Rigid Body Dynamics & Inertia Tensor","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Rigid Body Dynamics & Inertia Tensor."},{"heading":"Canonical Transformations & Poisson Brackets","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Canonical Transformations & Poisson Brackets."},{"heading":"Special Theory of Relativity","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Special Theory of Relativity."}],"core_formulas":[{"label":"Primary Relation","expr":"$\\{Q, P\\}_{q,p} = 1$","note":"Memorize sign convention and SI units."},{"label":"Key Scaling / Norm","expr":"$E^2 - p^2 c^2 = m^2 c^4$","note":"Frequently tested in Part B & C."}],"high_yield_pitfalls":["Use perpendicular axis theorem strictly for planar laminas, never for 3D solids.","Always verify limiting cases ($n\\to 0$, $T\\to 0$, $v\\ll c$) before choosing an option."],"reference_books":["Goldstein, Poole & Safko — Classical Mechanics"]},{"id":"phy-guide-u03","subject":"physics","unit_number":3,"unit_code":"Unit 3","title_en":"Electromagnetic Theory","title_hi":"विद्युतचुम्बकीय सिद्धान्त","summary":"Maxwell's equations, method of images, Fresnel reflectance, waveguides, skin depth, radiation, and covariant field tensor.","key_concepts":[{"heading":"Electrostatics & Method of Images","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Electrostatics & Method of Images."},{"heading":"Magnetostatics & Multipoles","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Magnetostatics & Multipoles."},{"heading":"Maxwell Equations & Poynting Theorem","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Maxwell Equations & Poynting Theorem."},{"heading":"EM Waves, Dielectrics, Conductors & Fresnel","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for EM Waves, Dielectrics, Conductors & Fresnel."},{"heading":"Waveguides & Cavities","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Waveguides & Cavities."},{"heading":"Retarded Potentials, Radiation & Covariant EM","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Retarded Potentials, Radiation & Covariant EM."}],"core_formulas":[{"label":"Primary Relation","expr":"$\\nabla \\times \\mathbf{E} = -\\partial_t \\mathbf{B}$","note":"Memorize sign convention and SI units."},{"label":"Key Scaling / Norm","expr":"$f_c = \\frac{c}{2}\\sqrt{(m/a)^2+(n/b)^2}$","note":"Frequently tested in Part B & C."}],"high_yield_pitfalls":["Remember image charge separation is $2d$, so force denominator contains $4d^2$.","Always verify limiting cases ($n\\to 0$, $T\\to 0$, $v\\ll c$) before choosing an option."],"reference_books":["Griffiths — Introduction to Electrodynamics"]},{"id":"phy-guide-u04","subject":"physics","unit_number":4,"unit_code":"Unit 4","title_en":"Quantum Mechanics","title_hi":"क्वांटम यांत्रिकी","summary":"Schrödinger wells, ladder operators, hydrogen atom, angular momentum addition, perturbation/WKB/variational, scattering, and Dirac matrices.","key_concepts":[{"heading":"1D Potentials & Tunneling","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for 1D Potentials & Tunneling."},{"heading":"Harmonic Oscillator & Ladder Operators","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Harmonic Oscillator & Ladder Operators."},{"heading":"Hydrogen Atom & Central Potentials","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Hydrogen Atom & Central Potentials."},{"heading":"Angular Momentum, Spin & Clebsch-Gordan","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Angular Momentum, Spin & Clebsch-Gordan."},{"heading":"Perturbation Theory, Variational & WKB","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Perturbation Theory, Variational & WKB."},{"heading":"Scattering, Identical Particles & Dirac/KG","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Scattering, Identical Particles & Dirac/KG."}],"core_formulas":[{"label":"Primary Relation","expr":"$\\sigma_A\\sigma_B \\ge \\frac{1}{2}|\\langle[\\hat{A},\\hat{B}]\\rangle|$","note":"Memorize sign convention and SI units."},{"label":"Key Scaling / Norm","expr":"$W = \\frac{2\\pi}{\\hbar}|H'_{fi}|^2\\rho(E_f)$","note":"Frequently tested in Part B & C."}],"high_yield_pitfalls":["Ground-state 2nd-order perturbation energy shift is always $\\le 0$.","Always verify limiting cases ($n\\to 0$, $T\\to 0$, $v\\ll c$) before choosing an option."],"reference_books":["Sakurai / Griffiths — Quantum Mechanics"]},{"id":"phy-guide-u05","subject":"physics","unit_number":5,"unit_code":"Unit 5","title_en":"Thermodynamic & Statistical Physics","title_hi":"ऊष्मागतिकी एवं सांख्यिकीय भौतिकी","summary":"Thermodynamic potentials, Maxwell relations, phase transitions, ensembles, quantum statistics (BE/FD), Ising model, and random walks.","key_concepts":[{"heading":"Thermodynamic Potentials & Maxwell Relations","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Thermodynamic Potentials & Maxwell Relations."},{"heading":"Phase Transitions & Clausius-Clapeyron","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Phase Transitions & Clausius-Clapeyron."},{"heading":"Microcanonical/Canonical/Grand Canonical Ensembles","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Microcanonical/Canonical/Grand Canonical Ensembles."},{"heading":"Quantum Statistics (BE, FD, Blackbody)","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Quantum Statistics (BE, FD, Blackbody)."},{"heading":"Ising Model & Mean-Field Theory","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Ising Model & Mean-Field Theory."},{"heading":"Brownian Motion & Random Walk","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Brownian Motion & Random Walk."}],"core_formulas":[{"label":"Primary Relation","expr":"$F = -k_B T \\ln Z$","note":"Memorize sign convention and SI units."},{"label":"Key Scaling / Norm","expr":"$N_0/N = 1 - (T/T_c)^{3/2}$","note":"Frequently tested in Part B & C."}],"high_yield_pitfalls":["1D short-range Ising model has $T_c = 0$; mean-field falsely predicts finite $T_c$.","Always verify limiting cases ($n\\to 0$, $T\\to 0$, $v\\ll c$) before choosing an option."],"reference_books":["Pathria & Beale — Statistical Mechanics"]},{"id":"phy-guide-u06","subject":"physics","unit_number":6,"unit_code":"Unit 6","title_en":"Electronics & Experimental Methods","title_hi":"इलेक्ट्रॉनिकी एवं प्रायोगिक विधियाँ","summary":"Semiconductors, BJT/MOSFET, Op-Amps, K-maps, flip-flops, 555 timer, ADC/DAC, 8085, lock-in amplifier, and error propagation.","key_concepts":[{"heading":"Semiconductors, Diodes & Zener","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Semiconductors, Diodes & Zener."},{"heading":"BJT, JFET & MOSFET Amplifiers","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for BJT, JFET & MOSFET Amplifiers."},{"heading":"Op-Amp Circuits & Oscillators","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Op-Amp Circuits & Oscillators."},{"heading":"Digital Electronics, K-Maps & Sequential Logic","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Digital Electronics, K-Maps & Sequential Logic."},{"heading":"ADC/DAC, 555 Timer & 8085","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for ADC/DAC, 555 Timer & 8085."},{"heading":"Transducers, Lock-in & Error Analysis","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Transducers, Lock-in & Error Analysis."}],"core_formulas":[{"label":"Primary Relation","expr":"$A_v = -R_f/R_1$","note":"Memorize sign convention and SI units."},{"label":"Key Scaling / Norm","expr":"$f_c = \\frac{1}{2\\pi RC}$","note":"Frequently tested in Part B & C."}],"high_yield_pitfalls":["Don't forget $2\\pi$ when converting $\\omega_c$ (rad/s) to $f_c$ (Hz).","Always verify limiting cases ($n\\to 0$, $T\\to 0$, $v\\ll c$) before choosing an option."],"reference_books":["Boylestad / Sedra & Smith — Electronic Devices & Circuits"]},{"id":"phy-guide-u07","subject":"physics","unit_number":7,"unit_code":"Unit 7","title_en":"Atomic & Molecular Physics","title_hi":"परमाण्वीय एवं आण्विक भौतिकी","summary":"LS/jj coupling, Hund's rules, Zeeman/Paschen-Back, Moseley X-ray law, rotational/vibrational/Raman spectra, and lasers.","key_concepts":[{"heading":"LS/jj Coupling & Spectroscopic Terms","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for LS/jj Coupling & Spectroscopic Terms."},{"heading":"Zeeman & Paschen-Back Effects","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Zeeman & Paschen-Back Effects."},{"heading":"X-Ray Spectra & Auger Effect","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for X-Ray Spectra & Auger Effect."},{"heading":"Rotational, Vibrational & Raman Spectra","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Rotational, Vibrational & Raman Spectra."},{"heading":"Electronic Spectra, Franck-Condon & NMR/ESR","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Electronic Spectra, Franck-Condon & NMR/ESR."},{"heading":"Lasers & Einstein A/B Coefficients","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Lasers & Einstein A/B Coefficients."}],"core_formulas":[{"label":"Primary Relation","expr":"$g_J = 1 + \\frac{J(J+1)+S(S+1)-L(L+1)}{2J(J+1)}$","note":"Memorize sign convention and SI units."},{"label":"Key Scaling / Norm","expr":"$A/B = 8\\pi h\\nu^3/c^3$","note":"Frequently tested in Part B & C."}],"high_yield_pitfalls":["Rotational Raman spacing is $4B$ (first line $6B$), NOT $2B$.","Always verify limiting cases ($n\\to 0$, $T\\to 0$, $v\\ll c$) before choosing an option."],"reference_books":["Banwell & McCash — Fundamentals of Molecular Spectroscopy"]},{"id":"phy-guide-u08","subject":"physics","unit_number":8,"unit_code":"Unit 8","title_en":"Condensed Matter Physics","title_hi":"संघनित पदार्थ भौतिकी","summary":"Bravais lattices, Miller indices, Bragg/structure factors, phonons, Debye $T^3$, effective mass, Hall effect, Curie-Weiss, and BCS.","key_concepts":[{"heading":"Crystal Structure, Miller Indices & Reciprocal Lattice","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Crystal Structure, Miller Indices & Reciprocal Lattice."},{"heading":"Bragg/Laue Diffraction & Structure Factor","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Bragg/Laue Diffraction & Structure Factor."},{"heading":"Phonons, Einstein & Debye Specific Heat","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Phonons, Einstein & Debye Specific Heat."},{"heading":"Free Electron Gas, Band Theory & Hall Effect","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Free Electron Gas, Band Theory & Hall Effect."},{"heading":"Magnetism & Curie-Weiss","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Magnetism & Curie-Weiss."},{"heading":"Superconductivity, BCS & Josephson","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Superconductivity, BCS & Josephson."}],"core_formulas":[{"label":"Primary Relation","expr":"$2d\\sin\\theta = n\\lambda$","note":"Memorize sign convention and SI units."},{"label":"Key Scaling / Norm","expr":"$\\Phi_0 = \\frac{h}{2e}$","note":"Frequently tested in Part B & C."}],"high_yield_pitfalls":["BCC allows $h+k+l$ even; FCC allows all-even or all-odd.","Always verify limiting cases ($n\\to 0$, $T\\to 0$, $v\\ll c$) before choosing an option."],"reference_books":["Kittel / Ashcroft & Mermin — Solid State Physics"]},{"id":"phy-guide-u09","subject":"physics","unit_number":9,"unit_code":"Unit 9","title_en":"Nuclear & Particle Physics","title_hi":"नाभिकीय एवं कण भौतिकी","summary":"SEMF, shell model magic numbers, $\\alpha/\\beta/\\gamma$ decay, Q-values, detectors, quarks, and Standard Model conservation laws.","key_concepts":[{"heading":"SEMF & Binding Energy","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for SEMF & Binding Energy."},{"heading":"Nuclear Shell Model & Magic Numbers","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Nuclear Shell Model & Magic Numbers."},{"heading":"Alpha, Beta & Gamma Decay","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Alpha, Beta & Gamma Decay."},{"heading":"Nuclear Reactions & Q-Value","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Nuclear Reactions & Q-Value."},{"heading":"Detectors & Fission/Fusion","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Detectors & Fission/Fusion."},{"heading":"Quark Model, Conservation Laws & Feynman Vertices","content":"High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Quark Model, Conservation Laws & Feynman Vertices."}],"core_formulas":[{"label":"Primary Relation","expr":"$R = r_0 A^{1/3}$","note":"Memorize sign convention and SI units."},{"label":"Key Scaling / Norm","expr":"$Q = I_3 + \\frac{B+S}{2}$","note":"Frequently tested in Part B & C."}],"high_yield_pitfalls":["Parity in shell model is $(-1)^\\ell$, never $(-1)^j$.","Always verify limiting cases ($n\\to 0$, $T\\to 0$, $v\\ll c$) before choosing an option."],"reference_books":["Krane / Halzen & Martin — Nuclear & Particle Physics"]}]}
+{
+  "pack_id": "physics-study-guides",
+  "title": "Physics (CSIR-UGC NET Physical Sciences) — Unit Study Guides",
+  "subject": "physics",
+  "version": "1.0.0",
+  "license": "original-shriradhakrishna-agplv3",
+  "guides": [
+    {
+      "id": "phy-guide-u01",
+      "subject": "physics",
+      "unit_number": 1,
+      "unit_code": "Unit 1",
+      "title_en": "Mathematical Methods of Physics",
+      "title_hi": "भौतिकी की गणितीय विधियाँ",
+      "summary": "Vector calculus, Hermitian/unitary algebra, Cauchy residues, Legendre/Hermite/Laguerre functions, transforms, and $SU(2)/SO(3)$.",
+      "key_concepts": [
+        {
+          "heading": "Vector Calculus & Curvilinear Coordinates",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Vector Calculus & Curvilinear Coordinates."
+        },
+        {
+          "heading": "Linear Algebra & Matrices",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Linear Algebra & Matrices."
+        },
+        {
+          "heading": "Complex Analysis & Residues",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Complex Analysis & Residues."
+        },
+        {
+          "heading": "Special Functions & PDEs",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Special Functions & PDEs."
+        },
+        {
+          "heading": "Fourier/Laplace Transforms & Green's Functions",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Fourier/Laplace Transforms & Green's Functions."
+        },
+        {
+          "heading": "Probability, Group Theory & Numerical Methods",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Probability, Group Theory & Numerical Methods."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Primary Relation",
+          "expr": "$\\oint \\frac{f(z)}{z-z_0}dz = 2\\pi i f(z_0)$",
+          "note": "Memorize sign convention and SI units."
+        },
+        {
+          "label": "Key Scaling / Norm",
+          "expr": "$\\|P_n\\|^2 = \\frac{2}{2n+1}$",
+          "note": "Frequently tested in Part B & C."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Never assume CR equations alone imply analyticity without checking continuous partial derivatives.",
+        "Always verify limiting cases ($n\\to 0$, $T\\to 0$, $v\\ll c$) before choosing an option."
+      ],
+      "reference_books": [
+        "Arfken, Weber & Harris — Mathematical Methods for Physicists"
+      ],
+      "title_sa": "भौतिक्याः गणितीय-विधयः",
+      "summary_hi": "Vector calculus, Hermitian/unitary algebra, Cauchy residues, Legendre/Hermite/Laguerre functions, transforms, and $SU(2)/SO(3)$.",
+      "summary_sa": "Vector calculus, Hermitian/unitary algebra, Cauchy residues, Legendre/Hermite/Laguerre functions, transforms, and $SU(2)/SO(3)$.",
+      "key_concepts_hi": [
+        {
+          "heading": "सदिश कलन एवं वक्ररेखीय निर्देशांक",
+          "content": "सदिश कलन एवं वक्ररेखीय निर्देशांक — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "रैखिक बीजगणित एवं आव्यूह",
+          "content": "रैखिक बीजगणित एवं आव्यूह — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "सम्मिश्र विश्लेषण एवं अवशेष",
+          "content": "सम्मिश्र विश्लेषण एवं अवशेष — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "विशेष फलन एवं आंशिक अवकल समीकरण",
+          "content": "विशेष फलन एवं आंशिक अवकल समीकरण — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "फूरियर/लाप्लास रूपांतरण एवं ग्रीन फलन",
+          "content": "फूरियर/लाप्लास रूपांतरण एवं ग्रीन फलन — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "प्रायिकता, समूह सिद्धान्त एवं संख्यात्मक विधियाँ",
+          "content": "प्रायिकता, समूह सिद्धान्त एवं संख्यात्मक विधियाँ — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "सदिश-कलनम् वक्ररेखीय-निर्देशाङ्काश्च",
+          "content": "सदिश-कलनम् वक्ररेखीय-निर्देशाङ्काश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "रैखिक-बीजगणितम् आव्यूहाश्च",
+          "content": "रैखिक-बीजगणितम् आव्यूहाश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "सम्मिश्र-विश्लेषणम् अवशेषाश्च",
+          "content": "सम्मिश्र-विश्लेषणम् अवशेषाश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "विशेष-फलनानि आंशिक-अवकल-समीकरणानि च",
+          "content": "विशेष-फलनानि आंशिक-अवकल-समीकरणानि च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "फूरियर-लाप्लास-रूपान्तरणानि ग्रीन-फलनञ्च",
+          "content": "फूरियर-लाप्लास-रूपान्तरणानि ग्रीन-फलनञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "प्रायिकता समूह-सिद्धान्तः संख्यात्मक-विधयश्च",
+          "content": "प्रायिकता समूह-सिद्धान्तः संख्यात्मक-विधयश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मुख्य संबंध",
+          "expr": "$\\oint \\frac{f(z)}{z-z_0}dz = 2\\pi i f(z_0)$",
+          "note": "चिह्न परिपाटी और SI इकाइयाँ स्मरण रखें।"
+        },
+        {
+          "label": "प्रमुख अनुमापन / मानक",
+          "expr": "$\\|P_n\\|^2 = \\frac{2}{2n+1}$",
+          "note": "भाग B और C में बार-बार पूछा जाता है।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मुख्य-सम्बन्धः",
+          "expr": "$\\oint \\frac{f(z)}{z-z_0}dz = 2\\pi i f(z_0)$",
+          "note": "चिह्नपरिपाटीं SI एककानि च स्मरतु।"
+        },
+        {
+          "label": "प्रमुखं मानकम्",
+          "expr": "$\\|P_n\\|^2 = \\frac{2}{2n+1}$",
+          "note": "भागे B तथा C बहुधा पृच्छ्यते।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "सतत आंशिक अवकलजों की जाँच किए बिना केवल CR समीकरणों से विश्लेषणात्मकता न मानें।",
+        "विकल्प चुनने से पहले सदैव सीमांत स्थितियाँ ($n\\to 0$, $T\\to 0$, $v\\ll c$) सत्यापित करें।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "सतत-आंशिक-अवकलजपरीक्षणं विना केवलं CR समीकरणेभ्यः विश्लेषणात्मकतां न मन्यताम्।",
+        "विकल्पचयनात् पूर्वं सदा सीमान्त-स्थितयः ($n\\to 0$, $T\\to 0$, $v\\ll c$) सत्यापयतु।"
+      ]
+    },
+    {
+      "id": "phy-guide-u02",
+      "subject": "physics",
+      "unit_number": 2,
+      "unit_code": "Unit 2",
+      "title_en": "Classical Mechanics",
+      "title_hi": "चिरसम्मत यांत्रिकी",
+      "summary": "Lagrangian/Hamiltonian formalism, cyclic coordinates, central forces, normal modes, canonical transformations, and special relativity.",
+      "key_concepts": [
+        {
+          "heading": "Lagrangian & Hamiltonian Dynamics",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Lagrangian & Hamiltonian Dynamics."
+        },
+        {
+          "heading": "Central Force & Scattering",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Central Force & Scattering."
+        },
+        {
+          "heading": "Small Oscillations & Normal Modes",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Small Oscillations & Normal Modes."
+        },
+        {
+          "heading": "Rigid Body Dynamics & Inertia Tensor",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Rigid Body Dynamics & Inertia Tensor."
+        },
+        {
+          "heading": "Canonical Transformations & Poisson Brackets",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Canonical Transformations & Poisson Brackets."
+        },
+        {
+          "heading": "Special Theory of Relativity",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Special Theory of Relativity."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Primary Relation",
+          "expr": "$\\{Q, P\\}_{q,p} = 1$",
+          "note": "Memorize sign convention and SI units."
+        },
+        {
+          "label": "Key Scaling / Norm",
+          "expr": "$E^2 - p^2 c^2 = m^2 c^4$",
+          "note": "Frequently tested in Part B & C."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Use perpendicular axis theorem strictly for planar laminas, never for 3D solids.",
+        "Always verify limiting cases ($n\\to 0$, $T\\to 0$, $v\\ll c$) before choosing an option."
+      ],
+      "reference_books": [
+        "Goldstein, Poole & Safko — Classical Mechanics"
+      ],
+      "title_sa": "चिरसम्मत-यान्त्रिकी",
+      "summary_hi": "Lagrangian/Hamiltonian formalism, cyclic coordinates, central forces, normal modes, canonical transformations, and special relativity.",
+      "summary_sa": "Lagrangian/Hamiltonian formalism, cyclic coordinates, central forces, normal modes, canonical transformations, and special relativity.",
+      "key_concepts_hi": [
+        {
+          "heading": "लैग्रांजियन एवं हैमिल्टोनियन गतिकी",
+          "content": "लैग्रांजियन एवं हैमिल्टोनियन गतिकी — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "केंद्रीय बल एवं प्रकीर्णन",
+          "content": "केंद्रीय बल एवं प्रकीर्णन — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "लघु दोलन एवं प्रसामान्य विधाएँ",
+          "content": "लघु दोलन एवं प्रसामान्य विधाएँ — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "दृढ़ पिण्ड गतिकी एवं जड़त्व प्रदिश",
+          "content": "दृढ़ पिण्ड गतिकी एवं जड़त्व प्रदिश — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "विहित रूपांतरण एवं पॉसों कोष्ठक",
+          "content": "विहित रूपांतरण एवं पॉसों कोष्ठक — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "आपेक्षिकता का विशिष्ट सिद्धान्त",
+          "content": "आपेक्षिकता का विशिष्ट सिद्धान्त — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "लैग्रांजियन्-हैमिल्टोनियन्-गतिकी",
+          "content": "लैग्रांजियन्-हैमिल्टोनियन्-गतिकी — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "केन्द्रीय-बलं प्रकीर्णनञ्च",
+          "content": "केन्द्रीय-बलं प्रकीर्णनञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "लघु-दोलनं प्रसामान्य-विधाश्च",
+          "content": "लघु-दोलनं प्रसामान्य-विधाश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "दृढपिण्ड-गतिकी जडत्व-प्रदिशश्च",
+          "content": "दृढपिण्ड-गतिकी जडत्व-प्रदिशश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "विहित-रूपान्तरणं पॉसों-कोष्ठकाश्च",
+          "content": "विहित-रूपान्तरणं पॉसों-कोष्ठकाश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "विशेष-आपेक्षिकता-सिद्धान्तः",
+          "content": "विशेष-आपेक्षिकता-सिद्धान्तः — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मुख्य संबंध",
+          "expr": "$\\{Q, P\\}_{q,p} = 1$",
+          "note": "चिह्न परिपाटी और SI इकाइयाँ स्मरण रखें।"
+        },
+        {
+          "label": "प्रमुख अनुमापन / मानक",
+          "expr": "$E^2 - p^2 c^2 = m^2 c^4$",
+          "note": "भाग B और C में बार-बार पूछा जाता है।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मुख्य-सम्बन्धः",
+          "expr": "$\\{Q, P\\}_{q,p} = 1$",
+          "note": "चिह्नपरिपाटीं SI एककानि च स्मरतु।"
+        },
+        {
+          "label": "प्रमुखं मानकम्",
+          "expr": "$E^2 - p^2 c^2 = m^2 c^4$",
+          "note": "भागे B तथा C बहुधा पृच्छ्यते।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "लंबवत अक्ष प्रमेय का उपयोग केवल समतलीय पटल हेतु करें, 3D ठोस के लिए कभी नहीं।",
+        "विकल्प चुनने से पहले सदैव सीमांत स्थितियाँ ($n\\to 0$, $T\\to 0$, $v\\ll c$) सत्यापित करें।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "लम्ब-अक्ष-प्रमेयं केवलं समतलीय-पटलेभ्यः उपयुज्यताम्, न तु 3D घन-पिण्डेभ्यः।",
+        "विकल्पचयनात् पूर्वं सदा सीमान्त-स्थितयः ($n\\to 0$, $T\\to 0$, $v\\ll c$) सत्यापयतु।"
+      ]
+    },
+    {
+      "id": "phy-guide-u03",
+      "subject": "physics",
+      "unit_number": 3,
+      "unit_code": "Unit 3",
+      "title_en": "Electromagnetic Theory",
+      "title_hi": "विद्युतचुम्बकीय सिद्धान्त",
+      "summary": "Maxwell's equations, method of images, Fresnel reflectance, waveguides, skin depth, radiation, and covariant field tensor.",
+      "key_concepts": [
+        {
+          "heading": "Electrostatics & Method of Images",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Electrostatics & Method of Images."
+        },
+        {
+          "heading": "Magnetostatics & Multipoles",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Magnetostatics & Multipoles."
+        },
+        {
+          "heading": "Maxwell Equations & Poynting Theorem",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Maxwell Equations & Poynting Theorem."
+        },
+        {
+          "heading": "EM Waves, Dielectrics, Conductors & Fresnel",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for EM Waves, Dielectrics, Conductors & Fresnel."
+        },
+        {
+          "heading": "Waveguides & Cavities",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Waveguides & Cavities."
+        },
+        {
+          "heading": "Retarded Potentials, Radiation & Covariant EM",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Retarded Potentials, Radiation & Covariant EM."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Primary Relation",
+          "expr": "$\\nabla \\times \\mathbf{E} = -\\partial_t \\mathbf{B}$",
+          "note": "Memorize sign convention and SI units."
+        },
+        {
+          "label": "Key Scaling / Norm",
+          "expr": "$f_c = \\frac{c}{2}\\sqrt{(m/a)^2+(n/b)^2}$",
+          "note": "Frequently tested in Part B & C."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Remember image charge separation is $2d$, so force denominator contains $4d^2$.",
+        "Always verify limiting cases ($n\\to 0$, $T\\to 0$, $v\\ll c$) before choosing an option."
+      ],
+      "reference_books": [
+        "Griffiths — Introduction to Electrodynamics"
+      ],
+      "title_sa": "विद्युत्चुम्बकीय-सिद्धान्तः",
+      "summary_hi": "Maxwell's equations, method of images, Fresnel reflectance, waveguides, त्वचा गहराई, radiation, and covariant field tensor.",
+      "summary_sa": "Maxwell's equations, method of images, Fresnel reflectance, waveguides, त्वचा-गभीरता, radiation, and covariant field tensor.",
+      "key_concepts_hi": [
+        {
+          "heading": "स्थिरवैद्युतिकी एवं प्रतिबिम्ब विधि",
+          "content": "स्थिरवैद्युतिकी एवं प्रतिबिम्ब विधि — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "स्थिरचुम्बकिकी एवं बहुध्रुव",
+          "content": "स्थिरचुम्बकिकी एवं बहुध्रुव — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "मैक्सवेल समीकरण एवं पॉयंटिंग प्रमेय",
+          "content": "मैक्सवेल समीकरण एवं पॉयंटिंग प्रमेय — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "विद्युतचुम्बकीय तरंगें, परावैद्युत, चालक एवं फ्रेनेल",
+          "content": "विद्युतचुम्बकीय तरंगें, परावैद्युत, चालक एवं फ्रेनेल — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "तरंगपथक एवं कोटर",
+          "content": "तरंगपथक एवं कोटर — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "विलंबित विभव, विकिरण एवं सहपरिवर्ती विद्युतचुम्बकत्व",
+          "content": "विलंबित विभव, विकिरण एवं सहपरिवर्ती विद्युतचुम्बकत्व — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "स्थिरवैद्युतिकी प्रतिबिम्ब-विधिश्च",
+          "content": "स्थिरवैद्युतिकी प्रतिबिम्ब-विधिश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "स्थिरचुम्बकिकी बहुध्रुवाश्च",
+          "content": "स्थिरचुम्बकिकी बहुध्रुवाश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "मैक्सवेल-समीकरणानि पॉयंटिङ्ग्-प्रमेयश्च",
+          "content": "मैक्सवेल-समीकरणानि पॉयंटिङ्ग्-प्रमेयश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "विद्युत्चुम्बकीय-तरङ्गाः परावैद्युताः चालकाश्च",
+          "content": "विद्युत्चुम्बकीय-तरङ्गाः परावैद्युताः चालकाश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "तरङ्गपथकाः कोटराणि च",
+          "content": "तरङ्गपथकाः कोटराणि च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "विलम्बित-विभवाः विकिरणञ्च",
+          "content": "विलम्बित-विभवाः विकिरणञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मुख्य संबंध",
+          "expr": "$\\nabla \\times \\mathbf{E} = -\\partial_t \\mathbf{B}$",
+          "note": "चिह्न परिपाटी और SI इकाइयाँ स्मरण रखें।"
+        },
+        {
+          "label": "प्रमुख अनुमापन / मानक",
+          "expr": "$f_c = \\frac{c}{2}\\sqrt{(m/a)^2+(n/b)^2}$",
+          "note": "भाग B और C में बार-बार पूछा जाता है।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मुख्य-सम्बन्धः",
+          "expr": "$\\nabla \\times \\mathbf{E} = -\\partial_t \\mathbf{B}$",
+          "note": "चिह्नपरिपाटीं SI एककानि च स्मरतु।"
+        },
+        {
+          "label": "प्रमुखं मानकम्",
+          "expr": "$f_c = \\frac{c}{2}\\sqrt{(m/a)^2+(n/b)^2}$",
+          "note": "भागे B तथा C बहुधा पृच्छ्यते।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "स्मरण रखें कि प्रतिबिम्ब आवेश दूरी $2d$ है, अतः बल के हर में $4d^2$ आता है।",
+        "विकल्प चुनने से पहले सदैव सीमांत स्थितियाँ ($n\\to 0$, $T\\to 0$, $v\\ll c$) सत्यापित करें।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "स्मरतु यत् प्रतिबिम्ब-आवेश-दूरत्वं $2d$ अस्ति, अतः बल-हरे $4d^2$ भवति।",
+        "विकल्पचयनात् पूर्वं सदा सीमान्त-स्थितयः ($n\\to 0$, $T\\to 0$, $v\\ll c$) सत्यापयतु।"
+      ]
+    },
+    {
+      "id": "phy-guide-u04",
+      "subject": "physics",
+      "unit_number": 4,
+      "unit_code": "Unit 4",
+      "title_en": "Quantum Mechanics",
+      "title_hi": "क्वांटम यांत्रिकी",
+      "summary": "Schrödinger wells, ladder operators, hydrogen atom, angular momentum addition, perturbation/WKB/variational, scattering, and Dirac matrices.",
+      "key_concepts": [
+        {
+          "heading": "1D Potentials & Tunneling",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for 1D Potentials & Tunneling."
+        },
+        {
+          "heading": "Harmonic Oscillator & Ladder Operators",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Harmonic Oscillator & Ladder Operators."
+        },
+        {
+          "heading": "Hydrogen Atom & Central Potentials",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Hydrogen Atom & Central Potentials."
+        },
+        {
+          "heading": "Angular Momentum, Spin & Clebsch-Gordan",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Angular Momentum, Spin & Clebsch-Gordan."
+        },
+        {
+          "heading": "Perturbation Theory, Variational & WKB",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Perturbation Theory, Variational & WKB."
+        },
+        {
+          "heading": "Scattering, Identical Particles & Dirac/KG",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Scattering, Identical Particles & Dirac/KG."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Primary Relation",
+          "expr": "$\\sigma_A\\sigma_B \\ge \\frac{1}{2}|\\langle[\\hat{A},\\hat{B}]\\rangle|$",
+          "note": "Memorize sign convention and SI units."
+        },
+        {
+          "label": "Key Scaling / Norm",
+          "expr": "$W = \\frac{2\\pi}{\\hbar}|H'_{fi}|^2\\rho(E_f)$",
+          "note": "Frequently tested in Part B & C."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Ground-state 2nd-order perturbation energy shift is always $\\le 0$.",
+        "Always verify limiting cases ($n\\to 0$, $T\\to 0$, $v\\ll c$) before choosing an option."
+      ],
+      "reference_books": [
+        "Sakurai / Griffiths — Quantum Mechanics"
+      ],
+      "title_sa": "क्वाण्टम-यान्त्रिकी",
+      "summary_hi": "Schrödinger wells, ladder operators, hydrogen atom, angular momentum addition, perturbation/WKB/variational, scattering, and Dirac matrices.",
+      "summary_sa": "Schrödinger wells, ladder operators, hydrogen atom, angular momentum addition, perturbation/WKB/variational, scattering, and Dirac matrices.",
+      "key_concepts_hi": [
+        {
+          "heading": "एकविमीय विभव एवं सुरंगन",
+          "content": "एकविमीय विभव एवं सुरंगन — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "आवर्ती दोलक एवं सीढ़ी संकारक",
+          "content": "आवर्ती दोलक एवं सीढ़ी संकारक — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "हाइड्रोजन परमाणु एवं केंद्रीय विभव",
+          "content": "हाइड्रोजन परमाणु एवं केंद्रीय विभव — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "कोणीय संवेग, प्रचक्रण एवं क्लेब्स-गॉर्डन",
+          "content": "कोणीय संवेग, प्रचक्रण एवं क्लेब्स-गॉर्डन — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "क्षोभ सिद्धान्त, विचरण एवं WKB",
+          "content": "क्षोभ सिद्धान्त, विचरण एवं WKB — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "प्रकीर्णन, अभिन्न कण एवं डिराक/KG समीकरण",
+          "content": "प्रकीर्णन, अभिन्न कण एवं डिराक/KG समीकरण — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "एकविमीय-विभवाः सुरङ्गनञ्च",
+          "content": "एकविमीय-विभवाः सुरङ्गनञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "आवर्ती-दोलकः सोपान-संकारकाश्च",
+          "content": "आवर्ती-दोलकः सोपान-संकारकाश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "हाइड्रोजन-परमाणुः केन्द्रीय-विभवाश्च",
+          "content": "हाइड्रोजन-परमाणुः केन्द्रीय-विभवाश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "कोणीय-संवेगः प्रचक्रणञ्च",
+          "content": "कोणीय-संवेगः प्रचक्रणञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "क्षोभ-सिद्धान्तः विचरण-विधिश्च",
+          "content": "क्षोभ-सिद्धान्तः विचरण-विधिश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "प्रकीर्णनम् अभिन्न-कणाः डिराक-समीकरणञ्च",
+          "content": "प्रकीर्णनम् अभिन्न-कणाः डिराक-समीकरणञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मुख्य संबंध",
+          "expr": "$\\sigma_A\\sigma_B \\ge \\frac{1}{2}|\\langle[\\hat{A},\\hat{B}]\\rangle|$",
+          "note": "चिह्न परिपाटी और SI इकाइयाँ स्मरण रखें।"
+        },
+        {
+          "label": "प्रमुख अनुमापन / मानक",
+          "expr": "$W = \\frac{2\\pi}{\\hbar}|H'_{fi}|^2\\rho(E_f)$",
+          "note": "भाग B और C में बार-बार पूछा जाता है।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मुख्य-सम्बन्धः",
+          "expr": "$\\sigma_A\\sigma_B \\ge \\frac{1}{2}|\\langle[\\hat{A},\\hat{B}]\\rangle|$",
+          "note": "चिह्नपरिपाटीं SI एककानि च स्मरतु।"
+        },
+        {
+          "label": "प्रमुखं मानकम्",
+          "expr": "$W = \\frac{2\\pi}{\\hbar}|H'_{fi}|^2\\rho(E_f)$",
+          "note": "भागे B तथा C बहुधा पृच्छ्यते।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "आद्य-अवस्था द्वितीय-कोटि क्षोभ ऊर्जा विस्थापन सदैव $\\le 0$ होता है।",
+        "विकल्प चुनने से पहले सदैव सीमांत स्थितियाँ ($n\\to 0$, $T\\to 0$, $v\\ll c$) सत्यापित करें।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "आद्य-अवस्था-द्वितीय-कोटि-क्षोभ-ऊर्जा-परिवर्तनं सदा $\\le 0$ भवति।",
+        "विकल्पचयनात् पूर्वं सदा सीमान्त-स्थितयः ($n\\to 0$, $T\\to 0$, $v\\ll c$) सत्यापयतु।"
+      ]
+    },
+    {
+      "id": "phy-guide-u05",
+      "subject": "physics",
+      "unit_number": 5,
+      "unit_code": "Unit 5",
+      "title_en": "Thermodynamic & Statistical Physics",
+      "title_hi": "ऊष्मागतिकी एवं सांख्यिकीय भौतिकी",
+      "summary": "Thermodynamic potentials, Maxwell relations, phase transitions, ensembles, quantum statistics (BE/FD), Ising model, and random walks.",
+      "key_concepts": [
+        {
+          "heading": "Thermodynamic Potentials & Maxwell Relations",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Thermodynamic Potentials & Maxwell Relations."
+        },
+        {
+          "heading": "Phase Transitions & Clausius-Clapeyron",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Phase Transitions & Clausius-Clapeyron."
+        },
+        {
+          "heading": "Microcanonical/Canonical/Grand Canonical Ensembles",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Microcanonical/Canonical/Grand Canonical Ensembles."
+        },
+        {
+          "heading": "Quantum Statistics (BE, FD, Blackbody)",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Quantum Statistics (BE, FD, Blackbody)."
+        },
+        {
+          "heading": "Ising Model & Mean-Field Theory",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Ising Model & Mean-Field Theory."
+        },
+        {
+          "heading": "Brownian Motion & Random Walk",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Brownian Motion & Random Walk."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Primary Relation",
+          "expr": "$F = -k_B T \\ln Z$",
+          "note": "Memorize sign convention and SI units."
+        },
+        {
+          "label": "Key Scaling / Norm",
+          "expr": "$N_0/N = 1 - (T/T_c)^{3/2}$",
+          "note": "Frequently tested in Part B & C."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "1D short-range Ising model has $T_c = 0$; mean-field falsely predicts finite $T_c$.",
+        "Always verify limiting cases ($n\\to 0$, $T\\to 0$, $v\\ll c$) before choosing an option."
+      ],
+      "reference_books": [
+        "Pathria & Beale — Statistical Mechanics"
+      ],
+      "title_sa": "ऊष्मागतिकी सांख्यिकीय-भौतिकी च",
+      "summary_hi": "Thermodynamic potentials, Maxwell relations, phase transitions, ensembles, quantum statistics (BE/FD), Ising model, and random walks.",
+      "summary_sa": "Thermodynamic potentials, Maxwell relations, phase transitions, ensembles, quantum statistics (BE/FD), Ising model, and random walks.",
+      "key_concepts_hi": [
+        {
+          "heading": "ऊष्मागतिक विभव एवं मैक्सवेल संबंध",
+          "content": "ऊष्मागतिक विभव एवं मैक्सवेल संबंध — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "प्रावस्था संक्रमण एवं क्लॉसियस-क्लैपेरॉन",
+          "content": "प्रावस्था संक्रमण एवं क्लॉसियस-क्लैपेरॉन — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "सूक्ष्मविहित/विहित/बृहत्-विहित समुच्चय",
+          "content": "सूक्ष्मविहित/विहित/बृहत्-विहित समुच्चय — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "क्वांटम सांख्यिकी (BE, FD, कृष्णिका)",
+          "content": "क्वांटम सांख्यिकी (BE, FD, कृष्णिका) — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "आइजिंग मॉडल एवं माध्य-क्षेत्र सिद्धान्त",
+          "content": "आइजिंग मॉडल एवं माध्य-क्षेत्र सिद्धान्त — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "ब्राउनियन गति एवं यादृच्छिक चाल",
+          "content": "ब्राउनियन गति एवं यादृच्छिक चाल — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "ऊष्मागतिक-विभवाः मैक्सवेल-सम्बन्धाश्च",
+          "content": "ऊष्मागतिक-विभवाः मैक्सवेल-सम्बन्धाश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "प्रावस्था-संक्रमणं क्लॉसियस-क्लैपेरॉन् च",
+          "content": "प्रावस्था-संक्रमणं क्लॉसियस-क्लैपेरॉन् च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "सूक्ष्मविहित-विहित-बृहद्विहित-समुच्चयाः",
+          "content": "सूक्ष्मविहित-विहित-बृहद्विहित-समुच्चयाः — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "क्वाण्टम-सांख्यिकी (BE, FD, कृष्णिका)",
+          "content": "क्वाण्टम-सांख्यिकी (BE, FD, कृष्णिका) — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "आइजिङ्ग्-प्रतिरूपं माध्यक्षेत्र-सिद्धान्तश्च",
+          "content": "आइजिङ्ग्-प्रतिरूपं माध्यक्षेत्र-सिद्धान्तश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "ब्राउनियन्-गतिः यादृच्छिक-गमनञ्च",
+          "content": "ब्राउनियन्-गतिः यादृच्छिक-गमनञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मुख्य संबंध",
+          "expr": "$F = -k_B T \\ln Z$",
+          "note": "चिह्न परिपाटी और SI इकाइयाँ स्मरण रखें।"
+        },
+        {
+          "label": "प्रमुख अनुमापन / मानक",
+          "expr": "$N_0/N = 1 - (T/T_c)^{3/2}$",
+          "note": "भाग B और C में बार-बार पूछा जाता है।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मुख्य-सम्बन्धः",
+          "expr": "$F = -k_B T \\ln Z$",
+          "note": "चिह्नपरिपाटीं SI एककानि च स्मरतु।"
+        },
+        {
+          "label": "प्रमुखं मानकम्",
+          "expr": "$N_0/N = 1 - (T/T_c)^{3/2}$",
+          "note": "भागे B तथा C बहुधा पृच्छ्यते।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "1D लघु-परास आइजिंग मॉडल में $T_c = 0$ होता है; माध्य-क्षेत्र त्रुटिवश परिमित $T_c$ बताता है।",
+        "विकल्प चुनने से पहले सदैव सीमांत स्थितियाँ ($n\\to 0$, $T\\to 0$, $v\\ll c$) सत्यापित करें।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "1D लघु-परास-आइजिङ्ग्-प्रतिरूपे $T_c = 0$; माध्य-क्षेत्रं तु मिथ्या परिमितं $T_c$ सूचयति।",
+        "विकल्पचयनात् पूर्वं सदा सीमान्त-स्थितयः ($n\\to 0$, $T\\to 0$, $v\\ll c$) सत्यापयतु।"
+      ]
+    },
+    {
+      "id": "phy-guide-u06",
+      "subject": "physics",
+      "unit_number": 6,
+      "unit_code": "Unit 6",
+      "title_en": "Electronics & Experimental Methods",
+      "title_hi": "इलेक्ट्रॉनिकी एवं प्रायोगिक विधियाँ",
+      "summary": "Semiconductors, BJT/MOSFET, Op-Amps, K-maps, flip-flops, 555 timer, ADC/DAC, 8085, lock-in amplifier, and error propagation.",
+      "key_concepts": [
+        {
+          "heading": "Semiconductors, Diodes & Zener",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Semiconductors, Diodes & Zener."
+        },
+        {
+          "heading": "BJT, JFET & MOSFET Amplifiers",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for BJT, JFET & MOSFET Amplifiers."
+        },
+        {
+          "heading": "Op-Amp Circuits & Oscillators",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Op-Amp Circuits & Oscillators."
+        },
+        {
+          "heading": "Digital Electronics, K-Maps & Sequential Logic",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Digital Electronics, K-Maps & Sequential Logic."
+        },
+        {
+          "heading": "ADC/DAC, 555 Timer & 8085",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for ADC/DAC, 555 Timer & 8085."
+        },
+        {
+          "heading": "Transducers, Lock-in & Error Analysis",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Transducers, Lock-in & Error Analysis."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Primary Relation",
+          "expr": "$A_v = -R_f/R_1$",
+          "note": "Memorize sign convention and SI units."
+        },
+        {
+          "label": "Key Scaling / Norm",
+          "expr": "$f_c = \\frac{1}{2\\pi RC}$",
+          "note": "Frequently tested in Part B & C."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Don't forget $2\\pi$ when converting $\\omega_c$ (rad/s) to $f_c$ (Hz).",
+        "Always verify limiting cases ($n\\to 0$, $T\\to 0$, $v\\ll c$) before choosing an option."
+      ],
+      "reference_books": [
+        "Boylestad / Sedra & Smith — Electronic Devices & Circuits"
+      ],
+      "title_sa": "विद्युदणु-विज्ञानं प्रायोगिक-विधयश्च",
+      "summary_hi": "Semiconductors, BJT/MOSFET, Op-Amps, K-maps, flip-flops, 555 timer, ADC/DAC, 8085, lock-in amplifier, and error propagation.",
+      "summary_sa": "Semiconductors, BJT/MOSFET, Op-Amps, K-maps, flip-flops, 555 timer, ADC/DAC, 8085, lock-in amplifier, and error propagation.",
+      "key_concepts_hi": [
+        {
+          "heading": "अर्धचालक, डायोड एवं जेनर",
+          "content": "अर्धचालक, डायोड एवं जेनर — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "BJT, JFET एवं MOSFET प्रवर्धक",
+          "content": "BJT, JFET एवं MOSFET प्रवर्धक — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "ऑप-ऐम्प परिपथ एवं दोलित्र",
+          "content": "ऑप-ऐम्प परिपथ एवं दोलित्र — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "डिजिटल इलेक्ट्रॉनिकी, K-मैप एवं अनुक्रमिक तर्क",
+          "content": "डिजिटल इलेक्ट्रॉनिकी, K-मैप एवं अनुक्रमिक तर्क — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "ADC/DAC, 555 टाइमर एवं 8085",
+          "content": "ADC/DAC, 555 टाइमर एवं 8085 — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "ट्रांसड्यूसर, लॉक-इन प्रवर्धक एवं त्रुटि विश्लेषण",
+          "content": "ट्रांसड्यूसर, लॉक-इन प्रवर्धक एवं त्रुटि विश्लेषण — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "अर्धचालकाः डायोडाः जेनरश्च",
+          "content": "अर्धचालकाः डायोडाः जेनरश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "BJT, JFET, MOSFET प्रवर्धकाः",
+          "content": "BJT, JFET, MOSFET प्रवर्धकाः — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "ऑप-ऐम्प-परिपथाः दोलित्राणि च",
+          "content": "ऑप-ऐम्प-परिपथाः दोलित्राणि च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "अङ्कीय-विद्युदणुशास्त्रं K-मानचित्रञ्च",
+          "content": "अङ्कीय-विद्युदणुशास्त्रं K-मानचित्रञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "ADC/DAC, 555 समयगणकः 8085 च",
+          "content": "ADC/DAC, 555 समयगणकः 8085 च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "ट्रांसड्यूसराः त्रुटि-विश्लेषणञ्च",
+          "content": "ट्रांसड्यूसराः त्रुटि-विश्लेषणञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मुख्य संबंध",
+          "expr": "$A_v = -R_f/R_1$",
+          "note": "चिह्न परिपाटी और SI इकाइयाँ स्मरण रखें।"
+        },
+        {
+          "label": "प्रमुख अनुमापन / मानक",
+          "expr": "$f_c = \\frac{1}{2\\pi RC}$",
+          "note": "भाग B और C में बार-बार पूछा जाता है।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मुख्य-सम्बन्धः",
+          "expr": "$A_v = -R_f/R_1$",
+          "note": "चिह्नपरिपाटीं SI एककानि च स्मरतु।"
+        },
+        {
+          "label": "प्रमुखं मानकम्",
+          "expr": "$f_c = \\frac{1}{2\\pi RC}$",
+          "note": "भागे B तथा C बहुधा पृच्छ्यते।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "$\\omega_c$ (rad/s) को $f_c$ (Hz) में बदलते समय $2\\pi$ न भूलें।",
+        "विकल्प चुनने से पहले सदैव सीमांत स्थितियाँ ($n\\to 0$, $T\\to 0$, $v\\ll c$) सत्यापित करें।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "$\\omega_c$ (rad/s) तः $f_c$ (Hz) परिवर्तने $2\\pi$ मा विस्मरतु।",
+        "विकल्पचयनात् पूर्वं सदा सीमान्त-स्थितयः ($n\\to 0$, $T\\to 0$, $v\\ll c$) सत्यापयतु।"
+      ]
+    },
+    {
+      "id": "phy-guide-u07",
+      "subject": "physics",
+      "unit_number": 7,
+      "unit_code": "Unit 7",
+      "title_en": "Atomic & Molecular Physics",
+      "title_hi": "परमाण्वीय एवं आण्विक भौतिकी",
+      "summary": "LS/jj coupling, Hund's rules, Zeeman/Paschen-Back, Moseley X-ray law, rotational/vibrational/Raman spectra, and lasers.",
+      "key_concepts": [
+        {
+          "heading": "LS/jj Coupling & Spectroscopic Terms",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for LS/jj Coupling & Spectroscopic Terms."
+        },
+        {
+          "heading": "Zeeman & Paschen-Back Effects",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Zeeman & Paschen-Back Effects."
+        },
+        {
+          "heading": "X-Ray Spectra & Auger Effect",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for X-Ray Spectra & Auger Effect."
+        },
+        {
+          "heading": "Rotational, Vibrational & Raman Spectra",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Rotational, Vibrational & Raman Spectra."
+        },
+        {
+          "heading": "Electronic Spectra, Franck-Condon & NMR/ESR",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Electronic Spectra, Franck-Condon & NMR/ESR."
+        },
+        {
+          "heading": "Lasers & Einstein A/B Coefficients",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Lasers & Einstein A/B Coefficients."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Primary Relation",
+          "expr": "$g_J = 1 + \\frac{J(J+1)+S(S+1)-L(L+1)}{2J(J+1)}$",
+          "note": "Memorize sign convention and SI units."
+        },
+        {
+          "label": "Key Scaling / Norm",
+          "expr": "$A/B = 8\\pi h\\nu^3/c^3$",
+          "note": "Frequently tested in Part B & C."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Rotational Raman spacing is $4B$ (first line $6B$), NOT $2B$.",
+        "Always verify limiting cases ($n\\to 0$, $T\\to 0$, $v\\ll c$) before choosing an option."
+      ],
+      "reference_books": [
+        "Banwell & McCash — Fundamentals of Molecular Spectroscopy"
+      ],
+      "title_sa": "परमाण्वीय-आण्विक-भौतिकी",
+      "summary_hi": "LS/jj coupling, Hund's rules, Zeeman/Paschen-Back, Moseley X-ray law, rotational/vibrational/Raman spectra, and lasers.",
+      "summary_sa": "LS/jj coupling, Hund's rules, Zeeman/Paschen-Back, Moseley X-ray law, rotational/vibrational/Raman spectra, and lasers.",
+      "key_concepts_hi": [
+        {
+          "heading": "LS/jj युग्मन एवं स्पेक्ट्रमी पद",
+          "content": "LS/jj युग्मन एवं स्पेक्ट्रमी पद — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "ज़ीमान एवं पाश्चन-बैक प्रभाव",
+          "content": "ज़ीमान एवं पाश्चन-बैक प्रभाव — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "X-किरण स्पेक्ट्रम एवं ऑजे प्रभाव",
+          "content": "X-किरण स्पेक्ट्रम एवं ऑजे प्रभाव — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "घूर्णी, कांपनिक एवं रमन स्पेक्ट्रम",
+          "content": "घूर्णी, कांपनिक एवं रमन स्पेक्ट्रम — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "इलेक्ट्रॉनिक स्पेक्ट्रम, फ्रैंक-कॉन्डन एवं NMR/ESR",
+          "content": "इलेक्ट्रॉनिक स्पेक्ट्रम, फ्रैंक-कॉन्डन एवं NMR/ESR — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "लेसर एवं आइंस्टीन A/B गुणांक",
+          "content": "लेसर एवं आइंस्टीन A/B गुणांक — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "LS/jj युग्मनं स्पेक्ट्रमी-पदानि च",
+          "content": "LS/jj युग्मनं स्पेक्ट्रमी-पदानि च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "जीमान-पाश्चनबैक-प्रभावौ",
+          "content": "जीमान-पाश्चनबैक-प्रभावौ — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "X-किरण-वर्णपटः ऑजे-प्रभावश्च",
+          "content": "X-किरण-वर्णपटः ऑजे-प्रभावश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "घूर्णन-कम्पन-रमन-वर्णपटाः",
+          "content": "घूर्णन-कम्पन-रमन-वर्णपटाः — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "इलेक्ट्रॉनिक-वर्णपटः NMR/ESR च",
+          "content": "इलेक्ट्रॉनिक-वर्णपटः NMR/ESR च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "लेसरः आइंस्टीन A/B गुणांकाश्च",
+          "content": "लेसरः आइंस्टीन A/B गुणांकाश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मुख्य संबंध",
+          "expr": "$g_J = 1 + \\frac{J(J+1)+S(S+1)-L(L+1)}{2J(J+1)}$",
+          "note": "चिह्न परिपाटी और SI इकाइयाँ स्मरण रखें।"
+        },
+        {
+          "label": "प्रमुख अनुमापन / मानक",
+          "expr": "$A/B = 8\\pi h\\nu^3/c^3$",
+          "note": "भाग B और C में बार-बार पूछा जाता है।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मुख्य-सम्बन्धः",
+          "expr": "$g_J = 1 + \\frac{J(J+1)+S(S+1)-L(L+1)}{2J(J+1)}$",
+          "note": "चिह्नपरिपाटीं SI एककानि च स्मरतु।"
+        },
+        {
+          "label": "प्रमुखं मानकम्",
+          "expr": "$A/B = 8\\pi h\\nu^3/c^3$",
+          "note": "भागे B तथा C बहुधा पृच्छ्यते।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "घूर्णी रमन अंतराल $4B$ (प्रथम रेखा $6B$) है, $2B$ नहीं।",
+        "विकल्प चुनने से पहले सदैव सीमांत स्थितियाँ ($n\\to 0$, $T\\to 0$, $v\\ll c$) सत्यापित करें।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "घूर्णन-रमन्-अन्तरालः $4B$ (प्रथमा रेखा $6B$) अस्ति, न तु $2B$।",
+        "विकल्पचयनात् पूर्वं सदा सीमान्त-स्थितयः ($n\\to 0$, $T\\to 0$, $v\\ll c$) सत्यापयतु।"
+      ]
+    },
+    {
+      "id": "phy-guide-u08",
+      "subject": "physics",
+      "unit_number": 8,
+      "unit_code": "Unit 8",
+      "title_en": "Condensed Matter Physics",
+      "title_hi": "संघनित पदार्थ भौतिकी",
+      "summary": "Bravais lattices, Miller indices, Bragg/structure factors, phonons, Debye $T^3$, effective mass, Hall effect, Curie-Weiss, and BCS.",
+      "key_concepts": [
+        {
+          "heading": "Crystal Structure, Miller Indices & Reciprocal Lattice",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Crystal Structure, Miller Indices & Reciprocal Lattice."
+        },
+        {
+          "heading": "Bragg/Laue Diffraction & Structure Factor",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Bragg/Laue Diffraction & Structure Factor."
+        },
+        {
+          "heading": "Phonons, Einstein & Debye Specific Heat",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Phonons, Einstein & Debye Specific Heat."
+        },
+        {
+          "heading": "Free Electron Gas, Band Theory & Hall Effect",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Free Electron Gas, Band Theory & Hall Effect."
+        },
+        {
+          "heading": "Magnetism & Curie-Weiss",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Magnetism & Curie-Weiss."
+        },
+        {
+          "heading": "Superconductivity, BCS & Josephson",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Superconductivity, BCS & Josephson."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Primary Relation",
+          "expr": "$2d\\sin\\theta = n\\lambda$",
+          "note": "Memorize sign convention and SI units."
+        },
+        {
+          "label": "Key Scaling / Norm",
+          "expr": "$\\Phi_0 = \\frac{h}{2e}$",
+          "note": "Frequently tested in Part B & C."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "BCC allows $h+k+l$ even; FCC allows all-even or all-odd.",
+        "Always verify limiting cases ($n\\to 0$, $T\\to 0$, $v\\ll c$) before choosing an option."
+      ],
+      "reference_books": [
+        "Kittel / Ashcroft & Mermin — Solid State Physics"
+      ],
+      "title_sa": "संघनित-पदार्थ-भौतिकी",
+      "summary_hi": "Bravais lattices, Miller indices, Bragg/structure factors, phonons, Debye $T^3$, effective mass, Hall effect, Curie-Weiss, and BCS.",
+      "summary_sa": "Bravais lattices, Miller indices, Bragg/structure factors, phonons, Debye $T^3$, effective mass, Hall effect, Curie-Weiss, and BCS.",
+      "key_concepts_hi": [
+        {
+          "heading": "क्रिस्टल संरचना, मिलर सूचकांक एवं व्युत्क्रम जालक",
+          "content": "क्रिस्टल संरचना, मिलर सूचकांक एवं व्युत्क्रम जालक — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "ब्रैग/लाउए विवर्तन एवं संरचना कारक",
+          "content": "ब्रैग/लाउए विवर्तन एवं संरचना कारक — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "फोनॉन, आइंस्टीन एवं डिबाई विशिष्ट ऊष्मा",
+          "content": "फोनॉन, आइंस्टीन एवं डिबाई विशिष्ट ऊष्मा — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "मुक्त इलेक्ट्रॉन गैस, बैंड सिद्धान्त एवं हॉल प्रभाव",
+          "content": "मुक्त इलेक्ट्रॉन गैस, बैंड सिद्धान्त एवं हॉल प्रभाव — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "चुम्बकत्व एवं क्यूरी-वाइस नियम",
+          "content": "चुम्बकत्व एवं क्यूरी-वाइस नियम — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "अतिचालकता, BCS एवं जोसेफसन प्रभाव",
+          "content": "अतिचालकता, BCS एवं जोसेफसन प्रभाव — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "स्फटिक-संरचना मिलर-सूचकाङ्काः व्युत्क्रम-जालकञ्च",
+          "content": "स्फटिक-संरचना मिलर-सूचकाङ्काः व्युत्क्रम-जालकञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "ब्रैग-लाउए-विवर्तनं संरचना-कारकश्च",
+          "content": "ब्रैग-लाउए-विवर्तनं संरचना-कारकश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "फोनॉनाः आइंस्टीन-डिबाई विशिष्ट-ऊष्मा च",
+          "content": "फोनॉनाः आइंस्टीन-डिबाई विशिष्ट-ऊष्मा च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "मुक्त-इलेक्ट्रॉन्-वायुः बैंड-सिद्धान्तः हॉल-प्रभावश्च",
+          "content": "मुक्त-इलेक्ट्रॉन्-वायुः बैंड-सिद्धान्तः हॉल-प्रभावश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "चुम्बकत्वं क्यूरी-वाइस-नियमश्च",
+          "content": "चुम्बकत्वं क्यूरी-वाइस-नियमश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "अतिचालकता BCS जोसेफसन्-प्रभावश्च",
+          "content": "अतिचालकता BCS जोसेफसन्-प्रभावश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मुख्य संबंध",
+          "expr": "$2d\\sin\\theta = n\\lambda$",
+          "note": "चिह्न परिपाटी और SI इकाइयाँ स्मरण रखें।"
+        },
+        {
+          "label": "प्रमुख अनुमापन / मानक",
+          "expr": "$\\Phi_0 = \\frac{h}{2e}$",
+          "note": "भाग B और C में बार-बार पूछा जाता है।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मुख्य-सम्बन्धः",
+          "expr": "$2d\\sin\\theta = n\\lambda$",
+          "note": "चिह्नपरिपाटीं SI एककानि च स्मरतु।"
+        },
+        {
+          "label": "प्रमुखं मानकम्",
+          "expr": "$\\Phi_0 = \\frac{h}{2e}$",
+          "note": "भागे B तथा C बहुधा पृच्छ्यते।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "BCC सम $h+k+l$ अनुमत करता है; FCC सभी-सम या सभी-विषम अनुमत करता है।",
+        "विकल्प चुनने से पहले सदैव सीमांत स्थितियाँ ($n\\to 0$, $T\\to 0$, $v\\ll c$) सत्यापित करें।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "BCC सम-$h+k+l$ अनुमन्यते; FCC सर्व-समं वा सर्व-विषमम् अनुमन्यते।",
+        "विकल्पचयनात् पूर्वं सदा सीमान्त-स्थितयः ($n\\to 0$, $T\\to 0$, $v\\ll c$) सत्यापयतु।"
+      ]
+    },
+    {
+      "id": "phy-guide-u09",
+      "subject": "physics",
+      "unit_number": 9,
+      "unit_code": "Unit 9",
+      "title_en": "Nuclear & Particle Physics",
+      "title_hi": "नाभिकीय एवं कण भौतिकी",
+      "summary": "SEMF, shell model magic numbers, $\\alpha/\\beta/\\gamma$ decay, Q-values, detectors, quarks, and Standard Model conservation laws.",
+      "key_concepts": [
+        {
+          "heading": "SEMF & Binding Energy",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for SEMF & Binding Energy."
+        },
+        {
+          "heading": "Nuclear Shell Model & Magic Numbers",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Nuclear Shell Model & Magic Numbers."
+        },
+        {
+          "heading": "Alpha, Beta & Gamma Decay",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Alpha, Beta & Gamma Decay."
+        },
+        {
+          "heading": "Nuclear Reactions & Q-Value",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Nuclear Reactions & Q-Value."
+        },
+        {
+          "heading": "Detectors & Fission/Fusion",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Detectors & Fission/Fusion."
+        },
+        {
+          "heading": "Quark Model, Conservation Laws & Feynman Vertices",
+          "content": "High-yield CSIR-NET focus covering core derivations, boundary conditions, and Part-C analytical traps for Quark Model, Conservation Laws & Feynman Vertices."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Primary Relation",
+          "expr": "$R = r_0 A^{1/3}$",
+          "note": "Memorize sign convention and SI units."
+        },
+        {
+          "label": "Key Scaling / Norm",
+          "expr": "$Q = I_3 + \\frac{B+S}{2}$",
+          "note": "Frequently tested in Part B & C."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Parity in shell model is $(-1)^\\ell$, never $(-1)^j$.",
+        "Always verify limiting cases ($n\\to 0$, $T\\to 0$, $v\\ll c$) before choosing an option."
+      ],
+      "reference_books": [
+        "Krane / Halzen & Martin — Nuclear & Particle Physics"
+      ],
+      "title_sa": "नाभिकीय-कण-भौतिकी",
+      "summary_hi": "SEMF, shell model magic numbers, $\\alpha/\\beta/\\gamma$ decay, Q-values, detectors, quarks, and Standard Model conservation laws.",
+      "summary_sa": "SEMF, shell model magic numbers, $\\alpha/\\beta/\\gamma$ decay, Q-values, detectors, quarks, and Standard Model conservation laws.",
+      "key_concepts_hi": [
+        {
+          "heading": "अर्ध-आनुभविक द्रव्यमान सूत्र एवं बंधन ऊर्जा",
+          "content": "अर्ध-आनुभविक द्रव्यमान सूत्र एवं बंधन ऊर्जा — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "नाभिकीय कोश मॉडल एवं जादुई संख्याएँ",
+          "content": "नाभिकीय कोश मॉडल एवं जादुई संख्याएँ — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "अल्फा, बीटा एवं गामा क्षय",
+          "content": "अल्फा, बीटा एवं गामा क्षय — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "नाभिकीय अभिक्रियाएँ एवं Q-मान",
+          "content": "नाभिकीय अभिक्रियाएँ एवं Q-मान — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "संसूचक एवं विखंडन/संलयन",
+          "content": "संसूचक एवं विखंडन/संलयन — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "क्वार्क मॉडल, संरक्षण नियम एवं फाइनमैन शीर्ष",
+          "content": "क्वार्क मॉडल, संरक्षण नियम एवं फाइनमैन शीर्ष — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "अर्धानुभविक-द्रव्यमान-सूत्रं बन्धन-ऊर्जा च",
+          "content": "अर्धानुभविक-द्रव्यमान-सूत्रं बन्धन-ऊर्जा च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "नाभिकीय-कोश-प्रतिरूपं माया-संख्याश्च",
+          "content": "नाभिकीय-कोश-प्रतिरूपं माया-संख्याश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "अल्फा-बीटा-गामा-क्षयाः",
+          "content": "अल्फा-बीटा-गामा-क्षयाः — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "नाभिकीय-अभिक्रियाः Q-मानञ्च",
+          "content": "नाभिकीय-अभिक्रियाः Q-मानञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "संसूचकाः विखण्डनं संलयनञ्च",
+          "content": "संसूचकाः विखण्डनं संलयनञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "क्वार्क-प्रतिरूपं संरक्षण-नियमाश्च",
+          "content": "क्वार्क-प्रतिरूपं संरक्षण-नियमाश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मुख्य संबंध",
+          "expr": "$R = r_0 A^{1/3}$",
+          "note": "चिह्न परिपाटी और SI इकाइयाँ स्मरण रखें।"
+        },
+        {
+          "label": "प्रमुख अनुमापन / मानक",
+          "expr": "$Q = I_3 + \\frac{B+S}{2}$",
+          "note": "भाग B और C में बार-बार पूछा जाता है।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मुख्य-सम्बन्धः",
+          "expr": "$R = r_0 A^{1/3}$",
+          "note": "चिह्नपरिपाटीं SI एककानि च स्मरतु।"
+        },
+        {
+          "label": "प्रमुखं मानकम्",
+          "expr": "$Q = I_3 + \\frac{B+S}{2}$",
+          "note": "भागे B तथा C बहुधा पृच्छ्यते।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "कोश मॉडल में समता $(-1)^\\ell$ है, कभी $(-1)^j$ नहीं।",
+        "विकल्प चुनने से पहले सदैव सीमांत स्थितियाँ ($n\\to 0$, $T\\to 0$, $v\\ll c$) सत्यापित करें।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "कोश-प्रतिरूपे समता $(-1)^\\ell$ अस्ति, कदापि $(-1)^j$ न।",
+        "विकल्पचयनात् पूर्वं सदा सीमान्त-स्थितयः ($n\\to 0$, $T\\to 0$, $v\\ll c$) सत्यापयतु।"
+      ]
+    }
+  ]
+}

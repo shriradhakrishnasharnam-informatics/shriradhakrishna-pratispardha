@@ -1,1 +1,328 @@
-{"subject":"physics","title_en":"Physics (CSIR-UGC NET Physical Sciences)","title_hi":"भौतिक विज्ञान (CSIR-UGC NET)","title_sa":"भौतिक-विज्ञानम् (CSIR-UGC NET)","exam_name":"CSIR-UGC NET Physical Sciences","track":"csir-net-physics","version":"1.0.0","license":"original-shriradhakrishna-agplv3","total_questions":5000,"total_bytes":5321123,"study_guides_count":9,"study_guides_bytes":19196,"mnemonics_count":153,"mnemonics_bytes":40057,"cheatsheets_count":4,"cheatsheets_bytes":5315,"units":[{"number":1,"code":"Unit 1","file":"unit-01.json","title_en":"Mathematical Methods of Physics","title_hi":"भौतिकी की गणितीय विधियाँ","title_sa":"भौतिक्याः गणितीय-विधयः","question_count":556,"bytes":574497,"subtopics":["Vector Calculus & Curvilinear Coordinates","Linear Algebra & Matrices","Complex Analysis & Residues","Special Functions & PDEs","Fourier/Laplace Transforms & Green's Functions","Probability, Group Theory & Numerical Methods"]},{"number":2,"code":"Unit 2","file":"unit-02.json","title_en":"Classical Mechanics","title_hi":"चिरसम्मत यांत्रिकी","title_sa":"चिरसम्मत-यान्त्रिकी","question_count":556,"bytes":667091,"subtopics":["Lagrangian & Hamiltonian Dynamics","Central Force & Scattering","Small Oscillations & Normal Modes","Rigid Body Dynamics & Inertia Tensor","Canonical Transformations & Poisson Brackets","Special Theory of Relativity"]},{"number":3,"code":"Unit 3","file":"unit-03.json","title_en":"Electromagnetic Theory","title_hi":"विद्युतचुम्बकीय सिद्धान्त","title_sa":"विद्युत्चुम्बकीय-सिद्धान्तः","question_count":556,"bytes":608411,"subtopics":["Electrostatics & Method of Images","Magnetostatics & Multipoles","Maxwell Equations & Poynting Theorem","EM Waves, Dielectrics, Conductors & Fresnel","Waveguides & Cavities","Retarded Potentials, Radiation & Covariant EM"]},{"number":4,"code":"Unit 4","file":"unit-04.json","title_en":"Quantum Mechanics","title_hi":"क्वांटम यांत्रिकी","title_sa":"क्वाण्टम-यान्त्रिकी","question_count":556,"bytes":563145,"subtopics":["1D Potentials & Tunneling","Harmonic Oscillator & Ladder Operators","Hydrogen Atom & Central Potentials","Angular Momentum, Spin & Clebsch-Gordan","Perturbation Theory, Variational & WKB","Scattering, Identical Particles & Dirac/KG"]},{"number":5,"code":"Unit 5","file":"unit-05.json","title_en":"Thermodynamic & Statistical Physics","title_hi":"ऊष्मागतिकी एवं सांख्यिकीय भौतिकी","title_sa":"ऊष्मागतिकी सांख्यिकीय-भौतिकी च","question_count":556,"bytes":558618,"subtopics":["Thermodynamic Potentials & Maxwell Relations","Phase Transitions & Clausius-Clapeyron","Microcanonical/Canonical/Grand Canonical Ensembles","Quantum Statistics (BE, FD, Blackbody)","Ising Model & Mean-Field Theory","Brownian Motion & Random Walk"]},{"number":6,"code":"Unit 6","file":"unit-06.json","title_en":"Electronics & Experimental Methods","title_hi":"इलेक्ट्रॉनिकी एवं प्रायोगिक विधियाँ","title_sa":"विद्युदणु-विज्ञानं प्रायोगिक-विधयश्च","question_count":555,"bytes":574669,"subtopics":["Semiconductors, Diodes & Zener","BJT, JFET & MOSFET Amplifiers","Op-Amp Circuits & Oscillators","Digital Electronics, K-Maps & Sequential Logic","ADC/DAC, 555 Timer & 8085","Transducers, Lock-in & Error Analysis"]},{"number":7,"code":"Unit 7","file":"unit-07.json","title_en":"Atomic & Molecular Physics","title_hi":"परमाण्वीय एवं आण्विक भौतिकी","title_sa":"परमाण्वीय-आण्विक-भौतिकी","question_count":555,"bytes":575031,"subtopics":["LS/jj Coupling & Spectroscopic Terms","Zeeman & Paschen-Back Effects","X-Ray Spectra & Auger Effect","Rotational, Vibrational & Raman Spectra","Electronic Spectra, Franck-Condon & NMR/ESR","Lasers & Einstein A/B Coefficients"]},{"number":8,"code":"Unit 8","file":"unit-08.json","title_en":"Condensed Matter Physics","title_hi":"संघनित पदार्थ भौतिकी","title_sa":"संघनित-पदार्थ-भौतिकी","question_count":555,"bytes":560924,"subtopics":["Crystal Structure, Miller Indices & Reciprocal Lattice","Bragg/Laue Diffraction & Structure Factor","Phonons, Einstein & Debye Specific Heat","Free Electron Gas, Band Theory & Hall Effect","Magnetism & Curie-Weiss","Superconductivity, BCS & Josephson"]},{"number":9,"code":"Unit 9","file":"unit-09.json","title_en":"Nuclear & Particle Physics","title_hi":"नाभिकीय एवं कण भौतिकी","title_sa":"नाभिकीय-कण-भौतिकी","question_count":555,"bytes":574169,"subtopics":["SEMF & Binding Energy","Nuclear Shell Model & Magic Numbers","Alpha, Beta & Gamma Decay","Nuclear Reactions & Q-Value","Detectors & Fission/Fusion","Quark Model, Conservation Laws & Feynman Vertices"]}]}
+{
+  "subject": "physics",
+  "title_en": "Physics (CSIR-UGC NET Physical Sciences)",
+  "title_hi": "भौतिक विज्ञान (CSIR-UGC NET)",
+  "title_sa": "भौतिक-विज्ञानम् (CSIR-UGC NET)",
+  "exam_name": "CSIR-UGC NET Physical Sciences",
+  "track": "csir-net-physics",
+  "version": "1.0.0",
+  "license": "original-shriradhakrishna-agplv3",
+  "total_questions": 5000,
+  "total_bytes": 15745911,
+  "study_guides_count": 9,
+  "study_guides_bytes": 106582,
+  "mnemonics_count": 153,
+  "mnemonics_bytes": 165872,
+  "cheatsheets_count": 4,
+  "cheatsheets_bytes": 26099,
+  "units": [
+    {
+      "number": 1,
+      "code": "Unit 1",
+      "file": "unit-01.json",
+      "title_en": "Mathematical Methods of Physics",
+      "title_hi": "भौतिकी की गणितीय विधियाँ",
+      "title_sa": "भौतिक्याः गणितीय-विधयः",
+      "question_count": 556,
+      "bytes": 1617139,
+      "subtopics": [
+        "Vector Calculus & Curvilinear Coordinates",
+        "Linear Algebra & Matrices",
+        "Complex Analysis & Residues",
+        "Special Functions & PDEs",
+        "Fourier/Laplace Transforms & Green's Functions",
+        "Probability, Group Theory & Numerical Methods"
+      ],
+      "subtopics_hi": [
+        "सदिश कलन एवं वक्ररेखीय निर्देशांक",
+        "रैखिक बीजगणित एवं आव्यूह",
+        "सम्मिश्र विश्लेषण एवं अवशेष",
+        "विशेष फलन एवं आंशिक अवकल समीकरण",
+        "फूरियर/लाप्लास रूपांतरण एवं ग्रीन फलन",
+        "प्रायिकता, समूह सिद्धान्त एवं संख्यात्मक विधियाँ"
+      ],
+      "subtopics_sa": [
+        "सदिश-कलनम् वक्ररेखीय-निर्देशाङ्काश्च",
+        "रैखिक-बीजगणितम् आव्यूहाश्च",
+        "सम्मिश्र-विश्लेषणम् अवशेषाश्च",
+        "विशेष-फलनानि आंशिक-अवकल-समीकरणानि च",
+        "फूरियर-लाप्लास-रूपान्तरणानि ग्रीन-फलनञ्च",
+        "प्रायिकता समूह-सिद्धान्तः संख्यात्मक-विधयश्च"
+      ]
+    },
+    {
+      "number": 2,
+      "code": "Unit 2",
+      "file": "unit-02.json",
+      "title_en": "Classical Mechanics",
+      "title_hi": "चिरसम्मत यांत्रिकी",
+      "title_sa": "चिरसम्मत-यान्त्रिकी",
+      "question_count": 556,
+      "bytes": 2107082,
+      "subtopics": [
+        "Lagrangian & Hamiltonian Dynamics",
+        "Central Force & Scattering",
+        "Small Oscillations & Normal Modes",
+        "Rigid Body Dynamics & Inertia Tensor",
+        "Canonical Transformations & Poisson Brackets",
+        "Special Theory of Relativity"
+      ],
+      "subtopics_hi": [
+        "लैग्रांजियन एवं हैमिल्टोनियन गतिकी",
+        "केंद्रीय बल एवं प्रकीर्णन",
+        "लघु दोलन एवं प्रसामान्य विधाएँ",
+        "दृढ़ पिण्ड गतिकी एवं जड़त्व प्रदिश",
+        "विहित रूपांतरण एवं पॉसों कोष्ठक",
+        "आपेक्षिकता का विशिष्ट सिद्धान्त"
+      ],
+      "subtopics_sa": [
+        "लैग्रांजियन्-हैमिल्टोनियन्-गतिकी",
+        "केन्द्रीय-बलं प्रकीर्णनञ्च",
+        "लघु-दोलनं प्रसामान्य-विधाश्च",
+        "दृढपिण्ड-गतिकी जडत्व-प्रदिशश्च",
+        "विहित-रूपान्तरणं पॉसों-कोष्ठकाश्च",
+        "विशेष-आपेक्षिकता-सिद्धान्तः"
+      ]
+    },
+    {
+      "number": 3,
+      "code": "Unit 3",
+      "file": "unit-03.json",
+      "title_en": "Electromagnetic Theory",
+      "title_hi": "विद्युतचुम्बकीय सिद्धान्त",
+      "title_sa": "विद्युत्चुम्बकीय-सिद्धान्तः",
+      "question_count": 556,
+      "bytes": 1841154,
+      "subtopics": [
+        "Electrostatics & Method of Images",
+        "Magnetostatics & Multipoles",
+        "Maxwell Equations & Poynting Theorem",
+        "EM Waves, Dielectrics, Conductors & Fresnel",
+        "Waveguides & Cavities",
+        "Retarded Potentials, Radiation & Covariant EM"
+      ],
+      "subtopics_hi": [
+        "स्थिरवैद्युतिकी एवं प्रतिबिम्ब विधि",
+        "स्थिरचुम्बकिकी एवं बहुध्रुव",
+        "मैक्सवेल समीकरण एवं पॉयंटिंग प्रमेय",
+        "विद्युतचुम्बकीय तरंगें, परावैद्युत, चालक एवं फ्रेनेल",
+        "तरंगपथक एवं कोटर",
+        "विलंबित विभव, विकिरण एवं सहपरिवर्ती विद्युतचुम्बकत्व"
+      ],
+      "subtopics_sa": [
+        "स्थिरवैद्युतिकी प्रतिबिम्ब-विधिश्च",
+        "स्थिरचुम्बकिकी बहुध्रुवाश्च",
+        "मैक्सवेल-समीकरणानि पॉयंटिङ्ग्-प्रमेयश्च",
+        "विद्युत्चुम्बकीय-तरङ्गाः परावैद्युताः चालकाश्च",
+        "तरङ्गपथकाः कोटराणि च",
+        "विलम्बित-विभवाः विकिरणञ्च"
+      ]
+    },
+    {
+      "number": 4,
+      "code": "Unit 4",
+      "file": "unit-04.json",
+      "title_en": "Quantum Mechanics",
+      "title_hi": "क्वांटम यांत्रिकी",
+      "title_sa": "क्वाण्टम-यान्त्रिकी",
+      "question_count": 556,
+      "bytes": 1649972,
+      "subtopics": [
+        "1D Potentials & Tunneling",
+        "Harmonic Oscillator & Ladder Operators",
+        "Hydrogen Atom & Central Potentials",
+        "Angular Momentum, Spin & Clebsch-Gordan",
+        "Perturbation Theory, Variational & WKB",
+        "Scattering, Identical Particles & Dirac/KG"
+      ],
+      "subtopics_hi": [
+        "एकविमीय विभव एवं सुरंगन",
+        "आवर्ती दोलक एवं सीढ़ी संकारक",
+        "हाइड्रोजन परमाणु एवं केंद्रीय विभव",
+        "कोणीय संवेग, प्रचक्रण एवं क्लेब्स-गॉर्डन",
+        "क्षोभ सिद्धान्त, विचरण एवं WKB",
+        "प्रकीर्णन, अभिन्न कण एवं डिराक/KG समीकरण"
+      ],
+      "subtopics_sa": [
+        "एकविमीय-विभवाः सुरङ्गनञ्च",
+        "आवर्ती-दोलकः सोपान-संकारकाश्च",
+        "हाइड्रोजन-परमाणुः केन्द्रीय-विभवाश्च",
+        "कोणीय-संवेगः प्रचक्रणञ्च",
+        "क्षोभ-सिद्धान्तः विचरण-विधिश्च",
+        "प्रकीर्णनम् अभिन्न-कणाः डिराक-समीकरणञ्च"
+      ]
+    },
+    {
+      "number": 5,
+      "code": "Unit 5",
+      "file": "unit-05.json",
+      "title_en": "Thermodynamic & Statistical Physics",
+      "title_hi": "ऊष्मागतिकी एवं सांख्यिकीय भौतिकी",
+      "title_sa": "ऊष्मागतिकी सांख्यिकीय-भौतिकी च",
+      "question_count": 556,
+      "bytes": 1707548,
+      "subtopics": [
+        "Thermodynamic Potentials & Maxwell Relations",
+        "Phase Transitions & Clausius-Clapeyron",
+        "Microcanonical/Canonical/Grand Canonical Ensembles",
+        "Quantum Statistics (BE, FD, Blackbody)",
+        "Ising Model & Mean-Field Theory",
+        "Brownian Motion & Random Walk"
+      ],
+      "subtopics_hi": [
+        "ऊष्मागतिक विभव एवं मैक्सवेल संबंध",
+        "प्रावस्था संक्रमण एवं क्लॉसियस-क्लैपेरॉन",
+        "सूक्ष्मविहित/विहित/बृहत्-विहित समुच्चय",
+        "क्वांटम सांख्यिकी (BE, FD, कृष्णिका)",
+        "आइजिंग मॉडल एवं माध्य-क्षेत्र सिद्धान्त",
+        "ब्राउनियन गति एवं यादृच्छिक चाल"
+      ],
+      "subtopics_sa": [
+        "ऊष्मागतिक-विभवाः मैक्सवेल-सम्बन्धाश्च",
+        "प्रावस्था-संक्रमणं क्लॉसियस-क्लैपेरॉन् च",
+        "सूक्ष्मविहित-विहित-बृहद्विहित-समुच्चयाः",
+        "क्वाण्टम-सांख्यिकी (BE, FD, कृष्णिका)",
+        "आइजिङ्ग्-प्रतिरूपं माध्यक्षेत्र-सिद्धान्तश्च",
+        "ब्राउनियन्-गतिः यादृच्छिक-गमनञ्च"
+      ]
+    },
+    {
+      "number": 6,
+      "code": "Unit 6",
+      "file": "unit-06.json",
+      "title_en": "Electronics & Experimental Methods",
+      "title_hi": "इलेक्ट्रॉनिकी एवं प्रायोगिक विधियाँ",
+      "title_sa": "विद्युदणु-विज्ञानं प्रायोगिक-विधयश्च",
+      "question_count": 555,
+      "bytes": 1723122,
+      "subtopics": [
+        "Semiconductors, Diodes & Zener",
+        "BJT, JFET & MOSFET Amplifiers",
+        "Op-Amp Circuits & Oscillators",
+        "Digital Electronics, K-Maps & Sequential Logic",
+        "ADC/DAC, 555 Timer & 8085",
+        "Transducers, Lock-in & Error Analysis"
+      ],
+      "subtopics_hi": [
+        "अर्धचालक, डायोड एवं जेनर",
+        "BJT, JFET एवं MOSFET प्रवर्धक",
+        "ऑप-ऐम्प परिपथ एवं दोलित्र",
+        "डिजिटल इलेक्ट्रॉनिकी, K-मैप एवं अनुक्रमिक तर्क",
+        "ADC/DAC, 555 टाइमर एवं 8085",
+        "ट्रांसड्यूसर, लॉक-इन प्रवर्धक एवं त्रुटि विश्लेषण"
+      ],
+      "subtopics_sa": [
+        "अर्धचालकाः डायोडाः जेनरश्च",
+        "BJT, JFET, MOSFET प्रवर्धकाः",
+        "ऑप-ऐम्प-परिपथाः दोलित्राणि च",
+        "अङ्कीय-विद्युदणुशास्त्रं K-मानचित्रञ्च",
+        "ADC/DAC, 555 समयगणकः 8085 च",
+        "ट्रांसड्यूसराः त्रुटि-विश्लेषणञ्च"
+      ]
+    },
+    {
+      "number": 7,
+      "code": "Unit 7",
+      "file": "unit-07.json",
+      "title_en": "Atomic & Molecular Physics",
+      "title_hi": "परमाण्वीय एवं आण्विक भौतिकी",
+      "title_sa": "परमाण्वीय-आण्विक-भौतिकी",
+      "question_count": 555,
+      "bytes": 1692374,
+      "subtopics": [
+        "LS/jj Coupling & Spectroscopic Terms",
+        "Zeeman & Paschen-Back Effects",
+        "X-Ray Spectra & Auger Effect",
+        "Rotational, Vibrational & Raman Spectra",
+        "Electronic Spectra, Franck-Condon & NMR/ESR",
+        "Lasers & Einstein A/B Coefficients"
+      ],
+      "subtopics_hi": [
+        "LS/jj युग्मन एवं स्पेक्ट्रमी पद",
+        "ज़ीमान एवं पाश्चन-बैक प्रभाव",
+        "X-किरण स्पेक्ट्रम एवं ऑजे प्रभाव",
+        "घूर्णी, कांपनिक एवं रमन स्पेक्ट्रम",
+        "इलेक्ट्रॉनिक स्पेक्ट्रम, फ्रैंक-कॉन्डन एवं NMR/ESR",
+        "लेसर एवं आइंस्टीन A/B गुणांक"
+      ],
+      "subtopics_sa": [
+        "LS/jj युग्मनं स्पेक्ट्रमी-पदानि च",
+        "जीमान-पाश्चनबैक-प्रभावौ",
+        "X-किरण-वर्णपटः ऑजे-प्रभावश्च",
+        "घूर्णन-कम्पन-रमन-वर्णपटाः",
+        "इलेक्ट्रॉनिक-वर्णपटः NMR/ESR च",
+        "लेसरः आइंस्टीन A/B गुणांकाश्च"
+      ]
+    },
+    {
+      "number": 8,
+      "code": "Unit 8",
+      "file": "unit-08.json",
+      "title_en": "Condensed Matter Physics",
+      "title_hi": "संघनित पदार्थ भौतिकी",
+      "title_sa": "संघनित-पदार्थ-भौतिकी",
+      "question_count": 555,
+      "bytes": 1684323,
+      "subtopics": [
+        "Crystal Structure, Miller Indices & Reciprocal Lattice",
+        "Bragg/Laue Diffraction & Structure Factor",
+        "Phonons, Einstein & Debye Specific Heat",
+        "Free Electron Gas, Band Theory & Hall Effect",
+        "Magnetism & Curie-Weiss",
+        "Superconductivity, BCS & Josephson"
+      ],
+      "subtopics_hi": [
+        "क्रिस्टल संरचना, मिलर सूचकांक एवं व्युत्क्रम जालक",
+        "ब्रैग/लाउए विवर्तन एवं संरचना कारक",
+        "फोनॉन, आइंस्टीन एवं डिबाई विशिष्ट ऊष्मा",
+        "मुक्त इलेक्ट्रॉन गैस, बैंड सिद्धान्त एवं हॉल प्रभाव",
+        "चुम्बकत्व एवं क्यूरी-वाइस नियम",
+        "अतिचालकता, BCS एवं जोसेफसन प्रभाव"
+      ],
+      "subtopics_sa": [
+        "स्फटिक-संरचना मिलर-सूचकाङ्काः व्युत्क्रम-जालकञ्च",
+        "ब्रैग-लाउए-विवर्तनं संरचना-कारकश्च",
+        "फोनॉनाः आइंस्टीन-डिबाई विशिष्ट-ऊष्मा च",
+        "मुक्त-इलेक्ट्रॉन्-वायुः बैंड-सिद्धान्तः हॉल-प्रभावश्च",
+        "चुम्बकत्वं क्यूरी-वाइस-नियमश्च",
+        "अतिचालकता BCS जोसेफसन्-प्रभावश्च"
+      ]
+    },
+    {
+      "number": 9,
+      "code": "Unit 9",
+      "file": "unit-09.json",
+      "title_en": "Nuclear & Particle Physics",
+      "title_hi": "नाभिकीय एवं कण भौतिकी",
+      "title_sa": "नाभिकीय-कण-भौतिकी",
+      "question_count": 555,
+      "bytes": 1723197,
+      "subtopics": [
+        "SEMF & Binding Energy",
+        "Nuclear Shell Model & Magic Numbers",
+        "Alpha, Beta & Gamma Decay",
+        "Nuclear Reactions & Q-Value",
+        "Detectors & Fission/Fusion",
+        "Quark Model, Conservation Laws & Feynman Vertices"
+      ],
+      "subtopics_hi": [
+        "अर्ध-आनुभविक द्रव्यमान सूत्र एवं बंधन ऊर्जा",
+        "नाभिकीय कोश मॉडल एवं जादुई संख्याएँ",
+        "अल्फा, बीटा एवं गामा क्षय",
+        "नाभिकीय अभिक्रियाएँ एवं Q-मान",
+        "संसूचक एवं विखंडन/संलयन",
+        "क्वार्क मॉडल, संरक्षण नियम एवं फाइनमैन शीर्ष"
+      ],
+      "subtopics_sa": [
+        "अर्धानुभविक-द्रव्यमान-सूत्रं बन्धन-ऊर्जा च",
+        "नाभिकीय-कोश-प्रतिरूपं माया-संख्याश्च",
+        "अल्फा-बीटा-गामा-क्षयाः",
+        "नाभिकीय-अभिक्रियाः Q-मानञ्च",
+        "संसूचकाः विखण्डनं संलयनञ्च",
+        "क्वार्क-प्रतिरूपं संरक्षण-नियमाश्च"
+      ]
+    }
+  ],
+  "exam_name_hi": "CSIR-UGC NET भौतिक विज्ञान",
+  "exam_name_sa": "CSIR-UGC NET भौतिक-विज्ञानम्"
+}

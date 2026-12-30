@@ -73,7 +73,19 @@ export interface Question {
   subtopic?: string;
   difficulty: 1 | 2 | 3 | 4;
   type: QuestionType;
-  language_variants?: Partial<Record<'sa' | 'hi' | 'en', { stem?: string; options?: string[]; explanation?: string }>>;
+  language_variants?: Partial<Record<'sa' | 'hi' | 'en', {
+    stem?: string;
+    options?: string[];
+    explanation?: string;
+    mnemonic?: string;
+    exam_trap_note?: string;
+    formula_or_key_fact?: string;
+    list_a?: string[];
+    list_b?: string[];
+    statements?: string[];
+    domain?: string;
+    subtopic?: string;
+  }>>;
   stem: string;
   passage_id?: string;
   passage_text?: string;
@@ -104,6 +116,8 @@ export interface SubjectUnitMeta {
   question_count: number;
   bytes: number;
   subtopics: string[];
+  subtopics_hi?: string[];
+  subtopics_sa?: string[];
 }
 
 export interface SubjectManifest {
@@ -112,6 +126,8 @@ export interface SubjectManifest {
   title_hi: string;
   title_sa: string;
   exam_name: string;
+  exam_name_hi?: string;
+  exam_name_sa?: string;
   track: ExamTrack;
   version: string;
   license: string;
@@ -130,10 +146,20 @@ export interface SubjectMnemonic {
   id: string;
   subject: DisciplineId;
   unit: string;
+  unit_hi?: string;
+  unit_sa?: string;
   title: string;
+  title_hi?: string;
+  title_sa?: string;
   hook: string;
+  hook_hi?: string;
+  hook_sa?: string;
   expansion: string;
+  expansion_hi?: string;
+  expansion_sa?: string;
   exam_tip: string;
+  exam_tip_hi?: string;
+  exam_tip_sa?: string;
   formula?: string;
   tags?: string[];
 }
@@ -145,10 +171,19 @@ export interface SubjectStudyGuide {
   unit_code: string;
   title_en: string;
   title_hi: string;
+  title_sa?: string;
   summary: string;
+  summary_hi?: string;
+  summary_sa?: string;
   key_concepts: Array<{ heading: string; content: string }>;
+  key_concepts_hi?: Array<{ heading: string; content: string }>;
+  key_concepts_sa?: Array<{ heading: string; content: string }>;
   core_formulas: Array<{ label: string; expr: string; note: string }>;
+  core_formulas_hi?: Array<{ label: string; expr: string; note: string }>;
+  core_formulas_sa?: Array<{ label: string; expr: string; note: string }>;
   high_yield_pitfalls: string[];
+  high_yield_pitfalls_hi?: string[];
+  high_yield_pitfalls_sa?: string[];
   reference_books: string[];
 }
 
@@ -158,8 +193,13 @@ export interface SubjectCheatSheet {
   number: number;
   title_en: string;
   title_hi: string;
+  title_sa?: string;
   subtitle: string;
+  subtitle_hi?: string;
+  subtitle_sa?: string;
   sections: Array<{ heading: string; rows: Array<[string, string, string]> }>;
+  sections_hi?: Array<{ heading: string; rows: Array<[string, string, string]> }>;
+  sections_sa?: Array<{ heading: string; rows: Array<[string, string, string]> }>;
 }
 
 export interface ExamSectionBlueprint {

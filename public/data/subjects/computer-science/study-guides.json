@@ -1,1 +1,1179 @@
-{"pack_id":"computer-science-study-guides","title":"Computer Science & Applications (UGC NET Code 87) — Unit Study Guides","subject":"computer-science","version":"1.0.0","license":"original-shriradhakrishna-agplv3","guides":[{"id":"cs-guide-u01","subject":"computer-science","unit_number":1,"unit_code":"Unit 1","title_en":"Discrete Structures & Optimization","title_hi":"विविक्त संरचनाएँ एवं इष्टतमीकरण","summary":"Logic, sets, relations, Pigeonhole, Euler planar formula, Cayley trees, Boolean algebra, and LPP/PERT.","key_concepts":[{"heading":"Logic, Sets & Relations","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Logic, Sets & Relations."},{"heading":"Combinatorics & Recurrences","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Combinatorics & Recurrences."},{"heading":"Graph Theory & Trees","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Graph Theory & Trees."},{"heading":"Boolean Algebra & LPP/PERT","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Boolean Algebra & LPP/PERT."}],"core_formulas":[{"label":"Core Formula","expr":"$V - E + F = 2$","note":"Frequently asked numerical anchor."},{"label":"Key Rule","expr":"$T(K_n) = n^{n-2}$","note":"High-yield exam shortcut."}],"high_yield_pitfalls":["Never forget the outer unbounded face in planar graphs.","Double-check boundary indexing (0-based vs 1-based) on every calculation."],"reference_books":["Rosen — Discrete Mathematics and Its Applications"]},{"id":"cs-guide-u02","subject":"computer-science","unit_number":2,"unit_code":"Unit 2","title_en":"Computer System Architecture","title_hi":"कम्प्यूटर तंत्र स्थापत्य","summary":"IEEE-754, 2's complement, pipelining speedup, cache tag/index/offset mapping, EMAT, TLB, and Flynn taxonomy.","key_concepts":[{"heading":"Digital Logic & IEEE-754","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Digital Logic & IEEE-754."},{"heading":"Pipelining & Speedup","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Pipelining & Speedup."},{"heading":"Cache Mapping & EMAT","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Cache Mapping & EMAT."},{"heading":"Virtual Memory, I/O & Flynn","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Virtual Memory, I/O & Flynn."}],"core_formulas":[{"label":"Core Formula","expr":"$\\text{EMAT}=t_c+(1-h)t_m$","note":"Frequently asked numerical anchor."},{"label":"Key Rule","expr":"$S = \\frac{kn}{k+n-1}$","note":"High-yield exam shortcut."}],"high_yield_pitfalls":["Divide cache lines by associativity $k$ before taking $\\log_2$ for set index bits.","Double-check boundary indexing (0-based vs 1-based) on every calculation."],"reference_books":["Morris Mano / Hennessy & Patterson — Computer Architecture"]},{"id":"cs-guide-u03","subject":"computer-science","unit_number":3,"unit_code":"Unit 3","title_en":"Programming Languages & Computer Graphics","title_hi":"प्रोग्रामिंग भाषाएँ एवं कम्प्यूटर ग्राफिक्स","summary":"C/C++/Java OOP, dynamic dispatch, scoping, parameter passing, 2D/3D affine transforms, clipping, and Z-buffer.","key_concepts":[{"heading":"C/C++, OOP & JVM","content":"High-yield UGC NET Code 87 & GATE-grade coverage for C/C++, OOP & JVM."},{"heading":"Parameter Passing & Scoping","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Parameter Passing & Scoping."},{"heading":"2D/3D Transformations & Clipping","content":"High-yield UGC NET Code 87 & GATE-grade coverage for 2D/3D Transformations & Clipping."},{"heading":"Rasterization, Curves & Z-Buffer","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Rasterization, Curves & Z-Buffer."}],"core_formulas":[{"label":"Core Formula","expr":"$R_{90^\\circ}(x,y)=(-y,x)$","note":"Frequently asked numerical anchor."},{"label":"Key Rule","expr":"Cohen-Sutherland TBRL","note":"High-yield exam shortcut."}],"high_yield_pitfalls":["Matrix transformations do NOT commute — apply right-to-left in column-vector form.","Double-check boundary indexing (0-based vs 1-based) on every calculation."],"reference_books":["Sebesta / Hearn & Baker — Computer Graphics"]},{"id":"cs-guide-u04","subject":"computer-science","unit_number":4,"unit_code":"Unit 4","title_en":"Database Management Systems (DBMS)","title_hi":"डेटाबेस प्रबन्धन प्रणाली","summary":"Relational algebra, SQL, 1NF–5NF/BCNF, B/B+ tree node order, hashing, 2PL, serializability, and ARIES.","key_concepts":[{"heading":"Relational Algebra & SQL","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Relational Algebra & SQL."},{"heading":"Normalization & Functional Dependencies","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Normalization & Functional Dependencies."},{"heading":"B/B+ Trees & Hashing","content":"High-yield UGC NET Code 87 & GATE-grade coverage for B/B+ Trees & Hashing."},{"heading":"Transactions, 2PL, Recovery & Mining","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Transactions, 2PL, Recovery & Mining."}],"core_formulas":[{"label":"Core Formula","expr":"$pP+(p-1)K \\le B$","note":"Frequently asked numerical anchor."},{"label":"Key Rule","expr":"Strict 2PL prevents cascades","note":"High-yield exam shortcut."}],"high_yield_pitfalls":["BCNF guarantees lossless join but may sacrifice dependency preservation.","Double-check boundary indexing (0-based vs 1-based) on every calculation."],"reference_books":["Silberschatz, Korth & Sudarshan — Database System Concepts"]},{"id":"cs-guide-u05","subject":"computer-science","unit_number":5,"unit_code":"Unit 5","title_en":"System Software & Operating Systems","title_hi":"सिस्टम सॉफ्टवेयर एवं ऑपरेटिंग सिस्टम","summary":"CPU scheduling (FCFS/SJF/RR), semaphores, Banker's deadlock, paging/TLB, page replacement, and disk scheduling.","key_concepts":[{"heading":"CPU Scheduling","content":"High-yield UGC NET Code 87 & GATE-grade coverage for CPU Scheduling."},{"heading":"Synchronization & Deadlocks","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Synchronization & Deadlocks."},{"heading":"Paging & Page Replacement","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Paging & Page Replacement."},{"heading":"Disk Scheduling, Files & Unix","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Disk Scheduling, Files & Unix."}],"core_formulas":[{"label":"Core Formula","expr":"$\\text{EMAT}=t_{\\text{TLB}}+(2-h)t_m$","note":"Frequently asked numerical anchor."},{"label":"Key Rule","expr":"Need = Max - Allocation","note":"High-yield exam shortcut."}],"high_yield_pitfalls":["Belady's anomaly occurs in FIFO, NEVER in LRU or Optimal.","Double-check boundary indexing (0-based vs 1-based) on every calculation."],"reference_books":["Silberschatz, Galvin & Gagne — Operating System Concepts"]},{"id":"cs-guide-u06","subject":"computer-science","unit_number":6,"unit_code":"Unit 6","title_en":"Software Engineering","title_hi":"सॉफ्टवेयर अभियांत्रिकी","summary":"Agile/Waterfall/Spiral, cohesion/coupling ranks, McCabe cyclomatic complexity, Function Points, COCOMO, testing, CMMI.","key_concepts":[{"heading":"Process Models & Agile","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Process Models & Agile."},{"heading":"Cohesion, Coupling & UML","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Cohesion, Coupling & UML."},{"heading":"Cyclomatic Complexity, FP & COCOMO","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Cyclomatic Complexity, FP & COCOMO."},{"heading":"Testing, CMMI & Reliability","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Testing, CMMI & Reliability."}],"core_formulas":[{"label":"Core Formula","expr":"$V(G)=E-N+2P$","note":"Frequently asked numerical anchor."},{"label":"Key Rule","expr":"$\\text{FP}=\\text{UFP}(0.65+0.01\\sum F_i)$","note":"High-yield exam shortcut."}],"high_yield_pitfalls":["Best software design has Functional (high) cohesion & Data (low) coupling.","Double-check boundary indexing (0-based vs 1-based) on every calculation."],"reference_books":["Pressman / Sommerville — Software Engineering"]},{"id":"cs-guide-u07","subject":"computer-science","unit_number":7,"unit_code":"Unit 7","title_en":"Data Structures & Algorithms","title_hi":"डेटा संरचनाएँ एवं कलनविधि","summary":"Asymptotics, Master Theorem, AVL/RB/Heaps, sorting complexities, Greedy, DP, Dijkstra/Bellman-Ford, KMP, NP-Completeness.","key_concepts":[{"heading":"Asymptotics & Master Theorem","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Asymptotics & Master Theorem."},{"heading":"Trees, Heaps & Hashing","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Trees, Heaps & Hashing."},{"heading":"Greedy, DP & Graph Algorithms","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Greedy, DP & Graph Algorithms."},{"heading":"String Matching & NP-Completeness","content":"High-yield UGC NET Code 87 & GATE-grade coverage for String Matching & NP-Completeness."}],"core_formulas":[{"label":"Core Formula","expr":"$c_{\\text{crit}} = \\log_b a$","note":"Frequently asked numerical anchor."},{"label":"Key Rule","expr":"AVL $N(h)=N(h-1)+N(h-2)+1$","note":"High-yield exam shortcut."}],"high_yield_pitfalls":["Dijkstra fails with negative edge weights; use Bellman-Ford instead.","Double-check boundary indexing (0-based vs 1-based) on every calculation."],"reference_books":["Cormen, Leiserson, Rivest & Stein (CLRS) — Introduction to Algorithms"]},{"id":"cs-guide-u08","subject":"computer-science","unit_number":8,"unit_code":"Unit 8","title_en":"Theory of Computation & Compilers","title_hi":"संगणना सिद्धान्त एवं कम्पाइलर","summary":"Chomsky hierarchy, minimal DFA, product construction, Pumping Lemma, Rice's theorem, LL/LR parsers, and SDT.","key_concepts":[{"heading":"Chomsky Hierarchy & Automata","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Chomsky Hierarchy & Automata."},{"heading":"Closure, Pumping Lemma & Decidability","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Closure, Pumping Lemma & Decidability."},{"heading":"LL(1)/LR Parsers & FIRST/FOLLOW","content":"High-yield UGC NET Code 87 & GATE-grade coverage for LL(1)/LR Parsers & FIRST/FOLLOW."},{"heading":"SDT, Optimization & Code Gen","content":"High-yield UGC NET Code 87 & GATE-grade coverage for SDT, Optimization & Code Gen."}],"core_formulas":[{"label":"Core Formula","expr":"$\\mathrm{LR}(0)\\subset\\mathrm{SLR}(1)\\subset\\mathrm{LALR}(1)\\subset\\mathrm{CLR}(1)$","note":"Frequently asked numerical anchor."},{"label":"Key Rule","expr":"$|Q_{1\\cap 2}|\\le mn$","note":"High-yield exam shortcut."}],"high_yield_pitfalls":["CFLs are NOT closed under intersection or complementation.","Double-check boundary indexing (0-based vs 1-based) on every calculation."],"reference_books":["Sipser — Theory of Computation / Aho, Lam, Sethi & Ullman (Dragon Book)"]},{"id":"cs-guide-u09","subject":"computer-science","unit_number":9,"unit_code":"Unit 9","title_en":"Data Communication & Computer Networks","title_hi":"डेटा संचार एवं कम्प्यूटर नेटवर्क","summary":"Shannon/Nyquist, CRC/Hamming, flow control, ALOHA/CSMA-CD, CIDR subnetting, routing, TCP congestion, and RSA.","key_concepts":[{"heading":"Shannon/Nyquist & Error Control","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Shannon/Nyquist & Error Control."},{"heading":"Flow Control & MAC Protocols","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Flow Control & MAC Protocols."},{"heading":"CIDR Subnetting & Routing","content":"High-yield UGC NET Code 87 & GATE-grade coverage for CIDR Subnetting & Routing."},{"heading":"TCP/UDP, DNS & Cryptography","content":"High-yield UGC NET Code 87 & GATE-grade coverage for TCP/UDP, DNS & Cryptography."}],"core_formulas":[{"label":"Core Formula","expr":"$C=B\\log_2(1+S/N)$","note":"Frequently asked numerical anchor."},{"label":"Key Rule","expr":"$\\eta=\\min(1, W/(1+2a))$","note":"High-yield exam shortcut."}],"high_yield_pitfalls":["Never substitute dB directly into Shannon's linear $S/N$ ratio.","Double-check boundary indexing (0-based vs 1-based) on every calculation."],"reference_books":["Tanenbaum / Kurose & Ross — Computer Networking"]},{"id":"cs-guide-u10","subject":"computer-science","unit_number":10,"unit_code":"Unit 10","title_en":"Artificial Intelligence & Soft Computing","title_hi":"कृत्रिम बुद्धिमत्ता एवं सॉफ्ट कम्प्यूटिंग","summary":"A*, Alpha-Beta, CSP, FOL resolution, Bayes' theorem, fuzzy sets, CNN output sizing, ML/RL, and Transformers.","key_concepts":[{"heading":"Search, A* & Alpha-Beta","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Search, A* & Alpha-Beta."},{"heading":"Logic, Bayes & CSPs","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Logic, Bayes & CSPs."},{"heading":"Fuzzy Logic & Genetic Algorithms","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Fuzzy Logic & Genetic Algorithms."},{"heading":"Neural Networks, CNN & ML/RL","content":"High-yield UGC NET Code 87 & GATE-grade coverage for Neural Networks, CNN & ML/RL."}],"core_formulas":[{"label":"Core Formula","expr":"$O=\\lfloor(W-K+2P)/S\\rfloor+1$","note":"Frequently asked numerical anchor."},{"label":"Key Rule","expr":"Alpha-Beta $O(b^{d/2})$","note":"High-yield exam shortcut."}],"high_yield_pitfalls":["Never confuse test sensitivity $P(+|D)$ with posterior $P(D|+)$.","Double-check boundary indexing (0-based vs 1-based) on every calculation."],"reference_books":["Russell & Norvig — Artificial Intelligence: A Modern Approach"]}]}
+{
+  "pack_id": "computer-science-study-guides",
+  "title": "Computer Science & Applications (UGC NET Code 87) — Unit Study Guides",
+  "subject": "computer-science",
+  "version": "1.0.0",
+  "license": "original-shriradhakrishna-agplv3",
+  "guides": [
+    {
+      "id": "cs-guide-u01",
+      "subject": "computer-science",
+      "unit_number": 1,
+      "unit_code": "Unit 1",
+      "title_en": "Discrete Structures & Optimization",
+      "title_hi": "विविक्त संरचनाएँ एवं इष्टतमीकरण",
+      "summary": "Logic, sets, relations, Pigeonhole, Euler planar formula, Cayley trees, Boolean algebra, and LPP/PERT.",
+      "key_concepts": [
+        {
+          "heading": "Logic, Sets & Relations",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Logic, Sets & Relations."
+        },
+        {
+          "heading": "Combinatorics & Recurrences",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Combinatorics & Recurrences."
+        },
+        {
+          "heading": "Graph Theory & Trees",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Graph Theory & Trees."
+        },
+        {
+          "heading": "Boolean Algebra & LPP/PERT",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Boolean Algebra & LPP/PERT."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Core Formula",
+          "expr": "$V - E + F = 2$",
+          "note": "Frequently asked numerical anchor."
+        },
+        {
+          "label": "Key Rule",
+          "expr": "$T(K_n) = n^{n-2}$",
+          "note": "High-yield exam shortcut."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Never forget the outer unbounded face in planar graphs.",
+        "Double-check boundary indexing (0-based vs 1-based) on every calculation."
+      ],
+      "reference_books": [
+        "Rosen — Discrete Mathematics and Its Applications"
+      ],
+      "title_sa": "विविक्त-संरचनाः इष्टतमीकरणञ्च",
+      "summary_hi": "Logic, sets, relations, Pigeonhole, Euler planar formula, Cayley trees, Boolean algebra, and LPP/PERT.",
+      "summary_sa": "Logic, sets, relations, Pigeonhole, Euler planar formula, Cayley trees, Boolean algebra, and LPP/PERT.",
+      "key_concepts_hi": [
+        {
+          "heading": "तर्कशास्त्र, समुच्चय एवं संबंध",
+          "content": "तर्कशास्त्र, समुच्चय एवं संबंध — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "संचय-क्रमचय एवं पुनरावृत्ति संबंध",
+          "content": "संचय-क्रमचय एवं पुनरावृत्ति संबंध — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "ग्राफ सिद्धान्त एवं वृक्ष",
+          "content": "ग्राफ सिद्धान्त एवं वृक्ष — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "बूलियन बीजगणित एवं LPP/PERT",
+          "content": "बूलियन बीजगणित एवं LPP/PERT — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "तर्कशास्त्रं समुच्चयाः सम्बन्धाश्च",
+          "content": "तर्कशास्त्रं समुच्चयाः सम्बन्धाश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "सञ्चय-क्रमचयः पुनरावृत्ति-सम्बन्धाश्च",
+          "content": "सञ्चय-क्रमचयः पुनरावृत्ति-सम्बन्धाश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "ग्राफ-सिद्धान्तः वृक्षाश्च",
+          "content": "ग्राफ-सिद्धान्तः वृक्षाश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "बूलियन्-बीजगणितं LPP/PERT च",
+          "content": "बूलियन्-बीजगणितं LPP/PERT च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मूल सूत्र",
+          "expr": "$V - E + F = 2$",
+          "note": "बार-बार पूछा जाने वाला संख्यात्मक सूत्र।"
+        },
+        {
+          "label": "मुख्य नियम",
+          "expr": "$T(K_n) = n^{n-2}$",
+          "note": "उच्च-महत्व परीक्षा संक्षेप।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मूल-सूत्रम्",
+          "expr": "$V - E + F = 2$",
+          "note": "बहुधा पृष्टं संख्यात्मक-सूत्रम्।"
+        },
+        {
+          "label": "मुख्य-नियमः",
+          "expr": "$T(K_n) = n^{n-2}$",
+          "note": "अति-उपयोगी परीक्षा-संक्षेपः।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "समतलीय ग्राफ में बाहरी अपरिबद्ध फलक को कभी न भूलें।",
+        "प्रत्येक गणना में सीमा सूचकांकन (0-आधारित बनाम 1-आधारित) पुनः जाँचें।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "समतलीय-ग्राफे बाह्यम् अपरिबद्धं फलकं कदापि न विस्मरतु।",
+        "प्रत्येक-गणनायां सीमा-सूचकाङ्कनं (0-आधारितं बनाम 1-आधारितं) पुनः परीक्षताम्।"
+      ]
+    },
+    {
+      "id": "cs-guide-u02",
+      "subject": "computer-science",
+      "unit_number": 2,
+      "unit_code": "Unit 2",
+      "title_en": "Computer System Architecture",
+      "title_hi": "कम्प्यूटर तंत्र स्थापत्य",
+      "summary": "IEEE-754, 2's complement, pipelining speedup, cache tag/index/offset mapping, EMAT, TLB, and Flynn taxonomy.",
+      "key_concepts": [
+        {
+          "heading": "Digital Logic & IEEE-754",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Digital Logic & IEEE-754."
+        },
+        {
+          "heading": "Pipelining & Speedup",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Pipelining & Speedup."
+        },
+        {
+          "heading": "Cache Mapping & EMAT",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Cache Mapping & EMAT."
+        },
+        {
+          "heading": "Virtual Memory, I/O & Flynn",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Virtual Memory, I/O & Flynn."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Core Formula",
+          "expr": "$\\text{EMAT}=t_c+(1-h)t_m$",
+          "note": "Frequently asked numerical anchor."
+        },
+        {
+          "label": "Key Rule",
+          "expr": "$S = \\frac{kn}{k+n-1}$",
+          "note": "High-yield exam shortcut."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Divide cache lines by associativity $k$ before taking $\\log_2$ for set index bits.",
+        "Double-check boundary indexing (0-based vs 1-based) on every calculation."
+      ],
+      "reference_books": [
+        "Morris Mano / Hennessy & Patterson — Computer Architecture"
+      ],
+      "title_sa": "सङ्गणक-तन्त्र-स्थापत्यम्",
+      "summary_hi": "IEEE-754, 2's complement, pipelining speedup, cache tag/index/offset mapping, EMAT, TLB, and Flynn taxonomy.",
+      "summary_sa": "IEEE-754, 2's complement, pipelining speedup, cache tag/index/offset mapping, EMAT, TLB, and Flynn taxonomy.",
+      "key_concepts_hi": [
+        {
+          "heading": "डिजिटल लॉजिक एवं IEEE-754",
+          "content": "डिजिटल लॉजिक एवं IEEE-754 — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "पाइपलाइनिंग एवं त्वरण (स्पीडअप)",
+          "content": "पाइपलाइनिंग एवं त्वरण (स्पीडअप) — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "कैश मैपिंग एवं EMAT",
+          "content": "कैश मैपिंग एवं EMAT — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "वर्चुअल मेमोरी, I/O एवं फ्लिन वर्गीकरण",
+          "content": "वर्चुअल मेमोरी, I/O एवं फ्लिन वर्गीकरण — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "अङ्कीय-तर्कः IEEE-754 च",
+          "content": "अङ्कीय-तर्कः IEEE-754 च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "पाइपलाइनिंग् त्वरणञ्च",
+          "content": "पाइपलाइनिंग् त्वरणञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "कैश-मैपिंग् EMAT च",
+          "content": "कैश-मैपिंग् EMAT च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "आभासी-स्मृतिः I/O फ्लिन्-वर्गीकरणञ्च",
+          "content": "आभासी-स्मृतिः I/O फ्लिन्-वर्गीकरणञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मूल सूत्र",
+          "expr": "$\\text{EMAT}=t_c+(1-h)t_m$",
+          "note": "बार-बार पूछा जाने वाला संख्यात्मक सूत्र।"
+        },
+        {
+          "label": "मुख्य नियम",
+          "expr": "$S = \\frac{kn}{k+n-1}$",
+          "note": "उच्च-महत्व परीक्षा संक्षेप।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मूल-सूत्रम्",
+          "expr": "$\\text{EMAT}=t_c+(1-h)t_m$",
+          "note": "बहुधा पृष्टं संख्यात्मक-सूत्रम्।"
+        },
+        {
+          "label": "मुख्य-नियमः",
+          "expr": "$S = \\frac{kn}{k+n-1}$",
+          "note": "अति-उपयोगी परीक्षा-संक्षेपः।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "सेट इंडेक्स बिट्स हेतु $\\log_2$ लेने से पहले कैश लाइनों को साहचर्यता $k$ से भाग दें।",
+        "प्रत्येक गणना में सीमा सूचकांकन (0-आधारित बनाम 1-आधारित) पुनः जाँचें।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "सेट्-इण्डेक्स्-बिटेभ्यः $\\log_2$ ग्रहणात् पूर्वं कैश-पंक्तीः $k$ इत्यनेन विभजतु।",
+        "प्रत्येक-गणनायां सीमा-सूचकाङ्कनं (0-आधारितं बनाम 1-आधारितं) पुनः परीक्षताम्।"
+      ]
+    },
+    {
+      "id": "cs-guide-u03",
+      "subject": "computer-science",
+      "unit_number": 3,
+      "unit_code": "Unit 3",
+      "title_en": "Programming Languages & Computer Graphics",
+      "title_hi": "प्रोग्रामिंग भाषाएँ एवं कम्प्यूटर ग्राफिक्स",
+      "summary": "C/C++/Java OOP, dynamic dispatch, scoping, parameter passing, 2D/3D affine transforms, clipping, and Z-buffer.",
+      "key_concepts": [
+        {
+          "heading": "C/C++, OOP & JVM",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for C/C++, OOP & JVM."
+        },
+        {
+          "heading": "Parameter Passing & Scoping",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Parameter Passing & Scoping."
+        },
+        {
+          "heading": "2D/3D Transformations & Clipping",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for 2D/3D Transformations & Clipping."
+        },
+        {
+          "heading": "Rasterization, Curves & Z-Buffer",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Rasterization, Curves & Z-Buffer."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Core Formula",
+          "expr": "$R_{90^\\circ}(x,y)=(-y,x)$",
+          "note": "Frequently asked numerical anchor."
+        },
+        {
+          "label": "Key Rule",
+          "expr": "Cohen-Sutherland TBRL",
+          "note": "High-yield exam shortcut."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Matrix transformations do NOT commute — apply right-to-left in column-vector form.",
+        "Double-check boundary indexing (0-based vs 1-based) on every calculation."
+      ],
+      "reference_books": [
+        "Sebesta / Hearn & Baker — Computer Graphics"
+      ],
+      "title_sa": "प्रोग्रामिंग-भाषाः सङ्गणक-चित्राणि च",
+      "summary_hi": "C/C++/Java OOP, dynamic dispatch, scoping, parameter passing, 2D/3D affine transforms, clipping, and Z-buffer.",
+      "summary_sa": "C/C++/Java OOP, dynamic dispatch, scoping, parameter passing, 2D/3D affine transforms, clipping, and Z-buffer.",
+      "key_concepts_hi": [
+        {
+          "heading": "C/C++, OOP एवं JVM",
+          "content": "C/C++, OOP एवं JVM — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "पैरामीटर पासिंग एवं स्कोपिंग",
+          "content": "पैरामीटर पासिंग एवं स्कोपिंग — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "2D/3D रूपांतरण एवं क्लिपिंग",
+          "content": "2D/3D रूपांतरण एवं क्लिपिंग — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "रास्टराइज़ेशन, वक्र एवं Z-बफर",
+          "content": "रास्टराइज़ेशन, वक्र एवं Z-बफर — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "C/C++, OOP तथा JVM",
+          "content": "C/C++, OOP तथा JVM — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "प्राचल-प्रदानं परिधिश्च",
+          "content": "प्राचल-प्रदानं परिधिश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "2D/3D रूपान्तरणं क्लिपिंग् च",
+          "content": "2D/3D रूपान्तरणं क्लिपिंग् च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "रास्टराइज़ेशन् वक्राः Z-बफरश्च",
+          "content": "रास्टराइज़ेशन् वक्राः Z-बफरश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मूल सूत्र",
+          "expr": "$R_{90^\\circ}(x,y)=(-y,x)$",
+          "note": "बार-बार पूछा जाने वाला संख्यात्मक सूत्र।"
+        },
+        {
+          "label": "मुख्य नियम",
+          "expr": "Cohen-Sutherland TBRL",
+          "note": "उच्च-महत्व परीक्षा संक्षेप।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मूल-सूत्रम्",
+          "expr": "$R_{90^\\circ}(x,y)=(-y,x)$",
+          "note": "बहुधा पृष्टं संख्यात्मक-सूत्रम्।"
+        },
+        {
+          "label": "मुख्य-नियमः",
+          "expr": "Cohen-Sutherland TBRL",
+          "note": "अति-उपयोगी परीक्षा-संक्षेपः।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "आव्यूह रूपांतरण क्रमविनिमेय नहीं होते — स्तम्भ-सदिश रूप में दाएँ से बाएँ लागू करें।",
+        "प्रत्येक गणना में सीमा सूचकांकन (0-आधारित बनाम 1-आधारित) पुनः जाँचें।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "आव्यूह-रूपान्तरणानि क्रमविनिमेयानि न सन्ति — स्तम्भ-सदिश-रूपे दक्षिणात् वामं प्रयुज्यताम्।",
+        "प्रत्येक-गणनायां सीमा-सूचकाङ्कनं (0-आधारितं बनाम 1-आधारितं) पुनः परीक्षताम्।"
+      ]
+    },
+    {
+      "id": "cs-guide-u04",
+      "subject": "computer-science",
+      "unit_number": 4,
+      "unit_code": "Unit 4",
+      "title_en": "Database Management Systems (DBMS)",
+      "title_hi": "डेटाबेस प्रबन्धन प्रणाली (DBMS)",
+      "summary": "Relational algebra, SQL, 1NF–5NF/BCNF, B/B+ tree node order, hashing, 2PL, serializability, and ARIES.",
+      "key_concepts": [
+        {
+          "heading": "Relational Algebra & SQL",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Relational Algebra & SQL."
+        },
+        {
+          "heading": "Normalization & Functional Dependencies",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Normalization & Functional Dependencies."
+        },
+        {
+          "heading": "B/B+ Trees & Hashing",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for B/B+ Trees & Hashing."
+        },
+        {
+          "heading": "Transactions, 2PL, Recovery & Mining",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Transactions, 2PL, Recovery & Mining."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Core Formula",
+          "expr": "$pP+(p-1)K \\le B$",
+          "note": "Frequently asked numerical anchor."
+        },
+        {
+          "label": "Key Rule",
+          "expr": "Strict 2PL prevents cascades",
+          "note": "High-yield exam shortcut."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "BCNF guarantees lossless join but may sacrifice dependency preservation.",
+        "Double-check boundary indexing (0-based vs 1-based) on every calculation."
+      ],
+      "reference_books": [
+        "Silberschatz, Korth & Sudarshan — Database System Concepts"
+      ],
+      "title_sa": "दत्तांशकोश-प्रबन्धन-प्रणाली (DBMS)",
+      "summary_hi": "Relational algebra, SQL, 1NF–5NF/BCNF, B/B+ tree node order, hashing, 2PL, serializability, and ARIES.",
+      "summary_sa": "Relational algebra, SQL, 1NF–5NF/BCNF, B/B+ tree node order, hashing, 2PL, serializability, and ARIES.",
+      "key_concepts_hi": [
+        {
+          "heading": "संबंधपरक बीजगणित एवं SQL",
+          "content": "संबंधपरक बीजगणित एवं SQL — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "सामान्यीकरण एवं कार्यात्मक निर्भरता",
+          "content": "सामान्यीकरण एवं कार्यात्मक निर्भरता — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "B/B+ ट्री एवं हैशिंग",
+          "content": "B/B+ ट्री एवं हैशिंग — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "लेनदेन (ट्रांज़ैक्शन), 2PL, पुनर्प्राप्ति एवं माइनिंग",
+          "content": "लेनदेन (ट्रांज़ैक्शन), 2PL, पुनर्प्राप्ति एवं माइनिंग — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "सम्बन्धपरक-बीजगणितं SQL च",
+          "content": "सम्बन्धपरक-बीजगणितं SQL च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "सामान्यीकरणं कार्यात्मक-निर्भरता च",
+          "content": "सामान्यीकरणं कार्यात्मक-निर्भरता च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "B/B+ वृक्षाः हैशिंग् च",
+          "content": "B/B+ वृक्षाः हैशिंग् च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "व्यवहारः 2PL पुनर्प्राप्तिश्च",
+          "content": "व्यवहारः 2PL पुनर्प्राप्तिश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मूल सूत्र",
+          "expr": "$pP+(p-1)K \\le B$",
+          "note": "बार-बार पूछा जाने वाला संख्यात्मक सूत्र।"
+        },
+        {
+          "label": "मुख्य नियम",
+          "expr": "Strict 2PL prevents cascades",
+          "note": "उच्च-महत्व परीक्षा संक्षेप।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मूल-सूत्रम्",
+          "expr": "$pP+(p-1)K \\le B$",
+          "note": "बहुधा पृष्टं संख्यात्मक-सूत्रम्।"
+        },
+        {
+          "label": "मुख्य-नियमः",
+          "expr": "Strict 2PL prevents cascades",
+          "note": "अति-उपयोगी परीक्षा-संक्षेपः।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "BCNF हानिरहित संयोजन की गारंटी देता है परन्तु निर्भरता संरक्षण छोड़ सकता है।",
+        "प्रत्येक गणना में सीमा सूचकांकन (0-आधारित बनाम 1-आधारित) पुनः जाँचें।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "BCNF हानिरहितं संयोजनं साधयति किन्तु निर्भरता-संरक्षणं त्यक्तुं शक्नोति।",
+        "प्रत्येक-गणनायां सीमा-सूचकाङ्कनं (0-आधारितं बनाम 1-आधारितं) पुनः परीक्षताम्।"
+      ]
+    },
+    {
+      "id": "cs-guide-u05",
+      "subject": "computer-science",
+      "unit_number": 5,
+      "unit_code": "Unit 5",
+      "title_en": "System Software & Operating Systems",
+      "title_hi": "सिस्टम सॉफ्टवेयर एवं ऑपरेटिंग सिस्टम",
+      "summary": "CPU scheduling (FCFS/SJF/RR), semaphores, Banker's deadlock, paging/TLB, page replacement, and disk scheduling.",
+      "key_concepts": [
+        {
+          "heading": "CPU Scheduling",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for CPU Scheduling."
+        },
+        {
+          "heading": "Synchronization & Deadlocks",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Synchronization & Deadlocks."
+        },
+        {
+          "heading": "Paging & Page Replacement",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Paging & Page Replacement."
+        },
+        {
+          "heading": "Disk Scheduling, Files & Unix",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Disk Scheduling, Files & Unix."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Core Formula",
+          "expr": "$\\text{EMAT}=t_{\\text{TLB}}+(2-h)t_m$",
+          "note": "Frequently asked numerical anchor."
+        },
+        {
+          "label": "Key Rule",
+          "expr": "Need = Max - Allocation",
+          "note": "High-yield exam shortcut."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Belady's anomaly occurs in FIFO, NEVER in LRU or Optimal.",
+        "Double-check boundary indexing (0-based vs 1-based) on every calculation."
+      ],
+      "reference_books": [
+        "Silberschatz, Galvin & Gagne — Operating System Concepts"
+      ],
+      "title_sa": "तन्त्र-सॉफ्टवेयर प्रचालन-तन्त्रञ्च",
+      "summary_hi": "CPU scheduling (FCFS/SJF/RR), semaphores, Banker's deadlock, paging/TLB, page replacement, and disk scheduling.",
+      "summary_sa": "CPU scheduling (FCFS/SJF/RR), semaphores, Banker's deadlock, paging/TLB, page replacement, and disk scheduling.",
+      "key_concepts_hi": [
+        {
+          "heading": "CPU अनुसूचन (शेड्यूलिंग)",
+          "content": "CPU अनुसूचन (शेड्यूलिंग) — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "समन्वयन एवं गतिरोध (डेडलॉक)",
+          "content": "समन्वयन एवं गतिरोध (डेडलॉक) — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "पेजिंग एवं पृष्ठ प्रतिस्थापन",
+          "content": "पेजिंग एवं पृष्ठ प्रतिस्थापन — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "डिस्क अनुसूचन, फ़ाइल प्रणाली एवं यूनिक्स",
+          "content": "डिस्क अनुसूचन, फ़ाइल प्रणाली एवं यूनिक्स — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "CPU अनुसूचनम्",
+          "content": "CPU अनुसूचनम् — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "समन्वयनं गतिरोधश्च",
+          "content": "समन्वयनं गतिरोधश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "पेजिंग् पृष्ठ-प्रतिस्थापनञ्च",
+          "content": "पेजिंग् पृष्ठ-प्रतिस्थापनञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "डिस्क-अनुसूचनं सञ्चिका-प्रणाली च",
+          "content": "डिस्क-अनुसूचनं सञ्चिका-प्रणाली च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मूल सूत्र",
+          "expr": "$\\text{EMAT}=t_{\\text{TLB}}+(2-h)t_m$",
+          "note": "बार-बार पूछा जाने वाला संख्यात्मक सूत्र।"
+        },
+        {
+          "label": "मुख्य नियम",
+          "expr": "Need = Max - Allocation",
+          "note": "उच्च-महत्व परीक्षा संक्षेप।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मूल-सूत्रम्",
+          "expr": "$\\text{EMAT}=t_{\\text{TLB}}+(2-h)t_m$",
+          "note": "बहुधा पृष्टं संख्यात्मक-सूत्रम्।"
+        },
+        {
+          "label": "मुख्य-नियमः",
+          "expr": "Need = Max - Allocation",
+          "note": "अति-उपयोगी परीक्षा-संक्षेपः।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "बेलाडी विसंगति FIFO में होती है, LRU या इष्टतम (Optimal) में कभी नहीं।",
+        "प्रत्येक गणना में सीमा सूचकांकन (0-आधारित बनाम 1-आधारित) पुनः जाँचें।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "बेलाडी-विसंगतिः FIFO मध्ये भवति, LRU वा इष्टतमे कदापि न।",
+        "प्रत्येक-गणनायां सीमा-सूचकाङ्कनं (0-आधारितं बनाम 1-आधारितं) पुनः परीक्षताम्।"
+      ]
+    },
+    {
+      "id": "cs-guide-u06",
+      "subject": "computer-science",
+      "unit_number": 6,
+      "unit_code": "Unit 6",
+      "title_en": "Software Engineering",
+      "title_hi": "सॉफ्टवेयर अभियांत्रिकी",
+      "summary": "Agile/Waterfall/Spiral, cohesion/coupling ranks, McCabe cyclomatic complexity, Function Points, COCOMO, testing, CMMI.",
+      "key_concepts": [
+        {
+          "heading": "Process Models & Agile",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Process Models & Agile."
+        },
+        {
+          "heading": "Cohesion, Coupling & UML",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Cohesion, Coupling & UML."
+        },
+        {
+          "heading": "Cyclomatic Complexity, FP & COCOMO",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Cyclomatic Complexity, FP & COCOMO."
+        },
+        {
+          "heading": "Testing, CMMI & Reliability",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Testing, CMMI & Reliability."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Core Formula",
+          "expr": "$V(G)=E-N+2P$",
+          "note": "Frequently asked numerical anchor."
+        },
+        {
+          "label": "Key Rule",
+          "expr": "$\\text{FP}=\\text{UFP}(0.65+0.01\\sum F_i)$",
+          "note": "High-yield exam shortcut."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Best software design has Functional (high) cohesion & Data (low) coupling.",
+        "Double-check boundary indexing (0-based vs 1-based) on every calculation."
+      ],
+      "reference_books": [
+        "Pressman / Sommerville — Software Engineering"
+      ],
+      "title_sa": "सॉफ्टवेयर-अभियान्त्रिकी",
+      "summary_hi": "Agile/Waterfall/Spiral, cohesion/coupling ranks, McCabe cyclomatic complexity, Function Points, COCOMO, testing, CMMI.",
+      "summary_sa": "Agile/Waterfall/Spiral, cohesion/coupling ranks, McCabe cyclomatic complexity, Function Points, COCOMO, testing, CMMI.",
+      "key_concepts_hi": [
+        {
+          "heading": "प्रक्रिया मॉडल एवं एजाइल",
+          "content": "प्रक्रिया मॉडल एवं एजाइल — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "संसंजन (कोहेज़न), युग्मन (कपलिंग) एवं UML",
+          "content": "संसंजन (कोहेज़न), युग्मन (कपलिंग) एवं UML — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "साइक्लोमैटिक जटिलता, FP एवं COCOMO",
+          "content": "साइक्लोमैटिक जटिलता, FP एवं COCOMO — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "परीक्षण, CMMI एवं विश्वसनीयता",
+          "content": "परीक्षण, CMMI एवं विश्वसनीयता — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "प्रक्रिया-प्रतिरूपाणि एजाइलश्च",
+          "content": "प्रक्रिया-प्रतिरूपाणि एजाइलश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "संसंजनं युग्मनं UML च",
+          "content": "संसंजनं युग्मनं UML च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "साइक्लोमैटिक-जटिलता FP COCOMO च",
+          "content": "साइक्लोमैटिक-जटिलता FP COCOMO च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "परीक्षणं CMMI विश्वसनीयता च",
+          "content": "परीक्षणं CMMI विश्वसनीयता च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मूल सूत्र",
+          "expr": "$V(G)=E-N+2P$",
+          "note": "बार-बार पूछा जाने वाला संख्यात्मक सूत्र।"
+        },
+        {
+          "label": "मुख्य नियम",
+          "expr": "$\\text{FP}=\\text{UFP}(0.65+0.01\\sum F_i)$",
+          "note": "उच्च-महत्व परीक्षा संक्षेप।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मूल-सूत्रम्",
+          "expr": "$V(G)=E-N+2P$",
+          "note": "बहुधा पृष्टं संख्यात्मक-सूत्रम्।"
+        },
+        {
+          "label": "मुख्य-नियमः",
+          "expr": "$\\text{FP}=\\text{UFP}(0.65+0.01\\sum F_i)$",
+          "note": "अति-उपयोगी परीक्षा-संक्षेपः।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "सर्वश्रेष्ठ सॉफ्टवेयर डिज़ाइन में कार्यात्मक (उच्च) संसंजन एवं डेटा (निम्न) युग्मन होता है।",
+        "प्रत्येक गणना में सीमा सूचकांकन (0-आधारित बनाम 1-आधारित) पुनः जाँचें।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "श्रेष्ठ-सॉफ्टवेयर-अभिकल्पे कार्यात्मकम् (उच्चं) संसंजनं तथा दत्तांश-युग्मनं (न्यूनं) भवति।",
+        "प्रत्येक-गणनायां सीमा-सूचकाङ्कनं (0-आधारितं बनाम 1-आधारितं) पुनः परीक्षताम्।"
+      ]
+    },
+    {
+      "id": "cs-guide-u07",
+      "subject": "computer-science",
+      "unit_number": 7,
+      "unit_code": "Unit 7",
+      "title_en": "Data Structures & Algorithms",
+      "title_hi": "डेटा संरचनाएँ एवं कलनविधि",
+      "summary": "Asymptotics, Master Theorem, AVL/RB/Heaps, sorting complexities, Greedy, DP, Dijkstra/Bellman-Ford, KMP, NP-Completeness.",
+      "key_concepts": [
+        {
+          "heading": "Asymptotics & Master Theorem",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Asymptotics & Master Theorem."
+        },
+        {
+          "heading": "Trees, Heaps & Hashing",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Trees, Heaps & Hashing."
+        },
+        {
+          "heading": "Greedy, DP & Graph Algorithms",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Greedy, DP & Graph Algorithms."
+        },
+        {
+          "heading": "String Matching & NP-Completeness",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for String Matching & NP-Completeness."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Core Formula",
+          "expr": "$c_{\\text{crit}} = \\log_b a$",
+          "note": "Frequently asked numerical anchor."
+        },
+        {
+          "label": "Key Rule",
+          "expr": "AVL $N(h)=N(h-1)+N(h-2)+1$",
+          "note": "High-yield exam shortcut."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Dijkstra fails with negative edge weights; use Bellman-Ford instead.",
+        "Double-check boundary indexing (0-based vs 1-based) on every calculation."
+      ],
+      "reference_books": [
+        "Cormen, Leiserson, Rivest & Stein (CLRS) — Introduction to Algorithms"
+      ],
+      "title_sa": "दत्तांश-संरचनाः कलनविधयश्च",
+      "summary_hi": "Asymptotics, Master Theorem, AVL/RB/Heaps, sorting complexities, Greedy, DP, Dijkstra/Bellman-Ford, KMP, NP-Completeness.",
+      "summary_sa": "Asymptotics, Master Theorem, AVL/RB/Heaps, sorting complexities, Greedy, DP, Dijkstra/Bellman-Ford, KMP, NP-Completeness.",
+      "key_concepts_hi": [
+        {
+          "heading": "अनंतस्पर्शी विश्लेषण एवं मास्टर प्रमेय",
+          "content": "अनंतस्पर्शी विश्लेषण एवं मास्टर प्रमेय — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "वृक्ष, हीप एवं हैशिंग",
+          "content": "वृक्ष, हीप एवं हैशिंग — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "लोभी (ग्रीडी), गतिशील प्रोग्रामिंग एवं ग्राफ कलनविधि",
+          "content": "लोभी (ग्रीडी), गतिशील प्रोग्रामिंग एवं ग्राफ कलनविधि — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "स्ट्रिंग मिलान एवं NP-पूर्णता",
+          "content": "स्ट्रिंग मिलान एवं NP-पूर्णता — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "अनन्तस्पर्शी-विश्लेषणं मास्टर-प्रमेयश्च",
+          "content": "अनन्तस्पर्शी-विश्लेषणं मास्टर-प्रमेयश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "वृक्षाः हीपाः हैशिंग् च",
+          "content": "वृक्षाः हीपाः हैशिंग् च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "लोभी-पद्धतिः गतिशील-प्रोग्रामिंग् च",
+          "content": "लोभी-पद्धतिः गतिशील-प्रोग्रामिंग् च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "सूत्र-मेलनं NP-पूर्णता च",
+          "content": "सूत्र-मेलनं NP-पूर्णता च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मूल सूत्र",
+          "expr": "$c_{\\text{crit}} = \\log_b a$",
+          "note": "बार-बार पूछा जाने वाला संख्यात्मक सूत्र।"
+        },
+        {
+          "label": "मुख्य नियम",
+          "expr": "AVL $N(h)=N(h-1)+N(h-2)+1$",
+          "note": "उच्च-महत्व परीक्षा संक्षेप।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मूल-सूत्रम्",
+          "expr": "$c_{\\text{crit}} = \\log_b a$",
+          "note": "बहुधा पृष्टं संख्यात्मक-सूत्रम्।"
+        },
+        {
+          "label": "मुख्य-नियमः",
+          "expr": "AVL $N(h)=N(h-1)+N(h-2)+1$",
+          "note": "अति-उपयोगी परीक्षा-संक्षेपः।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "ऋणात्मक कोर भार पर डाइज्कस्ट्रा विफल होता है; इसके स्थान पर बेलमैन-फोर्ड उपयोग करें।",
+        "प्रत्येक गणना में सीमा सूचकांकन (0-आधारित बनाम 1-आधारित) पुनः जाँचें।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "ऋणात्मक-कोर-भारेषु डाइज्कस्ट्रा विफलः; तस्य स्थाने बेल्मैन्-फोर्ड् उपयुज्यताम्।",
+        "प्रत्येक-गणनायां सीमा-सूचकाङ्कनं (0-आधारितं बनाम 1-आधारितं) पुनः परीक्षताम्।"
+      ]
+    },
+    {
+      "id": "cs-guide-u08",
+      "subject": "computer-science",
+      "unit_number": 8,
+      "unit_code": "Unit 8",
+      "title_en": "Theory of Computation & Compilers",
+      "title_hi": "संगणना सिद्धान्त एवं कम्पाइलर",
+      "summary": "Chomsky hierarchy, minimal DFA, product construction, Pumping Lemma, Rice's theorem, LL/LR parsers, and SDT.",
+      "key_concepts": [
+        {
+          "heading": "Chomsky Hierarchy & Automata",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Chomsky Hierarchy & Automata."
+        },
+        {
+          "heading": "Closure, Pumping Lemma & Decidability",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Closure, Pumping Lemma & Decidability."
+        },
+        {
+          "heading": "LL(1)/LR Parsers & FIRST/FOLLOW",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for LL(1)/LR Parsers & FIRST/FOLLOW."
+        },
+        {
+          "heading": "SDT, Optimization & Code Gen",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for SDT, Optimization & Code Gen."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Core Formula",
+          "expr": "$\\mathrm{LR}(0)\\subset\\mathrm{SLR}(1)\\subset\\mathrm{LALR}(1)\\subset\\mathrm{CLR}(1)$",
+          "note": "Frequently asked numerical anchor."
+        },
+        {
+          "label": "Key Rule",
+          "expr": "$|Q_{1\\cap 2}|\\le mn$",
+          "note": "High-yield exam shortcut."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "CFLs are NOT closed under intersection or complementation.",
+        "Double-check boundary indexing (0-based vs 1-based) on every calculation."
+      ],
+      "reference_books": [
+        "Sipser — Theory of Computation / Aho, Lam, Sethi & Ullman (Dragon Book)"
+      ],
+      "title_sa": "सङ्गणना-सिद्धान्तः कम्पाइलरश्च",
+      "summary_hi": "Chomsky hierarchy, minimal DFA, product construction, Pumping Lemma, Rice's theorem, LL/LR parsers, and SDT.",
+      "summary_sa": "Chomsky hierarchy, minimal DFA, product construction, Pumping Lemma, Rice's theorem, LL/LR parsers, and SDT.",
+      "key_concepts_hi": [
+        {
+          "heading": "चोम्स्की पदानुक्रम एवं ऑटोमेटा",
+          "content": "चोम्स्की पदानुक्रम एवं ऑटोमेटा — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "संवृतता, पम्पिंग लेमा एवं निर्णयेयता",
+          "content": "संवृतता, पम्पिंग लेमा एवं निर्णयेयता — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "LL(1)/LR पार्सर एवं FIRST/FOLLOW",
+          "content": "LL(1)/LR पार्सर एवं FIRST/FOLLOW — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "SDT, अनुकूलन एवं कोड जनरेशन",
+          "content": "SDT, अनुकूलन एवं कोड जनरेशन — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "चोम्स्की-पदानुक्रमः ऑटोमेटा च",
+          "content": "चोम्स्की-पदानुक्रमः ऑटोमेटा च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "संवृतता पम्पिंग्-प्रमेयिका निर्णयेयता च",
+          "content": "संवृतता पम्पिंग्-प्रमेयिका निर्णयेयता च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "LL(1)/LR पार्सराः FIRST/FOLLOW च",
+          "content": "LL(1)/LR पार्सराः FIRST/FOLLOW च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "SDT अनुकूलनं कूट-जननञ्च",
+          "content": "SDT अनुकूलनं कूट-जननञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मूल सूत्र",
+          "expr": "$\\mathrm{LR}(0)\\subset\\mathrm{SLR}(1)\\subset\\mathrm{LALR}(1)\\subset\\mathrm{CLR}(1)$",
+          "note": "बार-बार पूछा जाने वाला संख्यात्मक सूत्र।"
+        },
+        {
+          "label": "मुख्य नियम",
+          "expr": "$|Q_{1\\cap 2}|\\le mn$",
+          "note": "उच्च-महत्व परीक्षा संक्षेप।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मूल-सूत्रम्",
+          "expr": "$\\mathrm{LR}(0)\\subset\\mathrm{SLR}(1)\\subset\\mathrm{LALR}(1)\\subset\\mathrm{CLR}(1)$",
+          "note": "बहुधा पृष्टं संख्यात्मक-सूत्रम्।"
+        },
+        {
+          "label": "मुख्य-नियमः",
+          "expr": "$|Q_{1\\cap 2}|\\le mn$",
+          "note": "अति-उपयोगी परीक्षा-संक्षेपः।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "CFL प्रतिच्छेदन या पूरकता के अंतर्गत संवृत नहीं होती हैं।",
+        "प्रत्येक गणना में सीमा सूचकांकन (0-आधारित बनाम 1-आधारित) पुनः जाँचें।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "CFL प्रतिच्छेदने पूरकत्वे वा संवृताः न भवन्ति।",
+        "प्रत्येक-गणनायां सीमा-सूचकाङ्कनं (0-आधारितं बनाम 1-आधारितं) पुनः परीक्षताम्।"
+      ]
+    },
+    {
+      "id": "cs-guide-u09",
+      "subject": "computer-science",
+      "unit_number": 9,
+      "unit_code": "Unit 9",
+      "title_en": "Data Communication & Computer Networks",
+      "title_hi": "डेटा संचार एवं कम्प्यूटर नेटवर्क",
+      "summary": "Shannon/Nyquist, CRC/Hamming, flow control, ALOHA/CSMA-CD, CIDR subnetting, routing, TCP congestion, and RSA.",
+      "key_concepts": [
+        {
+          "heading": "Shannon/Nyquist & Error Control",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Shannon/Nyquist & Error Control."
+        },
+        {
+          "heading": "Flow Control & MAC Protocols",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Flow Control & MAC Protocols."
+        },
+        {
+          "heading": "CIDR Subnetting & Routing",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for CIDR Subnetting & Routing."
+        },
+        {
+          "heading": "TCP/UDP, DNS & Cryptography",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for TCP/UDP, DNS & Cryptography."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Core Formula",
+          "expr": "$C=B\\log_2(1+S/N)$",
+          "note": "Frequently asked numerical anchor."
+        },
+        {
+          "label": "Key Rule",
+          "expr": "$\\eta=\\min(1, W/(1+2a))$",
+          "note": "High-yield exam shortcut."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Never substitute dB directly into Shannon's linear $S/N$ ratio.",
+        "Double-check boundary indexing (0-based vs 1-based) on every calculation."
+      ],
+      "reference_books": [
+        "Tanenbaum / Kurose & Ross — Computer Networking"
+      ],
+      "title_sa": "दत्तांश-सञ्चारः सङ्गणक-जालञ्च",
+      "summary_hi": "Shannon/Nyquist, CRC/Hamming, flow control, ALOHA/CSMA-CD, CIDR subnetting, routing, TCP congestion, and RSA.",
+      "summary_sa": "Shannon/Nyquist, CRC/Hamming, flow control, ALOHA/CSMA-CD, CIDR subnetting, routing, TCP congestion, and RSA.",
+      "key_concepts_hi": [
+        {
+          "heading": "शैनन/नाइक्विस्ट एवं त्रुटि नियंत्रण",
+          "content": "शैनन/नाइक्विस्ट एवं त्रुटि नियंत्रण — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "प्रवाह नियंत्रण एवं MAC प्रोटोकॉल",
+          "content": "प्रवाह नियंत्रण एवं MAC प्रोटोकॉल — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "CIDR सबनेटिंग एवं रूटिंग",
+          "content": "CIDR सबनेटिंग एवं रूटिंग — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "TCP/UDP, DNS एवं कूटलेखन",
+          "content": "TCP/UDP, DNS एवं कूटलेखन — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "शैनन्-नाइक्विस्ट् त्रुटि-नियन्त्रणञ्च",
+          "content": "शैनन्-नाइक्विस्ट् त्रुटि-नियन्त्रणञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "प्रवाह-नियन्त्रणं MAC प्रोटोकॉलाः",
+          "content": "प्रवाह-नियन्त्रणं MAC प्रोटोकॉलाः — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "CIDR सबनेटिंग् मार्गनिर्धारणञ्च",
+          "content": "CIDR सबनेटिंग् मार्गनिर्धारणञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "TCP/UDP, DNS कूटलेखनञ्च",
+          "content": "TCP/UDP, DNS कूटलेखनञ्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मूल सूत्र",
+          "expr": "$C=B\\log_2(1+S/N)$",
+          "note": "बार-बार पूछा जाने वाला संख्यात्मक सूत्र।"
+        },
+        {
+          "label": "मुख्य नियम",
+          "expr": "$\\eta=\\min(1, W/(1+2a))$",
+          "note": "उच्च-महत्व परीक्षा संक्षेप।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मूल-सूत्रम्",
+          "expr": "$C=B\\log_2(1+S/N)$",
+          "note": "बहुधा पृष्टं संख्यात्मक-सूत्रम्।"
+        },
+        {
+          "label": "मुख्य-नियमः",
+          "expr": "$\\eta=\\min(1, W/(1+2a))$",
+          "note": "अति-उपयोगी परीक्षा-संक्षेपः।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "शैनन के रैखिक $S/N$ अनुपात में dB को सीधे कभी न रखें।",
+        "प्रत्येक गणना में सीमा सूचकांकन (0-आधारित बनाम 1-आधारित) पुनः जाँचें।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "शैननस्य रैखिक-$S/N$-अनुपाते dB साक्षात् कदापि न स्थापयतु।",
+        "प्रत्येक-गणनायां सीमा-सूचकाङ्कनं (0-आधारितं बनाम 1-आधारितं) पुनः परीक्षताम्।"
+      ]
+    },
+    {
+      "id": "cs-guide-u10",
+      "subject": "computer-science",
+      "unit_number": 10,
+      "unit_code": "Unit 10",
+      "title_en": "Artificial Intelligence & Soft Computing",
+      "title_hi": "कृत्रिम बुद्धिमत्ता एवं सॉफ्ट कम्प्यूटिंग",
+      "summary": "A*, Alpha-Beta, CSP, FOL resolution, Bayes' theorem, fuzzy sets, CNN output sizing, ML/RL, and Transformers.",
+      "key_concepts": [
+        {
+          "heading": "Search, A* & Alpha-Beta",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Search, A* & Alpha-Beta."
+        },
+        {
+          "heading": "Logic, Bayes & CSPs",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Logic, Bayes & CSPs."
+        },
+        {
+          "heading": "Fuzzy Logic & Genetic Algorithms",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Fuzzy Logic & Genetic Algorithms."
+        },
+        {
+          "heading": "Neural Networks, CNN & ML/RL",
+          "content": "High-yield UGC NET Code 87 & GATE-grade coverage for Neural Networks, CNN & ML/RL."
+        }
+      ],
+      "core_formulas": [
+        {
+          "label": "Core Formula",
+          "expr": "$O=\\lfloor(W-K+2P)/S\\rfloor+1$",
+          "note": "Frequently asked numerical anchor."
+        },
+        {
+          "label": "Key Rule",
+          "expr": "Alpha-Beta $O(b^{d/2})$",
+          "note": "High-yield exam shortcut."
+        }
+      ],
+      "high_yield_pitfalls": [
+        "Never confuse test sensitivity $P(+|D)$ with posterior $P(D|+)$.",
+        "Double-check boundary indexing (0-based vs 1-based) on every calculation."
+      ],
+      "reference_books": [
+        "Russell & Norvig — Artificial Intelligence: A Modern Approach"
+      ],
+      "title_sa": "कृत्रिम-बुद्धिमत्ता मृदु-सङ्गणनञ्च",
+      "summary_hi": "A*, अल्फा-बीटा, CSP, FOL समाधान, बेयस प्रमेय, फ़ज़ी समुच्चय, CNN निर्गत आकार, ML/RL एवं ट्रांसफ़ॉर्मर।",
+      "summary_sa": "A*, अल्फा-बीटा, CSP, FOL समाधानम्, बेयस्-प्रमेयः, फज़ी-समुच्चयाः, CNN, ML/RL, ट्रांसफॉर्मराश्च।",
+      "key_concepts_hi": [
+        {
+          "heading": "खोज, A* एवं अल्फा-बीटा छँटाई",
+          "content": "खोज, A* एवं अल्फा-बीटा छँटाई — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "तर्क, बेयस एवं CSP",
+          "content": "तर्क, बेयस एवं CSP — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "फ़ज़ी लॉजिक एवं आनुवंशिक कलनविधि",
+          "content": "फ़ज़ी लॉजिक एवं आनुवंशिक कलनविधि — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        },
+        {
+          "heading": "तंत्रिका जाल, CNN एवं ML/RL",
+          "content": "तंत्रिका जाल, CNN एवं ML/RL — मुख्य व्युत्पत्तियों, परिभाषाओं, सीमांत स्थितियों तथा NET भाग B/C के विश्लेषणात्मक त्रुटि-बिन्दुओं का उच्च-महत्व अध्ययन।"
+        }
+      ],
+      "key_concepts_sa": [
+        {
+          "heading": "अन्वेषणम् A* अल्फा-बीटा च",
+          "content": "अन्वेषणम् A* अल्फा-बीटा च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "तर्कः बेयस्-प्रमेयः CSP च",
+          "content": "तर्कः बेयस्-प्रमेयः CSP च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "फज़ी-तर्कः आनुवंशिक-कलनविधयश्च",
+          "content": "फज़ी-तर्कः आनुवंशिक-कलनविधयश्च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        },
+        {
+          "heading": "तन्त्रिका-जालानि CNN ML/RL च",
+          "content": "तन्त्रिका-जालानि CNN ML/RL च — मुख्य-व्युत्पत्तीनां, परिभाषाणां, सीमान्त-स्थितीनां NET भाग B/C विश्लेषणात्मक-बिन्दूनाञ्च उच्च-महत्त्वपूर्णम् अध्ययनम्।"
+        }
+      ],
+      "core_formulas_hi": [
+        {
+          "label": "मूल सूत्र",
+          "expr": "$O=\\lfloor(W-K+2P)/S\\rfloor+1$",
+          "note": "बार-बार पूछा जाने वाला संख्यात्मक सूत्र।"
+        },
+        {
+          "label": "मुख्य नियम",
+          "expr": "Alpha-Beta $O(b^{d/2})$",
+          "note": "उच्च-महत्व परीक्षा संक्षेप।"
+        }
+      ],
+      "core_formulas_sa": [
+        {
+          "label": "मूल-सूत्रम्",
+          "expr": "$O=\\lfloor(W-K+2P)/S\\rfloor+1$",
+          "note": "बहुधा पृष्टं संख्यात्मक-सूत्रम्।"
+        },
+        {
+          "label": "मुख्य-नियमः",
+          "expr": "Alpha-Beta $O(b^{d/2})$",
+          "note": "अति-उपयोगी परीक्षा-संक्षेपः।"
+        }
+      ],
+      "high_yield_pitfalls_hi": [
+        "परीक्षण संवेदनशीलता $P(+|D)$ को पश्च प्रायिकता $P(D|+)$ से कभी भ्रमित न करें।",
+        "प्रत्येक गणना में सीमा सूचकांकन (0-आधारित बनाम 1-आधारित) पुनः जाँचें।"
+      ],
+      "high_yield_pitfalls_sa": [
+        "परीक्षण-संवेदनशीलतया $P(+|D)$ सह पश्च-प्रायिकतायां $P(D|+)$ मा भ्रमतु।",
+        "प्रत्येक-गणनायां सीमा-सूचकाङ्कनं (0-आधारितं बनाम 1-आधारितं) पुनः परीक्षताम्।"
+      ]
+    }
+  ]
+}

@@ -162,6 +162,14 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const updatePrefs = useCallback((patch: Partial<UserPreferences>) => {
     setPrefs((prev) => {
       const next = { ...prev, ...patch };
+      if (patch.lang && !patch.studyLang) {
+        const disc = next.discipline ?? 'sanskrit';
+        if (disc === 'sanskrit') {
+          next.studyLang = patch.lang === 'en' ? 'en' : patch.lang === 'sa' ? 'sa' : 'sa+hi';
+        } else {
+          next.studyLang = patch.lang;
+        }
+      }
       savePrefs(next);
       return next;
     });
@@ -176,9 +184,15 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       botany: 'ugc-csir-net-botany',
       'computer-science': 'ugc-net-cs',
     };
-    const studyLang = d === 'sanskrit' ? 'sa+hi' : 'en+hi';
-    updatePrefs({ discipline: d, track: trackMap[d], studyLang });
-  }, [updatePrefs]);
+    setPrefs((prev) => {
+      const studyLang: UserPreferences['studyLang'] = d === 'sanskrit'
+        ? (prev.lang === 'en' ? 'en' : prev.lang === 'sa' ? 'sa' : 'sa+hi')
+        : prev.lang;
+      const next = { ...prev, discipline: d, track: trackMap[d], studyLang };
+      savePrefs(next);
+      return next;
+    });
+  }, []);
 
   // Apply theme, mode, icon style, font scale, and document lang
   useEffect(() => {

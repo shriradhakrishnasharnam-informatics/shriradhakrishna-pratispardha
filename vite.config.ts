@@ -75,7 +75,7 @@ export default defineConfig({
               url.pathname.includes('/shriradhakrishna-pratispardha/data/'),
             handler: 'StaleWhileRevalidate',
             options: {
-              cacheName: 'shriradhakrishna-pratispardha-data-v3',
+              cacheName: 'shriradhakrishna-pratispardha-data-v4',
               expiration: { maxEntries: 160, maxAgeSeconds: 60 * 60 * 24 * 60 },
             },
           },

@@ -7,23 +7,25 @@
 
 import React, { useEffect, useMemo, useState } from 'react';
 import { useApp } from '../app/AppContext';
-import type { DisciplineId, SubjectId, SubjectMnemonic } from '../types/models';
+import type { DisciplineId, Lang, SubjectId, SubjectMnemonic } from '../types/models';
 import {
   loadSubjectManifest,
   loadSubjectMnemonics,
   loadSubjectUnit,
   SUBJECT_IDS,
 } from '../services/subjectLoader';
+import { t } from '../i18n';
+import { formatUnitCode, localizeMnemonic } from '../utils/i18nContent';
 import { Icon } from '../components/Icons';
 import { MathText } from '../components/MathText';
 
-const DISC_LABELS: Record<'all' | DisciplineId, string> = {
-  all: 'All Disciplines',
-  physics: 'Physics',
-  botany: 'Botany',
-  'computer-science': 'Computer Science',
-  sanskrit: 'Sanskrit',
-};
+function discLabel(d: 'all' | DisciplineId, lang: Lang): string {
+  if (d === 'all') return t(lang, 'allDisciplines');
+  if (d === 'physics') return t(lang, 'discPhysics');
+  if (d === 'botany') return t(lang, 'discBotany');
+  if (d === 'computer-science') return t(lang, 'discCS');
+  return t(lang, 'discSanskrit');
+}
 
 const PAGE_SIZE = 36;
 
@@ -38,7 +40,7 @@ export function filterMnemonics(
     if (discipline !== 'all' && m.subject !== discipline) return false;
     if (unit !== 'all' && m.unit !== unit) return false;
     if (q) {
-      const hay = `${m.title} ${m.hook} ${m.expansion} ${m.exam_tip} ${m.formula ?? ''} ${m.unit} ${(m.tags ?? []).join(' ')}`.toLowerCase();
+      const hay = `${m.title} ${m.title_hi ?? ''} ${m.title_sa ?? ''} ${m.hook} ${m.hook_hi ?? ''} ${m.hook_sa ?? ''} ${m.expansion} ${m.expansion_hi ?? ''} ${m.expansion_sa ?? ''} ${m.exam_tip} ${m.formula ?? ''} ${m.unit} ${(m.tags ?? []).join(' ')}`.toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -136,7 +138,7 @@ export const MnemonicVaultPage: React.FC = () => {
           m.unit.toLowerCase().includes(u.title_en.toLowerCase().slice(0, 10)),
       ) ?? manifest.units[0];
       const qs = await loadSubjectUnit(subj, unitMeta.file);
-      const keyTokens = m.title.toLowerCase().split(/\W+/).filter((t) => t.length >= 4);
+      const keyTokens = m.title.toLowerCase().split(/\W+/).filter((tok) => tok.length >= 4);
       const ranked = [...qs].sort((a, b) => {
         const score = (x: typeof a) => {
           const hay = `${x.stem} ${x.subtopic ?? ''} ${x.mnemonic ?? ''}`.toLowerCase();
@@ -144,7 +146,7 @@ export const MnemonicVaultPage: React.FC = () => {
         };
         return score(b) - score(a);
       });
-      launchExam(`${DISC_LABELS[subj]} · ${m.unit} Mnemonic Drill`, ranked.slice(0, 20), subj === 'computer-science' ? 0 : 0.25, {
+      launchExam(`${discLabel(subj, prefs.lang)} · ${formatUnitCode(m.unit, prefs.lang)}`, ranked.slice(0, 20), subj === 'computer-science' ? 0 : 0.25, {
         preset: `mnem-${subj}-${unitMeta.number}`,
         durationSec: 25 * 60,
       });
@@ -162,15 +164,15 @@ export const MnemonicVaultPage: React.FC = () => {
           <div>
             <h2 className="brand-compound" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
               <Icon name="mnemonic" size={24} style={prefs.iconStyle} />
-              <span>स्मृति-सूत्र कोश · Mnemonic Vault</span>
+              <span>{t(prefs.lang, 'mnemTitle')}</span>
             </h2>
             <p className="ink-2" style={{ fontSize: '0.92rem' }}>
-              Searchable exam memory hooks, acronyms, sign rules, and shortcuts across Physics, Botany, Computer Science, and Sanskrit — synced directly to SM-2 spaced repetition.
+              {t(prefs.lang, 'mnemDesc')}
             </p>
           </div>
           <button type="button" className="btn btn-sm" onClick={() => navigate('vault', 'srs')}>
             <Icon name="vault" size={15} style={prefs.iconStyle} />
-            Open SM-2 Deck
+            {t(prefs.lang, 'openSm2Deck')}
           </button>
         </div>
 
@@ -188,7 +190,7 @@ export const MnemonicVaultPage: React.FC = () => {
                   setPage(1);
                 }}
               >
-                {DISC_LABELS[d]} ({count})
+                {discLabel(d, prefs.lang)} ({count})
               </button>
             );
           })}
@@ -199,89 +201,94 @@ export const MnemonicVaultPage: React.FC = () => {
             className="input"
             value={query}
             onChange={(e) => { setQuery(e.target.value); setPage(1); }}
-            placeholder="Search acronyms, rules, Maxwell square, OSI, epistasis, Chomsky…"
+            placeholder={t(prefs.lang, 'mnemSearchPlaceholder')}
           />
           <select
             className="select"
             value={unitFilter}
             onChange={(e) => { setUnitFilter(e.target.value); setPage(1); }}
-            aria-label="Filter mnemonics by unit"
+            aria-label={t(prefs.lang, 'allUnits')}
           >
-            <option value="all">All Units ({unitOptions.length})</option>
-            {unitOptions.map((u) => <option key={u} value={u}>{u}</option>)}
+            <option value="all">{t(prefs.lang, 'allUnits')} ({unitOptions.length})</option>
+            {unitOptions.map((u) => <option key={u} value={u}>{formatUnitCode(u, prefs.lang)}</option>)}
           </select>
         </div>
       </section>
 
       {loading ? (
-        <div className="card muted">Loading mnemonic vaults from Physics, Botany &amp; Computer Science…</div>
+        <div className="card muted">{t(prefs.lang, 'working')}</div>
       ) : (
         <>
           <div className="row-between">
-            <span className="muted" style={{ fontSize: '0.84rem' }}>Showing {paged.length} of {filtered.length} mnemonics</span>
-            {totalPages > 1 && <span className="muted" style={{ fontSize: '0.84rem' }}>Page {page} / {totalPages}</span>}
+            <span className="muted" style={{ fontSize: '0.84rem' }}>
+              {t(prefs.lang, 'showingLabel')} {paged.length} {t(prefs.lang, 'ofLabel')} {filtered.length} {t(prefs.lang, 'mnemonicsShort')}
+            </span>
+            {totalPages > 1 && <span className="muted" style={{ fontSize: '0.84rem' }}>{t(prefs.lang, 'pageLabel')} {page} / {totalPages}</span>}
           </div>
 
           <div className="grid-2">
-            {paged.map((m) => (
-              <article key={m.id} className="card stack-sm srk-mnem-card">
-                <div className="row-between">
-                  <div className="row" style={{ gap: '0.35rem' }}>
-                    <span className="chip chip-secondary">{DISC_LABELS[m.subject]}</span>
-                    <span className="chip chip-soft">{m.unit}</span>
+            {paged.map((m) => {
+              const lm = localizeMnemonic(m, prefs.lang);
+              return (
+                <article key={m.id} className="card stack-sm srk-mnem-card">
+                  <div className="row-between">
+                    <div className="row" style={{ gap: '0.35rem' }}>
+                      <span className="chip chip-secondary">{discLabel(m.subject, prefs.lang)}</span>
+                      <span className="chip chip-soft">{lm.unit}</span>
+                    </div>
                   </div>
-                </div>
-                <strong style={{ fontSize: '1.02rem' }}>
-                  <MathText text={m.title} />
-                </strong>
-                <div className="pyq-callout pyq-callout-mnem">
-                  <MathText as="div" text={m.hook} />
-                </div>
-                <MathText as="p" text={m.expansion} className="ink-2" style={{ fontSize: '0.88rem' }} />
-                {m.formula && (
-                  <div className="card-soft" style={{ fontSize: '0.88rem' }}>
-                    <MathText text={m.formula} />
+                  <strong style={{ fontSize: '1.02rem' }}>
+                    <MathText text={lm.title} />
+                  </strong>
+                  <div className="pyq-callout pyq-callout-mnem">
+                    <MathText as="div" text={lm.hook} />
                   </div>
-                )}
-                <div className="muted" style={{ fontSize: '0.8rem' }}>
-                  <strong>Exam Tip:</strong> <MathText text={m.exam_tip} />
-                </div>
-                <div className="row" style={{ marginTop: '0.2rem' }}>
-                  <button
-                    type="button"
-                    className="btn btn-sm btn-primary"
-                    onClick={() => {
-                      const back = `${m.hook}\n\n${m.expansion}${m.formula ? `\nFormula: ${m.formula}` : ''}\nTip: ${m.exam_tip}`;
-                      addSRSCard('mnemonics', `[${DISC_LABELS[m.subject]}] ${m.title}`, back, `${m.unit}`, `mnem-${m.id}`);
-                    }}
-                  >
-                    + Add to SM-2 Flashcards
-                  </button>
-                  <button
-                    type="button"
-                    className="btn btn-sm"
-                    disabled={busyId === m.id}
-                    onClick={() => practiceRelated(m)}
-                  >
-                    {busyId === m.id ? 'Loading…' : 'Practice Related Qs'}
-                  </button>
-                </div>
-              </article>
-            ))}
+                  <MathText as="p" text={lm.expansion} className="ink-2" style={{ fontSize: '0.88rem' }} />
+                  {m.formula && (
+                    <div className="card-soft" style={{ fontSize: '0.88rem' }}>
+                      <MathText text={m.formula} />
+                    </div>
+                  )}
+                  <div className="muted" style={{ fontSize: '0.8rem' }}>
+                    <strong>{t(prefs.lang, 'examTipLabel')}:</strong> <MathText text={lm.examTip} />
+                  </div>
+                  <div className="row" style={{ marginTop: '0.2rem' }}>
+                    <button
+                      type="button"
+                      className="btn btn-sm btn-primary"
+                      onClick={() => {
+                        const back = `${lm.hook}\n\n${lm.expansion}${m.formula ? `\n${t(prefs.lang, 'formulaKeyFact')}: ${m.formula}` : ''}\n${t(prefs.lang, 'examTipLabel')}: ${lm.examTip}`;
+                        addSRSCard('mnemonics', `[${discLabel(m.subject, prefs.lang)}] ${lm.title}`, back, lm.unit, `mnem-${m.id}`);
+                      }}
+                    >
+                      + {t(prefs.lang, 'addToSm2')}
+                    </button>
+                    <button
+                      type="button"
+                      className="btn btn-sm"
+                      disabled={busyId === m.id}
+                      onClick={() => practiceRelated(m)}
+                    >
+                      {busyId === m.id ? t(prefs.lang, 'working') : t(prefs.lang, 'practiceRelatedQs')}
+                    </button>
+                  </div>
+                </article>
+              );
+            })}
           </div>
 
           {filtered.length === 0 && (
-            <div className="card muted">No mnemonics match your search query.</div>
+            <div className="card muted">{t(prefs.lang, 'noMatchingQs')}</div>
           )}
 
           {totalPages > 1 && (
             <div className="card row-between">
               <button type="button" className="btn btn-sm" disabled={page <= 1} onClick={() => setPage((p) => p - 1)}>
-                Prev Page
+                {t(prefs.lang, 'prevPage')}
               </button>
-              <span className="muted" style={{ fontSize: '0.84rem' }}>Page {page} / {totalPages}</span>
+              <span className="muted" style={{ fontSize: '0.84rem' }}>{t(prefs.lang, 'pageLabel')} {page} / {totalPages}</span>
               <button type="button" className="btn btn-sm" disabled={page >= totalPages} onClick={() => setPage((p) => p + 1)}>
-                Next Page
+                {t(prefs.lang, 'nextPage')}
               </button>
             </div>
           )}
