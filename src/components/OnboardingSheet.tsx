@@ -8,15 +8,18 @@
 import React from 'react';
 import { useApp } from '../app/AppContext';
 import { t } from '../i18n';
-import type { ExamTrack, ThemeId } from '../types/models';
+import type { DisciplineId, ExamTrack, ThemeId } from '../types/models';
 
-const TRACKS: Array<{ id: ExamTrack; label: string }> = [
-  { id: 'net-73', label: 'UGC NET Code 73 (Traditional)' },
-  { id: 'net-25', label: 'UGC NET Code 25 (General)' },
-  { id: 'ap-sanskrit', label: 'Assistant Professor Sanskrit' },
-  { id: 'tgt-pgt', label: 'BPSC TRE / State TGT-PGT / STET' },
-  { id: 'upsc-opt', label: 'UPSC CSE Sanskrit Optional' },
-  { id: 'phd', label: 'Vidyāvāridhi / PhD Scholar' },
+const TRACKS: Array<{ id: ExamTrack; discipline: DisciplineId; label: string }> = [
+  { id: 'net-73', discipline: 'sanskrit', label: 'UGC NET Code 73 (Traditional)' },
+  { id: 'net-25', discipline: 'sanskrit', label: 'UGC NET Code 25 (General)' },
+  { id: 'ap-sanskrit', discipline: 'sanskrit', label: 'Assistant Professor Sanskrit' },
+  { id: 'tgt-pgt', discipline: 'sanskrit', label: 'BPSC TRE / State TGT-PGT / STET' },
+  { id: 'upsc-opt', discipline: 'sanskrit', label: 'UPSC CSE Sanskrit Optional' },
+  { id: 'phd', discipline: 'sanskrit', label: 'Vidyāvāridhi / PhD Scholar' },
+  { id: 'csir-net-physics', discipline: 'physics', label: 'CSIR-UGC NET Physics (5,000 Qs)' },
+  { id: 'ugc-csir-net-botany', discipline: 'botany', label: 'CSIR-UGC NET Botany (5,000 Qs)' },
+  { id: 'ugc-net-cs', discipline: 'computer-science', label: 'UGC NET Code 87 CS (5,000 Qs)' },
 ];
 
 export const OnboardingSheet: React.FC = () => {
@@ -42,7 +45,7 @@ export const OnboardingSheet: React.FC = () => {
                 type="button"
                 className={`btn btn-sm ${prefs.track === tr.id ? 'btn-primary' : ''}`}
                 style={{ justifyContent: 'flex-start' }}
-                onClick={() => updatePrefs({ track: tr.id })}
+                onClick={() => updatePrefs({ track: tr.id, discipline: tr.discipline, studyLang: tr.discipline === 'sanskrit' ? 'sa+hi' : 'en+hi' })}
               >
                 {tr.label}
               </button>

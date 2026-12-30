@@ -14,13 +14,15 @@ import { isCardDue } from '../utils/sm2';
 import type { NavRoute } from '../types/models';
 
 const HUB_CARDS: Array<{ route: NavRoute; param?: string; title_sa: string; title_hi: string; title_en: string; desc: string }> = [
+  { route: 'subjects', title_sa: 'विज्ञान-सङ्गणक-केन्द्रम् (१५,००० प्रश्नाः)', title_hi: 'CSIR / NET हब (१५,००० प्रश्न)', title_en: 'Physics · Botany · CS (15,000 Qs)', desc: 'Unit-sharded offline packs, local KaTeX equations, study guides, 463+ mnemonics & A4 cheat sheets' },
+  { route: 'mnemonics', title_sa: 'स्मृति-सूत्र-कोशः', title_hi: 'स्मृति-सूत्र कोश (463+)', title_en: 'Cross-Subject Mnemonic Vault', desc: 'Searchable acronyms, sign rules, formulas & SM-2 flashcards across Physics, Botany, CS & Sanskrit' },
   { route: 'pyq', title_sa: 'विगतवर्ष-प्रश्नपत्र-महासङ्ग्रहः', title_hi: 'PYQ महासंग्रह (४१ पेपर)', title_en: '41 Solved PYQ Papers · 4,066+ Qs', desc: 'PhD, UPHESC, UPSC, EPFO, UGC NET 73, BPSC, STET, UPPSC, HPSC & RPSC — with Other Options & Mnemonics' },
   { route: 'curriculum', title_sa: 'संस्कृतप्रवेशः', title_hi: 'संस्कृतप्रवेश', title_en: '11-Tier Zero-to-Śāstra Course', desc: 'Interactive Lesson Lab, Locked-Until-Decoded & Workbooks' },
   { route: 'library', param: 'courses', title_sa: 'शास्त्रप्रवेशः', title_hi: 'शास्त्रप्रवेश', title_en: 'Guided Grantha Courses', desc: 'Tarkasaṅgraha, Sāṅkhyakārikā, Vedāntasāra & Kāvyaprakāśa' },
   { route: 'library', param: 'books', title_sa: 'शास्त्रग्रन्थाः', title_hi: 'शास्त्रग्रन्थ', title_en: 'Multi-Tier Śāstra Editions', desc: 'Mūla + Commentary + Pratīka cross-links & citations' },
   { route: 'library', param: 'books', title_sa: 'काव्यग्रन्थाः', title_hi: 'काव्यग्रन्थ', title_en: 'Classical Kāvya Reader', desc: 'Live Chandas meter badges, Anvaya & Chant Audio' },
   { route: 'library', param: 'monographs', title_sa: 'शोध-लेखमाला', title_hi: 'शोध-लेखमाला', title_en: 'Śāstra Research Monographs', desc: 'Footnoted essays across 12 classical domains' },
-  { route: 'exam', title_sa: 'प्रतिस्पर्धा एवं अभ्यासः', title_hi: 'प्रतिस्पर्धा व CBT', title_en: 'CBT Exam Arena & Drills', desc: '567+ curated Qs + Launch any PYQ paper as a timed CBT mock' },
+  { route: 'exam', title_sa: 'प्रतिस्पर्धा एवं अभ्यासः', title_hi: 'प्रतिस्पर्धा व CBT', title_en: 'CBT Exam Arena & Drills', desc: 'CSIR/UGC NET sectioned blueprints + 567+ curated Sanskrit Qs' },
   { route: 'dialogues', title_sa: 'संवाद एवं शोधलेखनम्', title_hi: 'संवाद व शोधलेखन', title_en: '15 Dialogues & 96 Thesis Frames', desc: 'Situational Śāstrārtha turns & doctoral phrasebook' },
   { route: 'tools', title_sa: 'उपकरण-प्रयोगशाला', title_hi: 'उपकरण-प्रयोगशाला', title_en: '108 Dhātus, Labs & Lekhanī Press', desc: '10 Lakāras, Chandas, Sandhi, Aṣṭādhyāyī, Slides' },
 ];

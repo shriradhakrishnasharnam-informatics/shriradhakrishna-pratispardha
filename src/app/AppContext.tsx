@@ -14,8 +14,10 @@ import type {
   CurriculumTier,
   DhatuEntry,
   Dialogue,
+  DisciplineId,
   DomainInfo,
   ExamAttempt,
+  ExamSectionBlueprint,
   GuidedCourse,
   KoshaEntry,
   LineageTree,
@@ -54,6 +56,23 @@ export interface AppDataBundle {
   guidedCourses: GuidedCourse[];
 }
 
+export interface LaunchExamOptions {
+  preset?: string;
+  durationSec?: number;
+  sections?: Array<{ blueprint: ExamSectionBlueprint; questions: Question[] }>;
+  applyNegative?: boolean;
+}
+
+export interface PendingExamPreset {
+  title: string;
+  questions: Question[];
+  negMark: number;
+  preset?: string;
+  durationSec?: number;
+  sections?: Array<{ blueprint: ExamSectionBlueprint; questions: Question[] }>;
+  applyNegative?: boolean;
+}
+
 export interface AppContextValue {
   loading: boolean;
   error: string | null;
@@ -64,6 +83,8 @@ export interface AppContextValue {
   allBooks: BookEdition[];
   prefs: UserPreferences;
   updatePrefs: (patch: Partial<UserPreferences>) => void;
+  activeDiscipline: DisciplineId;
+  setDiscipline: (d: DisciplineId) => void;
   route: NavRoute;
   routeParam: string | null;
   navigate: (r: NavRoute, param?: string | null) => void;
@@ -74,6 +95,7 @@ export interface AppContextValue {
   quickJumpOpen: boolean;
   setQuickJumpOpen: (v: boolean) => void;
   searchWorker: (q: string) => Promise<SearchDoc[]>;
+  appendSearchDocs: (docs: SearchDoc[]) => void;
   audioText: string | null;
   playAudio: (text: string) => void;
   stopAudio: () => void;
@@ -89,8 +111,8 @@ export interface AppContextValue {
   pendingLekhaniInsert: string | null;
   sendToLekhani: (text: string) => void;
   consumeLekhaniInsert: () => string | null;
-  pendingExamPreset: { title: string; questions: Question[]; negMark: number } | null;
-  launchExam: (title: string, questions: Question[], negMark?: number) => void;
+  pendingExamPreset: PendingExamPreset | null;
+  launchExam: (title: string, questions: Question[], negMark?: number, opts?: LaunchExamOptions) => void;
   consumeExamPreset: () => void;
 }
 
@@ -144,6 +166,19 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       return next;
     });
   }, []);
+
+  const activeDiscipline: DisciplineId = prefs.discipline ?? 'sanskrit';
+
+  const setDiscipline = useCallback((d: DisciplineId) => {
+    const trackMap: Record<DisciplineId, UserPreferences['track']> = {
+      sanskrit: 'net-73',
+      physics: 'csir-net-physics',
+      botany: 'ugc-csir-net-botany',
+      'computer-science': 'ugc-net-cs',
+    };
+    const studyLang = d === 'sanskrit' ? 'sa+hi' : 'en+hi';
+    updatePrefs({ discipline: d, track: trackMap[d], studyLang });
+  }, [updatePrefs]);
 
   // Apply theme, mode, icon style, font scale, and document lang
   useEffect(() => {
@@ -287,6 +322,12 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     });
   }, []);
 
+  const appendSearchDocs = useCallback((docs: SearchDoc[]) => {
+    const worker = workerRef.current;
+    if (!worker || !docs.length) return;
+    worker.postMessage({ type: 'append', docs });
+  }, []);
+
   const navigate = useCallback((r: NavRoute, param: string | null = null) => {
     setRoute(r);
     setRouteParam(param);
@@ -304,7 +345,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     const card = createSRSCard(id ?? `srs-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 5)}`, deck, front, back, cit);
     await vaultPut('srs', card);
     await refreshVault();
-    toast('Added to Kaṇṭhapāṭha / SRS Deck');
+    toast(deck === 'mnemonics' ? 'Added to Mnemonic SM-2 Deck' : 'Added to Kaṇṭhapāṭha / SRS Deck');
   }, [refreshVault, toast]);
 
   const toggleLessonComplete = useCallback(async (lessonId: string) => {
@@ -324,8 +365,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     return t;
   }, [pendingLekhaniInsert]);
 
-  const launchExam = useCallback((title: string, questions: Question[], negMark = 0) => {
-    setPendingExamPreset({ title, questions, negMark });
+  const launchExam = useCallback((title: string, questions: Question[], negMark = 0, opts?: LaunchExamOptions) => {
+    setPendingExamPreset({ title, questions, negMark, ...opts });
     navigate('exam', 'run');
   }, [navigate]);
 
@@ -355,9 +396,9 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
   const value: AppContextValue = {
     loading, error, data, customBooks, customQuestions, allQuestions, allBooks,
-    prefs, updatePrefs, route, routeParam, navigate,
+    prefs, updatePrefs, activeDiscipline, setDiscipline, route, routeParam, navigate,
     citation, citationOpen, openCitation, closeCitation,
-    quickJumpOpen, setQuickJumpOpen, searchWorker,
+    quickJumpOpen, setQuickJumpOpen, searchWorker, appendSearchDocs,
     audioText, playAudio: (t) => setAudioText(t), stopAudio: () => setAudioText(null),
     toast, toastMsg, srsCards, addSRSCard, refreshVault, mistakes, attempts,
     completedLessons, toggleLessonComplete,

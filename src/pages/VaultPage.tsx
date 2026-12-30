@@ -11,6 +11,7 @@ import type { MistakeEntry, SRSCard } from '../types/models';
 import { isCardDue, reviewSM2 } from '../utils/sm2';
 import { renderScript } from '../utils/sanskrit/transliterate';
 import { vaultDelete, vaultPut } from '../services/vault';
+import { hasMathDelimiters, MathText } from '../components/MathText';
 
 const MISTAKE_TAGS: Array<MistakeEntry['tag']> = ['स्मृति-दोष', 'सूत्र-भ्रम', 'शीघ्रता-त्रुटि', 'तर्क-दोष'];
 
@@ -61,7 +62,7 @@ export const VaultPage: React.FC = () => {
       <div className="hero-banner row-between">
         <div>
           <h2>व्यक्तिगत-कोशः · Personal Vault</h2>
-          <p className="muted">Local-first IndexedDB vault (`shriradhakrishna_pratispardha_vault`) — SM-2 spaced repetition, त्रुटि-पुस्तिका, analytics & cutoff estimator.</p>
+          <p className="muted">Local-first IndexedDB vault (`shriradhakrishna_pratispardha_vault`) — SM-2 spaced repetition, त्रुटि-पुस्तिका, analytics &amp; cutoff estimator.</p>
         </div>
         <div className="row">
           <button type="button" className={`chip ${tab === 'srs' ? 'active' : ''}`} onClick={() => setTab('srs')}>SM-2 SRS ({dueCards.length} due)</button>
@@ -75,7 +76,7 @@ export const VaultPage: React.FC = () => {
         <div className="card stack">
           <div className="row-between">
             <div className="row">
-              {(['all', 'kanthapatha', 'grammar', 'exam'] as const).map((dk) => (
+              {(['all', 'kanthapatha', 'grammar', 'exam', 'mnemonics'] as const).map((dk) => (
                 <button key={dk} type="button" className={`chip ${deckFilter === dk ? 'active' : ''}`} onClick={() => { setDeckFilter(dk); setShowBack(false); }}>
                   {dk} ({srsCards.filter((c) => dk === 'all' || c.deck === dk).length})
                 </button>
@@ -87,10 +88,18 @@ export const VaultPage: React.FC = () => {
           {currentCard ? (
             <div className="card-soft stack" style={{ padding: '1.6rem', textAlign: 'center' }}>
               <span className="chip chip-soft" style={{ alignSelf: 'center' }}>{currentCard.deck} · Interval {currentCard.interval}d · Ease {currentCard.ease}</span>
-              <div className="serif-verse" style={{ fontSize: '1.22rem' }}>{renderScript(currentCard.front, prefs.script, prefs.stripVedicAccents)}</div>
+              <div className="serif-verse" style={{ fontSize: '1.22rem' }}>
+                {currentCard.deck === 'mnemonics' || hasMathDelimiters(currentCard.front)
+                  ? <MathText text={currentCard.front} />
+                  : renderScript(currentCard.front, prefs.script, prefs.stripVedicAccents)}
+              </div>
               {showBack ? (
                 <div className="stack" style={{ borderTop: '1px solid var(--border)', paddingTop: '0.9rem' }}>
-                  <div style={{ fontSize: '1rem' }}>{renderScript(currentCard.back, prefs.script, prefs.stripVedicAccents)}</div>
+                  <div style={{ fontSize: '1rem', whiteSpace: 'pre-wrap' }}>
+                    {currentCard.deck === 'mnemonics' || hasMathDelimiters(currentCard.back)
+                      ? <MathText text={currentCard.back} />
+                      : renderScript(currentCard.back, prefs.script, prefs.stripVedicAccents)}
+                  </div>
                   {currentCard.citation && <div className="muted" style={{ fontSize: '0.82rem' }}>{currentCard.citation}</div>}
                   <div className="row" style={{ justifyContent: 'center' }}>
                     <button type="button" className="btn btn-sm" onClick={() => rateCard(1)}>Again (1d)</button>
@@ -148,8 +157,12 @@ export const VaultPage: React.FC = () => {
                   <button type="button" className="btn btn-sm" onClick={async () => { await vaultDelete('mistakes', m.id); await refreshVault(); }}>Resolved ✓</button>
                 </div>
               </div>
-              <div className="serif-verse">{renderScript(m.stem, prefs.script)}</div>
-              <div className="muted" style={{ fontSize: '0.84rem' }}>{m.note}</div>
+              <div className="serif-verse">
+                {hasMathDelimiters(m.stem) || /^[\x00-\x7F\s]+$/.test(m.stem.slice(0, 40))
+                  ? <MathText text={m.stem} />
+                  : renderScript(m.stem, prefs.script)}
+              </div>
+              <div className="muted" style={{ fontSize: '0.84rem' }}><MathText text={m.note} /></div>
             </div>
           ))}
         </div>

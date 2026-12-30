@@ -14,6 +14,8 @@ import { LibraryPage } from './pages/LibraryPage';
 import { PyqPage } from './pages/PyqPage';
 import { ExamArenaPage } from './pages/ExamArenaPage';
 import { DrillsPage } from './pages/DrillsPage';
+import { SubjectsPage } from './pages/SubjectsPage';
+import { MnemonicVaultPage } from './pages/MnemonicVaultPage';
 import { ToolsPage } from './pages/ToolsPage';
 import { DialoguesThesisPage } from './pages/DialoguesThesisPage';
 import { SwadhyayaAtlasPage } from './pages/SwadhyayaAtlasPage';
@@ -33,7 +35,7 @@ const ActiveRoute: React.FC = () => {
           style={{ width: 64, height: 64, borderRadius: 16 }}
         />
         <h2 className="brand-compound">जय श्रीराधाकृष्णः</h2>
-        <p className="muted">Loading offline Sanskrit library, 108 Dhātus, 567+ curated Qs &amp; 41 PYQ papers (4,066+ Qs)…</p>
+        <p className="muted">Loading offline Sanskrit library, 108 Dhātus, 41 PYQ papers &amp; CSIR-UGC NET Science/CS Hub (15,000 Qs on demand)…</p>
       </div>
     );
   }
@@ -57,6 +59,8 @@ const ActiveRoute: React.FC = () => {
     case 'pyq': return <PyqPage />;
     case 'exam': return <ExamArenaPage />;
     case 'drills': return <DrillsPage />;
+    case 'subjects': return <SubjectsPage />;
+    case 'mnemonics': return <MnemonicVaultPage />;
     case 'tools': return <ToolsPage />;
     case 'dialogues': return <DialoguesThesisPage />;
     case 'atlas': return <SwadhyayaAtlasPage />;

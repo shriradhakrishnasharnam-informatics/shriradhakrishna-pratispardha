@@ -7,7 +7,7 @@
 
 import React, { useState } from 'react';
 import { useApp } from '../app/AppContext';
-import type { Lang, NavRoute, ScriptType } from '../types/models';
+import type { DisciplineId, Lang, NavRoute, ScriptType } from '../types/models';
 import { t, type DictKey } from '../i18n';
 import { Icon, type IconName } from './Icons';
 import { ConnectSection } from './ConnectSection';
@@ -19,6 +19,8 @@ import { exportFullBackup } from '../services/vault';
 
 const NAV_ITEMS: Array<{ route: NavRoute; labelKey: DictKey; icon: IconName }> = [
   { route: 'home', labelKey: 'navHome', icon: 'home' },
+  { route: 'subjects', labelKey: 'navSubjects', icon: 'subjects' },
+  { route: 'mnemonics', labelKey: 'navMnemonics', icon: 'mnemonic' },
   { route: 'curriculum', labelKey: 'navCurriculum', icon: 'book' },
   { route: 'library', labelKey: 'navLibrary', icon: 'library' },
   { route: 'pyq', labelKey: 'navPyq', icon: 'pyq' },
@@ -34,14 +36,14 @@ const NAV_ITEMS: Array<{ route: NavRoute; labelKey: DictKey; icon: IconName }> =
 
 const PHONE_NAV: Array<{ route: NavRoute; short: string; icon: IconName }> = [
   { route: 'home', short: 'Home', icon: 'home' },
-  { route: 'library', short: 'Texts', icon: 'library' },
+  { route: 'subjects', short: 'CSIR', icon: 'subjects' },
   { route: 'pyq', short: 'PYQ', icon: 'pyq' },
   { route: 'exam', short: 'CBT', icon: 'exam' },
-  { route: 'tools', short: 'Labs', icon: 'tools' },
+  { route: 'mnemonics', short: 'Memory', icon: 'mnemonic' },
 ];
 
 export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const { prefs, updatePrefs, route, navigate, setQuickJumpOpen, toast, toastMsg } = useApp();
+  const { prefs, updatePrefs, activeDiscipline, setDiscipline, route, navigate, setQuickJumpOpen, toast, toastMsg } = useApp();
   const [railCollapsed, setRailCollapsed] = useState(false);
 
   const cycleScript = () => {
@@ -95,6 +97,25 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
         </button>
 
         <div className="topbar-actions">
+          <select
+            className="select hide-xs"
+            style={{ width: 'auto', minHeight: 38, padding: '0.2rem 0.5rem', fontSize: '0.8rem' }}
+            value={activeDiscipline}
+            onChange={(e) => {
+              const next = e.target.value as DisciplineId;
+              setDiscipline(next);
+              if (next === 'sanskrit') navigate('home');
+              else navigate('subjects', next);
+            }}
+            aria-label={t(prefs.lang, 'disciplineLabel')}
+            title={t(prefs.lang, 'disciplineLabel')}
+          >
+            <option value="sanskrit">{t(prefs.lang, 'discSanskrit')}</option>
+            <option value="physics">{t(prefs.lang, 'discPhysics')}</option>
+            <option value="botany">{t(prefs.lang, 'discBotany')}</option>
+            <option value="computer-science">{t(prefs.lang, 'discCS')}</option>
+          </select>
+
           <select
             className="select"
             style={{ width: 'auto', minHeight: 38, padding: '0.2rem 0.55rem', fontSize: '0.8rem' }}

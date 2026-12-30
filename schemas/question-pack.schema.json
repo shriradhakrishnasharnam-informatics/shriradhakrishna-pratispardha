@@ -7,6 +7,9 @@
   "properties": {
     "pack_id": { "type": "string", "minLength": 2 },
     "title": { "type": "string" },
+    "subject": { "type": "string", "enum": ["sanskrit", "physics", "botany", "computer-science"] },
+    "unit": { "type": "string" },
+    "unit_number": { "type": "integer", "minimum": 1, "maximum": 20 },
     "version": { "type": "string" },
     "license": {
       "type": "string",
@@ -19,9 +22,17 @@
         "required": ["id", "track", "domain", "difficulty", "type", "stem", "options", "correct_index", "explanation", "citation", "source_kind", "license"],
         "properties": {
           "id": { "type": "string" },
+          "subject": { "type": "string", "enum": ["sanskrit", "physics", "botany", "computer-science"] },
+          "exam_section": { "type": "string", "enum": ["Part A", "Part B", "Part C", "Paper 1", "Paper 2"] },
           "track": {
             "type": "array",
-            "items": { "type": "string", "enum": ["net-73", "net-25", "ap-sanskrit", "tgt-pgt", "upsc-opt", "phd"] }
+            "items": {
+              "type": "string",
+              "enum": [
+                "net-73", "net-25", "ap-sanskrit", "tgt-pgt", "upsc-opt", "phd",
+                "csir-net-physics", "ugc-csir-net-botany", "ugc-net-cs"
+              ]
+            }
           },
           "domain": { "type": "string" },
           "unit": { "type": "string" },
@@ -29,7 +40,10 @@
           "difficulty": { "type": "integer", "minimum": 1, "maximum": 4 },
           "type": {
             "type": "string",
-            "enum": ["mcq", "match_list", "assertion_reason", "statements_ae", "passage_child", "pangkti", "chronology", "tika_compare", "vakyashuddhi"]
+            "enum": [
+              "mcq", "numerical_mcq", "match_list", "assertion_reason", "statements_ae",
+              "passage_child", "pangkti", "chronology", "tika_compare", "vakyashuddhi", "multi_concept"
+            ]
           },
           "language_variants": { "type": "object" },
           "stem": { "type": "string", "minLength": 3 },
@@ -41,6 +55,8 @@
           "options": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "type": "string" } },
           "correct_index": { "type": "integer", "minimum": 0, "maximum": 3 },
           "explanation": { "type": "string", "minLength": 5 },
+          "mnemonic": { "type": "string" },
+          "formula_or_key_fact": { "type": "string" },
           "citation": {
             "type": "object",
             "required": ["work_title", "locus"],

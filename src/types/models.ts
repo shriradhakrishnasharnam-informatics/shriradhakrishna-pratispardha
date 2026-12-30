@@ -12,9 +12,22 @@ export type PhoneticScheme = 'itrans' | 'hk' | 'iast-phonetic' | 'native';
 export type ThemeId = 'agni' | 'parchment' | 'indigo' | 'emerald' | 'grayscale';
 export type ColorMode = 'light' | 'dark' | 'system';
 export type IconStyle = 'filled-gradient' | 'duotone-glass' | 'gradient-stroke' | 'monochrome';
-export type ExamTrack = 'net-73' | 'net-25' | 'ap-sanskrit' | 'tgt-pgt' | 'upsc-opt' | 'phd';
+export type SubjectId = 'physics' | 'botany' | 'computer-science';
+export type DisciplineId = 'sanskrit' | SubjectId;
+export type ExamSection = 'Part A' | 'Part B' | 'Part C' | 'Paper 1' | 'Paper 2';
+export type ExamTrack =
+  | 'net-73'
+  | 'net-25'
+  | 'ap-sanskrit'
+  | 'tgt-pgt'
+  | 'upsc-opt'
+  | 'phd'
+  | 'csir-net-physics'
+  | 'ugc-csir-net-botany'
+  | 'ugc-net-cs';
 export type QuestionType =
   | 'mcq'
+  | 'numerical_mcq'
   | 'match_list'
   | 'assertion_reason'
   | 'statements_ae'
@@ -22,7 +35,8 @@ export type QuestionType =
   | 'pangkti'
   | 'chronology'
   | 'tika_compare'
-  | 'vakyashuddhi';
+  | 'vakyashuddhi'
+  | 'multi_concept';
 
 export type NavRoute =
   | 'home'
@@ -31,6 +45,8 @@ export type NavRoute =
   | 'pyq'
   | 'exam'
   | 'drills'
+  | 'subjects'
+  | 'mnemonics'
   | 'tools'
   | 'dialogues'
   | 'atlas'
@@ -49,6 +65,8 @@ export interface Citation {
 
 export interface Question {
   id: string;
+  subject?: DisciplineId;
+  exam_section?: ExamSection;
   track: ExamTrack[];
   domain: string;
   unit?: string;
@@ -67,12 +85,90 @@ export interface Question {
   explanation: string;
   other_options?: string;
   mnemonic?: string;
+  formula_or_key_fact?: string;
   key_flag?: boolean;
   citation: Citation;
   tags?: string[];
   exam_trap_note?: string;
   source_kind: 'original' | 'corpus_generated' | 'community_verified';
   license: string;
+}
+
+export interface SubjectUnitMeta {
+  number: number;
+  code: string;
+  file: string;
+  title_en: string;
+  title_hi: string;
+  title_sa: string;
+  question_count: number;
+  bytes: number;
+  subtopics: string[];
+}
+
+export interface SubjectManifest {
+  subject: SubjectId;
+  title_en: string;
+  title_hi: string;
+  title_sa: string;
+  exam_name: string;
+  track: ExamTrack;
+  version: string;
+  license: string;
+  total_questions: number;
+  total_bytes: number;
+  study_guides_count: number;
+  study_guides_bytes: number;
+  mnemonics_count: number;
+  mnemonics_bytes: number;
+  cheatsheets_count: number;
+  cheatsheets_bytes: number;
+  units: SubjectUnitMeta[];
+}
+
+export interface SubjectMnemonic {
+  id: string;
+  subject: DisciplineId;
+  unit: string;
+  title: string;
+  hook: string;
+  expansion: string;
+  exam_tip: string;
+  formula?: string;
+  tags?: string[];
+}
+
+export interface SubjectStudyGuide {
+  id: string;
+  subject: SubjectId;
+  unit_number: number;
+  unit_code: string;
+  title_en: string;
+  title_hi: string;
+  summary: string;
+  key_concepts: Array<{ heading: string; content: string }>;
+  core_formulas: Array<{ label: string; expr: string; note: string }>;
+  high_yield_pitfalls: string[];
+  reference_books: string[];
+}
+
+export interface SubjectCheatSheet {
+  id: string;
+  subject: SubjectId;
+  number: number;
+  title_en: string;
+  title_hi: string;
+  subtitle: string;
+  sections: Array<{ heading: string; rows: Array<[string, string, string]> }>;
+}
+
+export interface ExamSectionBlueprint {
+  name: string;
+  examSectionFilter?: ExamSection[];
+  totalQuestions: number;
+  maxAttempt: number;
+  marksPerCorrect: number;
+  negativePenalty: number; // absolute marks deducted per wrong answer
 }
 
 export interface SvadhyayaGem {
@@ -313,7 +409,7 @@ export interface DomainInfo {
 
 export interface SRSCard {
   id: string;
-  deck: 'kanthapatha' | 'grammar' | 'exam';
+  deck: 'kanthapatha' | 'grammar' | 'exam' | 'mnemonics';
   front: string;
   back: string;
   citation?: string;
@@ -378,6 +474,7 @@ export interface UserPreferences {
   iconStyle: IconStyle;
   fontScale: number;
   track: ExamTrack;
+  discipline?: DisciplineId;
   panchangCity: string;
   corpusSource: 'auto' | 'local' | 'jsdelivr' | 'raw' | 'offline';
   onboarded: boolean;
